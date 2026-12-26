@@ -107,7 +107,7 @@ text ── language model ──> story ── Kokoro ──> voice and timelin
 | Picture | `film.py`: camera and frames; `pictures.py`, `stage.py`: what is drawn; `looks.py`, `colors.py`, `color_world.py`: colors, letters, and who decides them |
 | Music | `music.py`: from the picture's movement to the finished mix; `lights.py`, `paths.py`: lights as notes; `zooms.py`; `solos.py` |
 | Synthesizer | `engine/`: a patch for a copy of pajupilli's ambient engine; `engine/build.sh` builds it, pajupilli itself is only read |
-| Judges | `judge.py`: words on the screen, levels, and whether Whisper still understands every word under the music |
+| Judges | `judge.py`: words on the screen, levels, and, if Whisper is installed, whether the words can still be understood under the music |
 | Benches | `bench_speaker.py`, `engine/onsets.mjs`: how well the music keeps away from the voice |
 | Chance | `rng.py`: xoshiro256**, seeded, so the same story and seed play the same music |
 
@@ -116,8 +116,9 @@ whether every instrument they name can be heard over its whole range.
 
 ## What it needs
 
-- Linux with `python3` (pycairo, NumPy, faster-whisper), `node`, `ffmpeg` and the fonts that `python3 looks.py` lists
+- Linux with `python3` (pycairo, NumPy), `node`, `ffmpeg` and the fonts that `python3 looks.py` lists
 - [Kokoro](https://github.com/hexgrad/kokoro) for the voice, in `~/kokoro/kokoro` with its own `.venv`
+- If you like: `faster-whisper` with its model `small`, only to check the finished sound. It takes no part in making the film: the voice is Kokoro's
 - pajupilli in `~/pajupilli` for the music, and Emscripten in `~/emsdk` to build the patched copy
 - `pi` with a local model, the default story writer. Another writer: `--writer 'COMMAND'`
 - If you have it: `batchli`, a job queue. It draws the full-size picture in pieces. Without it `make_video.sh` does the same by itself, up to four

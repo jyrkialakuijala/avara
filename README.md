@@ -78,7 +78,7 @@ This is the way it went.
 3. **The lights are followed.** avara goes through the moving pictures before any film exists, and notes where each light appears, how it moves, and
    when the camera travels.
 4. **The music is played.** The lights become notes, the zooms become glissandi, the pauses become solos, and all of it makes room for the voice.
-5. **It is judged.** Whisper listens to the finished mix. If it no longer understands the words, avara says so.
+5. **It is judged.** Is the voice clear above the music, is anything too loud, do the words on the screen fit? If not, avara says so.
 6. **The film is drawn**, frame by frame, and joined with its sound and subtitles.
 
 > *Source:* "Updating a model with new knowledge after deployment without overwriting what it already knows [...] is still difficult at scale."

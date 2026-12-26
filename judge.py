@@ -4,7 +4,8 @@
 
   words    no words of the pictures and captions leave the screen or cover each other, at 5 places in each scene
   levels   the music: is its loudest second at the great moment, how far is it below the speech while somebody speaks
-  speech   Whisper listens to the speech alone and to the mix: the part of the words that it gets wrong, in both
+  speech   a check only, the voice is Kokoro's: Whisper listens to the speech alone and to the mix: the part of the words that it gets wrong, in both.
+           Without faster-whisper or its model this check is left out
 """
 import json
 import os
@@ -99,10 +100,15 @@ def errors(want, got):
 
 
 def speech(folder, work):
-    from faster_whisper import WhisperModel
+    try:
+        from faster_whisper import WhisperModel
+        model = WhisperModel(WHISPER, device="cpu", compute_type="int8", cpu_threads=1, local_files_only=True)
+    except (ImportError, FileNotFoundError) as e:      # (a model that is not here is a FileNotFoundError, too)
+        print(f"speech: not checked, Whisper is not installed ({type(e).__name__})", flush=True)
+        return None
     plan = json.load(open(os.path.join(work, "timeline.json")))
     want = plain(" ".join(p["text"] for p in plan["pieces"]))
-    model, found = WhisperModel(WHISPER, device="cpu", compute_type="int8", cpu_threads=1, local_files_only=True), {}
+    found = {}
     for name in ("speech48.wav", "mix.wav"):
         got = plain(" ".join(s.text for s in model.transcribe(os.path.join(work, name), language="en", beam_size=1)[0]))
         found[name] = errors(want, got) / len(want)
@@ -112,10 +118,12 @@ def speech(folder, work):
 
 def main():
     folder, which = sys.argv[1], sys.argv[2:] or ["words", "levels", "speech"]
-    work, bad = os.path.join(folder, "work"), []
+    work, bad, done = os.path.join(folder, "work"), [], []
     for name in which:
-        bad += dict(words=say_words, levels=levels, speech=speech)[name](folder, work)
-    print("\n".join("WRONG " + b for b in bad) or "nothing wrong: " + ", ".join(which))
+        found = dict(words=say_words, levels=levels, speech=speech)[name](folder, work)
+        if found is not None:            # None: this check could not be made
+            bad, done = bad + found, done + [name]
+    print("\n".join("WRONG " + b for b in bad) or ("nothing wrong: " + ", ".join(done) if done else "nothing was checked"))
     sys.exit(bool(bad))
 
 
