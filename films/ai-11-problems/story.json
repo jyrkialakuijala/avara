@@ -1,0 +1,275 @@
+{
+ "title": "Eleven open problems",
+ "closing": "Reason reliably. Learn continually. Stay verifiable.",
+ "mood": "curious and clear-eyed; the ground gets less certain towards the third part; at the end wonder and hope, not alarm",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "voice": "bm_george",
+ "speed": 0.94,
+ "soloist": 1,
+ "seed": 2,
+ "pronounce": {},
+ "scenes": [
+  {
+   "picture": "globe",
+   "say": "Today's artificial intelligence is extraordinary at finding patterns. [beat] And yet, some of its deepest scientific problems are still open.\n\nHere are eleven of them.",
+   "caption": [
+    "11",
+    "open problems",
+    "of artificial intelligence"
+   ],
+   "tension": 0.12,
+   "energy": 0.35,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Reasoning",
+   "picture": "cloud",
+   "with": {
+    "inside": "the training data",
+    "outside": "new rules, rare cases"
+   },
+   "say": "Start with the familiar. Inside the distribution of its training data, a model moves with ease from one example to the next. [beat] But the world keeps changing its rules. One step outside, and the model can break down. This is the problem of out-of-distribution generalization.",
+   "caption": [
+    "Outside",
+    "the training data,",
+    "models still break down"
+   ],
+   "tension": 0.3,
+   "energy": 0.4,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Reasoning",
+   "picture": "tree",
+   "with": {
+    "root": "the question",
+    "bad": "a shortcut",
+    "good": "cause and effect"
+   },
+   "say": "Reasoning in many steps is just as fragile. A plan is a path through a tree of choices, and one wrong turn near the root spoils everything above it. [beat] Too often, models follow surface heuristics, instead of an internal model of cause and effect.",
+   "caption": [
+    "One turn",
+    "near the root",
+    "can spoil the whole plan"
+   ],
+   "tension": 0.4,
+   "energy": 0.45,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Reasoning",
+   "picture": "arm",
+   "with": {
+    "word": "cup"
+   },
+   "say": "And symbols need grounding. [beat] To know what the word cup means, a robot must feel weight, balance and friction, while they happen. From language to physical reality, the way is still narrow.",
+   "caption": [
+    "Grounding",
+    "connecting symbols",
+    "to the physical world"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "Learning",
+   "picture": "few",
+   "camera": "in",
+   "with": {
+    "few": 5,
+    "few_label": "a person",
+    "many_label": "a machine"
+   },
+   "say": "A person learns a new task from a handful of examples. [beat] Deep learning typically needs an ocean of them. The missing quality is sample efficiency.",
+   "caption": [
+    "A handful",
+    "is enough for a person;",
+    "deep learning needs an ocean"
+   ],
+   "tension": 0.25,
+   "energy": 0.55,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "Learning",
+   "picture": "overwrite",
+   "with": {
+    "old": "what it knew",
+    "new": "what is new"
+   },
+   "say": "And learning should continue. But new knowledge is written over the old. Update a model, and it may lose what it already knew. That is catastrophic forgetting. [beat] The alternative is to train it all over again, at a huge cost.",
+   "caption": [
+    "Forgetting",
+    "new knowledge",
+    "overwrites the old"
+   ],
+   "tension": 0.42,
+   "energy": 0.5,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "Learning",
+   "picture": "spiral",
+   "with": {
+    "now": "now",
+    "past": "long ago"
+   },
+   "say": "Memory is more than a longer context. [beat] A good memory chooses: what to store, what to recall, what to change, and what to let go. Without that choice, the noise only grows.",
+   "caption": [
+    "Choose",
+    "what to store, recall,",
+    "change, and let go"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Trust",
+   "picture": "odds",
+   "camera": "in",
+   "with": {
+    "start": "The capital of Australia is",
+    "words": [
+     "Sydney",
+     "Canberra",
+     "Melbourne",
+     "Perth"
+    ],
+    "weights": [
+     0.9,
+     0.72,
+     0.3,
+     0.1
+    ],
+    "truth": 1,
+    "quiet": "I do not know"
+   },
+   "say": "A language model predicts the next plausible word. But plausible is not the same as true. When the two part, the model hallucinates. [beat] And the hardest sentence for it to say is a short one. [beat] I do not know.",
+   "caption": [
+    "Plausible",
+    "is not the same",
+    "as true"
+   ],
+   "tension": 0.5,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Trust",
+   "picture": "network",
+   "with": {
+    "trace": true,
+    "label": "one traced circuit"
+   },
+   "say": "Nor can we simply look inside and check. Neural networks are still largely opaque. [beat] What is missing is mechanistic interpretability at scale: tools that trace the exact circuit, and show why an answer came out as it did.",
+   "caption": [
+    "Opaque",
+    "we see the answer,",
+    "seldom the reason"
+   ],
+   "tension": 0.55,
+   "energy": 0.45,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Trust",
+   "picture": "race",
+   "with": {
+    "fast": [
+     "benchmark 1",
+     "benchmark 2",
+     "benchmark 3"
+    ],
+    "slow": "the real world",
+    "ceiling": "full score",
+    "gap": "the gap"
+   },
+   "say": "Even our measurements wear out. Benchmarks saturate, or leak into the training data. [beat] The scores go up. Reliability in the messy, open world stays behind.",
+   "caption": [
+    "Saturated",
+    "benchmarks fill up;",
+    "the real world does not"
+   ],
+   "tension": 0.5,
+   "energy": 0.45,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "Limits",
+   "picture": "generations",
+   "camera": "in",
+   "with": {
+    "first": "written by people",
+    "later": "learned from the output of models"
+   },
+   "say": "Good human data is finite. And when models learn from the output of models, again and again, each generation can become narrower than the last. [beat] This is model collapse. The rare things vanish first.",
+   "caption": [
+    "Collapse",
+    "every generation narrower",
+    "than the last"
+   ],
+   "tension": 0.5,
+   "energy": 0.35,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Limits",
+   "picture": "square",
+   "with": {
+    "side": "context",
+    "area": "work"
+   },
+   "say": "And everything has its price in energy. With full attention, twice the context means four times the work. [beat] Compute, memory bandwidth and power decide how far this can grow.",
+   "caption": [
+    "× 4",
+    "the attention work,",
+    "for twice the context"
+   ],
+   "tension": 0.6,
+   "energy": 0.5,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "generalization",
+     "reasoning and planning",
+     "symbol grounding",
+     "sample efficiency",
+     "continual learning",
+     "long-term memory",
+     "calibrated uncertainty",
+     "interpretability",
+     "evaluation",
+     "training data",
+     "compute and energy"
+    ],
+    "groups": [
+     3,
+     3,
+     3,
+     2
+    ]
+   },
+   "say": "Eleven problems. [beat] But step back, and look at them together. [climax] They are connected. [beat] A model that knows what it does not know could ask for the right example. A model with a true memory could keep on learning. And one that understands causes could step outside the cloud.\n\nSolve one of them, and the others begin to move.",
+   "tension": 0.35,
+   "energy": 0.6,
+   "brightness": 0.6
+  }
+ ],
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "character": "serious",
+ "font": "Inter"
+}

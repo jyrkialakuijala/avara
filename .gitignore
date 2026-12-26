@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# made again by make_video.sh
+films/*/work/
+films/*/*.mp4
+# clips to listen to, A against B
+films/*/listen/
+engine/built*/

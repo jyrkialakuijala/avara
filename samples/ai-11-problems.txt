@@ -1,0 +1,25 @@
+The central technical and modeling problems in AI revolve around getting systems to reason reliably out of distribution, learn continually without massive data, and stay verifiable and efficient.
+While modern foundation models excel at pattern matching, several core scientific hurdles remain unsolved:
+
+Reasoning & Generalization
+
+• Out-of-distribution (OOD) generalization. Models interpolate well across familiar patterns but still break down when facing novel rules, distribution shifts, or edge cases that differ from their training data.
+• System-2 reasoning and planning. Multi-step logical deduction, causal inference, and long-horizon planning remain fragile; models often rely on surface-level heuristics rather than building an accurate internal causal model of how the world works.
+• Symbol grounding and embodiment. Connecting abstract symbols and language to physical reality—understanding physics, spatial affordances, and real-time sensorimotor feedback—is still a major bottleneck for robotics and embodied agents.
+
+Learning Efficiency & Memory
+
+• Sample efficiency. Humans learn a new task from a handful of examples, whereas deep learning and reinforcement learning typically require vast amounts of data or simulated trials to converge.
+• Continual learning and catastrophic forgetting. Updating a model with new knowledge after deployment without overwriting what it already knows—or incurring huge retraining costs—is still difficult at scale.
+• Long-term memory and context management. Extending context windows alone does not solve selective memory; models struggle to dynamically store, retrieve, update, and forget facts over long periods without degrading attention or accumulating noise.
+
+Reliability, Verification & Interpretability
+
+• Hallucination and calibrated uncertainty. Generative models predict plausible tokens rather than verifying truth, making it hard for them to reliably know what they do not know or abstain when confidence is low.
+• Mechanistic interpretability. Neural networks remain largely opaque; researchers still lack scalable tools to trace exact internal circuits, verify why a model reached a conclusion, or guarantee it will not fail under adversarial inputs.
+• Evaluation saturation and contamination. Static benchmarks quickly become saturated or leaked into training sets, leaving a gap between high benchmark scores and actual reliability in messy, open-ended environments.
+
+Scaling & Systems Bottlenecks
+
+• Data walls and synthetic collapse. High-quality human-generated training data is finite, and repeatedly training models on AI-generated outputs risks model collapse—a progressive loss of variance and tail knowledge.
+• Compute, memory bandwidth, and energy limits. Quadratic attention costs, GPU memory bottlenecks, and massive inference energy footprints constrain how large and fast models can scale sustainably.

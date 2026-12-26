@@ -1,0 +1,95 @@
+{
+ "title": "Tides",
+ "closing": "The Moon, the Sun, the ocean.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "globe",
+   "say": "The tides rise and fall. [beat] They are caused by the gravity of the Moon. [beat] The Sun pulls too, but less. [beat] And so the water begins to move, again and again.",
+   "caption": [
+    "Tides",
+    "the pull of the Moon and Sun"
+   ],
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The pull",
+   "picture": "waves",
+   "say": "The pull is stronger on the side that faces the Moon, and weaker on the far side. [beat] The difference stretches the ocean into two bulges. [beat] The Earth turns under them, so most coasts have two high tides a day. [beat] So the water covers the shore, and uncovers it again.",
+   "caption": [
+    "Two bulges",
+    "the Earth turns beneath them"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The pull",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "full moon",
+     "new moon",
+     "half moon"
+    ]
+   },
+   "say": "At full and new moon the Sun and Moon pull along one line, and the range is largest. These are the spring tides. [beat] At half moon they pull at right angles, and the range is smallest. These are the neap tides.",
+   "caption": [
+    "Spring and neap",
+    "the range grows and falls"
+   ],
+   "tension": 0.4,
+   "energy": 0.5,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The power",
+   "camera": "in",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the tide"
+    ],
+    "targets": [
+     "electricity"
+    ]
+   },
+   "say": "Tidal power stations turn the flow into electricity. [beat] It is predictable, unlike wind. [beat] The sea keeps moving, day after day.",
+   "caption": [
+    "Tidal power",
+    "predictable, unlike wind"
+   ],
+   "tension": 0.55,
+   "energy": 0.65,
+   "brightness": 0.7
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the Moon",
+     "the Sun",
+     "the ocean",
+     "the coast",
+     "the tide",
+     "the power"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "The Moon pulls, and the Sun answers. [beat] The ocean rises under them. [beat] The coast waits for them. [beat] The shore lives between the tides. [beat] None of them is alone. [climax] Together, they are the tide.",
+   "tension": 0.8,
+   "energy": 0.85,
+   "brightness": 0.9
+  }
+ ],
+ "mood": "slow and majestic, a little lonely, warm at the end",
+ "colors": "aurora"
+}

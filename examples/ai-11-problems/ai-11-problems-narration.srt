@@ -1,0 +1,212 @@
+1
+00:00:05,200 --> 00:00:10,101
+Today's artificial intelligence is extraordinary at finding patterns.
+
+2
+00:00:10,851 --> 00:00:15,109
+And yet, some of its deepest scientific problems are still open.
+
+3
+00:00:16,309 --> 00:00:18,246
+Here are eleven of them.
+
+4
+00:00:21,446 --> 00:00:23,147
+Start with the familiar.
+
+5
+00:00:23,147 --> 00:00:29,882
+Inside the distribution of its training data, a model moves with ease from one example to the next.
+
+6
+00:00:30,632 --> 00:00:33,412
+But the world keeps changing its rules.
+
+7
+00:00:33,412 --> 00:00:36,748
+One step outside, and the model can break down.
+
+8
+00:00:36,748 --> 00:00:40,779
+This is the problem of out-of-distribution generalization.
+
+9
+00:00:43,979 --> 00:00:46,986
+Reasoning in many steps is just as fragile.
+
+10
+00:00:46,986 --> 00:00:54,094
+A plan is a path through a tree of choices, and one wrong turn near the root spoils everything above it.
+
+11
+00:00:54,844 --> 00:01:01,460
+Too often, models follow surface heuristics, instead of an internal model of cause and effect.
+
+12
+00:01:04,660 --> 00:01:06,921
+And symbols need grounding.
+
+13
+00:01:07,671 --> 00:01:13,935
+To know what the word cup means, a robot must feel weight, balance and friction, while they happen.
+
+14
+00:01:13,935 --> 00:01:17,631
+From language to physical reality, the way is still narrow.
+
+15
+00:01:20,831 --> 00:01:25,163
+A person learns a new task from a handful of examples.
+
+16
+00:01:25,913 --> 00:01:29,095
+Deep learning typically needs an ocean of them.
+
+17
+00:01:29,095 --> 00:01:31,813
+The missing quality is sample efficiency.
+
+18
+00:01:35,013 --> 00:01:36,824
+And learning should continue.
+
+19
+00:01:36,824 --> 00:01:39,420
+But new knowledge is written over the old.
+
+20
+00:01:39,420 --> 00:01:42,681
+Update a model, and it may lose what it already knew.
+
+21
+00:01:42,681 --> 00:01:44,613
+That is catastrophic forgetting.
+
+22
+00:01:45,363 --> 00:01:49,916
+The alternative is to train it all over again, at a huge cost.
+
+23
+00:01:53,116 --> 00:01:55,929
+Memory is more than a longer context.
+
+24
+00:01:56,679 --> 00:01:58,217
+A good memory chooses:
+
+25
+00:01:58,217 --> 00:02:02,696
+what to store, what to recall, what to change, and what to let go.
+
+26
+00:02:02,696 --> 00:02:05,504
+Without that choice, the noise only grows.
+
+27
+00:02:08,704 --> 00:02:12,044
+A language model predicts the next plausible word.
+
+28
+00:02:12,044 --> 00:02:14,598
+But plausible is not the same as true.
+
+29
+00:02:14,598 --> 00:02:17,348
+When the two part, the model hallucinates.
+
+30
+00:02:18,098 --> 00:02:21,588
+And the hardest sentence for it to say is a short one.
+
+31
+00:02:22,338 --> 00:02:23,517
+I do not know.
+
+32
+00:02:26,717 --> 00:02:29,637
+Nor can we simply look inside and check.
+
+33
+00:02:29,637 --> 00:02:32,556
+Neural networks are still largely opaque.
+
+34
+00:02:33,306 --> 00:02:37,213
+What is missing is mechanistic interpretability at scale:
+
+35
+00:02:37,213 --> 00:02:42,468
+tools that trace the exact circuit, and show why an answer came out as it did.
+
+36
+00:02:45,668 --> 00:02:47,795
+Even our measurements wear out.
+
+37
+00:02:47,795 --> 00:02:51,251
+Benchmarks saturate, or leak into the training data.
+
+38
+00:02:52,001 --> 00:02:53,351
+The scores go up.
+
+39
+00:02:53,351 --> 00:02:57,101
+Reliability in the messy, open world stays behind.
+
+40
+00:03:00,301 --> 00:03:02,144
+Good human data is finite.
+
+41
+00:03:02,144 --> 00:03:10,064
+And when models learn from the output of models, again and again, each generation can become narrower than the last.
+
+42
+00:03:10,814 --> 00:03:12,506
+This is model collapse.
+
+43
+00:03:12,506 --> 00:03:14,550
+The rare things vanish first.
+
+44
+00:03:17,750 --> 00:03:20,475
+And everything has its price in energy.
+
+45
+00:03:20,475 --> 00:03:24,904
+With full attention, twice the context means four times the work.
+
+46
+00:03:25,654 --> 00:03:30,105
+Compute, memory bandwidth and power decide how far this can grow.
+
+47
+00:03:33,305 --> 00:03:34,754
+Eleven problems.
+
+48
+00:03:35,504 --> 00:03:37,982
+But step back, and look at them together.
+
+49
+00:03:42,882 --> 00:03:44,249
+They are connected.
+
+50
+00:03:44,999 --> 00:03:49,731
+A model that knows what it does not know could ask for the right example.
+
+51
+00:03:49,731 --> 00:03:52,993
+A model with a true memory could keep on learning.
+
+52
+00:03:52,993 --> 00:03:56,894
+And one that understands causes could step outside the cloud.
+
+53
+00:03:58,094 --> 00:04:01,335
+Solve one of them, and the others begin to move.
+

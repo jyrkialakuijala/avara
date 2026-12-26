@@ -1,0 +1,1068 @@
+# word|priority 1..9|device, feasibility|what happens in the music
+## repetition
+repeat|9|Fm|the last figure of 3 to 5 notes returns once, unchanged, in the pause after the word
+again|8|Fm|only the head of the motif returns, softer
+echo|8|Sm|the last note returns three times, each 6 dB softer and with more room
+loop|7|Fm|a 4-note figure becomes an ostinato for the rest of the sentence
+cycle|8|Hm|a chord progression comes back to its first chord exactly as the thought closes
+pattern|7|Fm|a short rhythm is stated twice, then goes on under other notes
+copy|7|Fm|a second player repeats the figure in the same register, exactly
+copies of copies|6|Fm|each repetition loses its highest partial and its outermost note
+habit|4|Fm|the same accompaniment figure stays although the harmony changes
+routine|4|Rm|even strokes with no accent for two bars
+return|8|Fm|the opening motif of the film comes back in the tonic
+revolve|4|Sg|the pads travel from left to right and back once
+recur|5|Fm|the motif appears at equal distances of time, in new instruments
+rhythm|6|Re|one percussion layer becomes audible as a clear pulse
+refrain|5|Fm|the same closing phrase ends each chapter
+imitation|6|Fm|a canon: the second voice enters half a bar later
+twin|4|Fm|two equal instruments play the motif in unison, 1 m apart
+mirror|6|Pm|the motif is answered by its inversion
+reflection|5|Pm|the motif is played in retrograde, softly
+iteration|6|Fm|the motif repeats with one note improved each time
+generation|7|Fm|the motif passes to the next instrument, transposed by one scale step
+tradition|4|Fm|an old motif of the film in a low, plain setting
+rehearse|3|Fm|a figure begins, stops, and begins again complete
+recycle|3|Tm|notes of the last phrase return as grains
+memory loop|3|Fe|a phrase repeats with a fading leaky feedback
+## number
+one|8|Xg|everything goes but the soloist
+two|7|Xm|two voices in counterpoint, nothing else
+three|6|Pm|a figure of three notes, then three chords
+many|8|Xg|the number of players rises within 1 s
+few|7|Xg|only three plucked notes remain
+countless|6|Xg|a cloud of grains too dense to hear single notes
+million|5|Xe|grain density rises tenfold in 2 s
+zero|7|Zg|the music falls to silence for 1 s
+half|5|Rm|the note values are halved, or half the players stop
+double|7|Pm|the melody is doubled an octave (or nearest scale step) higher
+triple|3|Rm|the pulse divides in three
+pair|4|Pm|notes come in slurred pairs
+dozen|2|Rm|twelve even strokes in one gesture
+all|7|Xg|tutti on one chord
+none|6|Zg|the pads are released together
+only|5|Xg|the accompaniment stops under one held note
+both|4|Hm|two chords sound together, then resolve into one
+sum|4|Hm|single notes enter one by one and make a chord
+fraction|3|Pe|a small interval inside one scale step
+percent|2|Xg|that share of the players goes on
+average|3|Pm|the outer voices move to the middle register
+multiply|6|Xm|each stroke sets off two more, for three rounds
+exponential|7|Re|the onsets come at intervals that halve until they fuse
+count|4|Rm|a single even pulse, one stroke for each item named
+infinite|6|Pe|a Shepard glide that rises without arriving
+## growth
+grow|9|Dg|a crescendo of 6 dB in 4 s, with more upper partials
+rise|9|Pg|the pads climb by scale steps, tension rising
+increase|7|Xg|more onsets per second, at the same level
+expand|7|Sg|the spread goes from a point to the whole width
+swell|5|Dg|strings make one crescendo and decrescendo in 5 s
+bloom|6|Tg|the filter opens slowly on a full chord
+blossom|4|Tm|harp and celesta notes open upwards from a held chord
+sprout|3|Pm|a rising second, then a rising fifth, very soft
+seed|6|Pm|the first two notes of a motif that is heard whole only later
+develop|6|Fm|the motif is extended by one note each time
+evolve|7|Tg|the timbre changes from bowed to synthetic without a new attack
+accumulate|7|Xm|layers enter one by one and none leaves
+build|7|Xg|bass, then middle voices, then top voices enter
+mature|3|Tg|the brightness falls and the low strings gain body
+flourish|5|Pm|a fast ornamental run into a long note
+progress|7|Hm|the harmony moves by fifths, each chord one step brighter
+scale up|6|Pm|the same motif goes to a larger ensemble and wider intervals
+accelerate growth|4|Re|crescendo and accelerando together
+abundance|4|Xg|full pads, harp arpeggios across four octaves
+gain|4|Dg|3 dB more on the soloist
+strengthen|4|Tm|the bass is doubled an octave lower
+emerge|7|Dg|a voice becomes audible out of the pad, with no attack
+spread|6|Sg|a figure in the middle is taken up at the left and right
+surge|6|Dg|a crescendo of 1 s with cut-off at the top
+ripen|2|Hm|an added sixth warms a plain chord
+## decline
+collapse|9|Pg|all voices glide down and the texture ends on one low note
+fall|8|Pm|a descending line of five steps
+decay|8|De|every note loses its high partials first, slower in the bass
+fade|8|Dg|a decrescendo to nothing in 5 s
+shrink|6|Sg|the spread narrows from the whole width to a point
+narrow|7|Pm|the outer voices close in until one note is left
+decrease|6|Xg|fewer onsets per second
+lose|7|Fm|the motif returns with a note missing
+vanish|7|Zg|the highest voice stops without release, only its reverberation stays
+erode|5|Tg|the tone turns into noise from the top down
+wither|4|Tm|the vibrato dies, then the tone
+crumble|5|Xg|a chord breaks up into irregular low grains
+sink|6|Pg|the pads slide one scale step down
+weaken|4|Dg|each stroke is 2 dB softer than the last
+diminish|5|Hm|a diminished chord, decrescendo
+dissolve|6|Xg|the chord becomes a cloud of grains and thins out
+exhaust|4|Tm|the breath noise of the flute outlasts its tone
+drain|4|De|the low partials leave the pad in 3 s
+deplete|4|Xg|the plucked notes come further and further apart
+extinct|6|Zm|a motif is cut off and never comes back in the film
+ruin|4|Hm|open, hollow intervals without a third, low
+rust|2|Te|slow bow pressure noise on one string
+bankrupt|2|Pm|a fall to the lowest note, damped
+degrade|5|Te|the sample rate of a loop falls with each round
+melt|5|Pe|the notes of a chord glide into each other
+## motion
+move|6|Hg|the chord changes at once
+flow|7|Pm|legato eighth notes in the middle voices
+turn|6|Hm|a turn of four notes around the main note
+spin|5|Sm|a fast figure circles between left and right
+swing|4|Re|a pendulum of two chords, 2 s each
+jump|6|Pm|a leap of more than an octave
+leap|5|Pm|a leap up, then stepwise motion back
+climb|6|Pg|an arpeggio that goes higher in each wave
+crawl|4|Pe|a bass line in steps smaller than the scale, very slow
+run|5|Pm|a scale run of the piccolo
+walk|5|Rm|a pizzicato bass with even strokes
+dance|5|Rm|a light rhythm in 3 with an accent on the first
+drift|6|Pe|the tuning wanders by pink noise of 10 cents
+slide|5|Pe|a portamento of the cello between two notes
+shake|4|Tm|a tremolo of the strings for 1 s
+tremble|5|Tm|soft tremolo near the bridge
+vibrate|5|Te|the vibrato of one held note becomes wide, then narrow
+bounce|4|Re|strokes whose intervals shrink by a constant ratio
+roll|4|Rg|a timpani roll of 2 s
+push|3|Dm|an accent just before the beat
+pull|3|Hm|a suspended note is held before it resolves
+throw|2|Pm|a rising sweep, silence, one low stroke
+wander|5|Pm|a melody with no repeated direction, without bass
+migrate|5|Sg|the whole ensemble moves from left to right in 6 s
+circulate|4|Sm|a figure passes through four places in turn
+stop|8|Zg|all sound ends on the word, reverberation only
+## speed
+fast|7|Xg|sixteenth notes in the plucked instruments
+slow|7|Rm|the onsets become half as dense
+accelerate|8|Re|a pulse gets faster until it becomes a tone
+brake|4|Re|a pulse slows and stops
+sudden|8|Dg|a sforzando after near silence
+instant|6|Tm|one very short high stroke, dry
+gradual|5|Dg|a change of brightness stretched over the whole sentence
+rush|4|Pm|overlapping upward runs
+delay|5|Re|the resolution of a chord comes one beat late
+pause|6|Zg|the pulse stops, a held note goes on
+wait|6|Hm|a dominant chord is held without resolution
+hurry|3|Re|the strokes come a little ahead of the beat
+patience|5|Hg|one chord for 8 s with slow changes of timbre
+quick|4|Pm|a mordent on the harp
+steady|5|Re|a pulse without microtiming
+sprint|2|Rm|triplets against the beat, for 2 s
+lag|5|Sm|the right channel follows the left by 0.3 s
+race|5|Fm|two voices play the same line at different speeds
+momentum|4|Rm|the ostinato gains an additional bass stroke each bar
+idle|3|Tg|a quiet drone with slow beating
+urgent|6|Rm|repeated notes on one pitch, crescendo
+abrupt|4|Zg|the sound is cut in the middle of a phrase
+burst|5|Xg|twenty grains within 0.3 s
+lightning|4|Tm|a cymbal struck and damped at once
+leisurely|1|Rm|long notes with a small swell in each
+## height and direction
+up|6|Pg|the light and the grains move to the top register
+down|6|Pg|register falls by an octave or its nearest steps
+high|7|Pg|one harmonic of a violin, far above the rest
+low|7|Pg|the contrabass alone on its lowest string
+deep|8|Pg|a sub-octave enters below 60 Hz
+above|4|Pm|a descant over the held chord
+below|4|Pm|a second bass voice under the first
+top|3|Pm|the melody reaches its highest note and stays
+bottom|4|Pm|a scale ends on the lowest tonic
+summit|6|Hg|a full chord after a climb, with cymbals
+peak|7|Dg|the loudest moment, prepared for 10 s
+abyss|5|Sg|a low cluster with 4 s of reverberation, nothing above it
+surface|5|Tg|only the high, thin partials of the chord
+root|6|Hm|the root position of the chord sounds alone in the bass
+foundation|7|Hm|a pedal point enters and stays for the scene
+ascend|5|Pm|parallel chords rise step by step
+descend|5|Pm|a lament bass: four steps down from the tonic
+forward|4|Hm|a progression with clear direction to the dominant
+backward|6|Te|the last note is played in reverse
+left|3|Sg|the sound moves to the left
+right|3|Sg|the sound moves to the right
+centre|4|Sg|all voices draw together in the middle
+upside down|4|Pm|melody in the bass, bass figure in the treble
+level|2|Pm|a line stays on one pitch
+steep|2|Pm|wide intervals in one direction, quickly
+## space and place
+space|8|Sg|a wide, thin pad with long reverberation
+distance|7|Se|an instrument loses its direct sound and its treble
+near|6|Se|a dry, close plucked note
+far|6|Se|the same note answers from the depth of the hall
+outside|8|Hm|one voice leaves the scale while the others stay
+inside|6|Hm|the notes of the melody all lie between the voices of the chord
+edge|6|Hm|a melody stops on the leading note
+border|4|Tm|the timbre changes exactly at one pitch
+empty|7|Zg|open interval, low and high, nothing between
+full|5|Xg|every register is sounding
+open|7|Hm|a fifth-like interval without a third
+closed|5|Tg|the filter closes, the room becomes dry
+room|3|Se|early reflections become audible
+hall|2|Se|the reverberation time doubles
+universe|6|Sg|slow pads over eight octaves, scattered glitter
+world|6|Xg|the whole orchestra, softly
+horizon|5|Pm|one long level note, a second one very far above
+desert|4|Tg|a dry, thin note without vibrato, wind noise
+forest|4|Sm|short woodwind calls from different directions
+mountain|5|Dg|low brass chord in wide spacing
+valley|3|Pm|a line goes down and up again, symmetrically
+island|4|Sg|one voice in the middle with silence around it
+city|3|Rm|interlocking rhythms in several layers
+home|8|Hm|the tonic chord in root position, warm and near
+threshold|5|Hm|a held dominant, then a new key
+## size
+large|6|Tg|low register, slow attack, wide spacing
+small|6|Tm|one soft note of the celesta
+huge|6|Dg|full brass and bass, slow
+tiny|6|Tm|a single high grain, very soft
+microscopic|4|Pe|intervals of a few cents, close to the ear
+giant|4|Rm|slow strokes of the gran cassa, 3 s apart
+wide|4|Sg|the voices go to the outer left and right
+thin|4|Xg|a single line without accompaniment
+thick|4|Xg|closely spaced low chords
+long|5|Rm|one note held through the whole sentence
+short|4|Rm|staccato
+heavy|6|Tm|contrabass and bass drum together, slow decay
+light weight|5|Tm|pizzicato and harp harmonics
+dense|5|Xg|a cluster of all scale steps in one octave
+sparse|5|Xg|single notes with 2 s between them
+massive|4|Dg|a slow tutti chord, low instruments first
+grain|5|Xg|one audible grain, then a stream
+atom|5|Te|a pure tone, very short
+detail|4|Tm|a fine figure of the piccolo over a soft pad
+fine|2|Tm|high strings, divided, very soft
+broad|2|Hm|wide spacing, long bows
+scale|6|Pm|the scale of the piece is played once from bottom to top
+proportion|3|Pm|two intervals of the same ratio in different registers
+ocean of data|5|Xg|a grain cloud that fills up from the bass
+handful|5|Xm|five separate plucked notes, one for each thing
+## light
+light|9|Tg|the brightness opens and a high octave joins
+shine|5|Tm|a bowed vibraphone or glass-like partials
+glow|6|Tg|warm pad with slow beating
+spark|7|Tm|one high struck note with a short tail
+flash|6|Tm|a bright stroke with an immediate decrescendo
+star|6|Pm|single high notes at irregular distances
+sun|5|Hm|a bright major-like chord in wide spacing
+sunrise|7|Hm|the chord grows from the bass up while the filter opens
+dawn|5|Tg|soft high strings before any bass
+bright|6|Tg|brightness up by 0.3
+brilliant|4|Tm|celesta doubling and shimmer
+clear|6|Hm|the dissonances resolve and the reverberation shortens
+transparent|4|Xg|the middle voices leave, outer voices stay
+shimmer|4|Te|fast amplitude modulation of the high partials
+glitter|4|Xm|random high notes of the chord, very short
+ray|3|Pm|one rising arpeggio to a single high note
+beacon|3|Rm|the same high note once every 3 s
+reveal|7|Hm|a hidden middle voice is suddenly alone
+illuminate|4|Tg|the soloist's upper partials rise by 6 dB
+colour|5|Tg|the same chord passes through three timbres
+rainbow|3|Pm|a glissando through the partials of one root
+gold|3|Tm|horns in thirds-like intervals, soft
+visible|3|Tg|the attack of the notes becomes clear
+moon|5|Tm|a bass flute over a still pad
+candle|2|Te|one tone with small irregular fluctuations
+## dark and colour
+dark|8|Tg|the filter closes, low register only
+shadow|7|Tm|a muted instrument doubles the melody a beat later
+night|6|Hg|slow, low chords, sparse high notes
+black|4|Pg|only sounds under 200 Hz
+white|3|Te|filtered noise, all frequencies alike
+red|3|Tm|a close brass chord with strong partials
+blue|4|Hm|a lowered seventh-like step in the melody
+green|2|Tm|woodwinds in soft parallel intervals
+grey|3|Tg|brightness and dynamics flat for a sentence
+hidden|6|Pm|the motif lies in a middle voice
+invisible|4|Dg|a tone so soft that it is noticed only when it ends
+secret|4|Tm|a phrase whispered in breath noise
+opaque|6|Tg|a thick, filtered pad in which no voice can be told apart
+blind|2|Zg|the pads stop; only single tactile strokes
+eclipse|4|Tg|the high partials are covered and come back in 4 s
+fog|5|Se|only reverberation, no direct sound
+blur|5|Pe|voices detune by 15 cents
+smoke|3|Te|slowly moving band noise over a low note
+dusk|3|Tg|brightness falls over 8 s
+dim|3|Dg|4 dB less, softer attacks
+obscure|3|Hm|a chord with no clear root
+vague|3|Hm|parallel whole-step-like chords
+mystery|6|Hm|two unrelated chords alternate slowly
+puzzle|4|Fm|fragments of the motif in the wrong order
+solve|7|Fm|the fragments fall into order and cadence
+## time
+time|7|Rm|a clock-like pulse enters softly
+now|6|Dm|one clear stroke exactly after the word
+past|6|Tg|an earlier motif, filtered and far away
+future|6|Hm|an unresolved bright chord with rising top voice
+history|6|Fm|motifs of earlier scenes in their order, shortened
+memory|8|Fm|the first motif of the film returns, softer and with more room
+moment|4|Zg|0.5 s of silence, one note
+second|3|Rm|strokes exactly 1 s apart
+hour|3|Tm|a bell
+day|3|Hm|an arch from soft to bright to soft
+year|3|Fm|four chords, one for each season
+century|3|Rm|very slow bass notes, one for each step
+ancient|5|Tm|a drone and a melody without vibrato
+modern|3|Tg|the orchestra passes into synthesizers
+old|4|Tm|low strings, little brightness
+new|7|Hm|a chord that has not been heard before in the film
+young|3|Tm|high woodwinds, light staccato
+always|4|Hm|a pedal point under changing chords
+never|4|Zm|an expected resolution does not come
+sometimes|2|Xm|a figure sounds at only some of its places
+once|3|Fm|a figure is heard one single time
+until|2|Hm|a progression stops just before its goal
+early|2|Rm|an entry half a beat before it is expected
+late|3|Rm|an entry after the beat
+eternal|5|Hg|one consonant chord without audible beginning or end
+## beginning and end
+begin|8|Pm|the soloist alone starts the motif
+start|5|Rm|the first stroke of a new pulse
+origin|6|Hm|the lowest root alone, then its partials one by one
+birth|6|Pm|a rising second out of silence
+first|5|Pm|the first note of the scale
+last|6|Zg|a final note rings with nothing after it
+end|8|Hm|a full cadence on the tonic
+finish|4|Rm|two chords and a rest
+close|4|Hm|the voices move to a unison
+complete|7|Hm|the missing note of an earlier chord is added
+final|4|Dg|the last chord fades as one
+opening|3|Tg|the filter opens from the bass up
+launch|4|Pm|a rising sweep into a tutti
+introduce|3|Tm|a new instrument plays its phrase alone
+create|6|Xm|single notes gather and become a chord
+invent|4|Pm|an unusual interval becomes a motif
+found|2|Hm|a pedal note is set for the chapter
+renew|4|Fm|the motif in a new scale
+restart|4|Fm|silence, then the opening again
+result|4|Hm|the chord that the last progression prepared
+conclude|3|Hm|dominant, then tonic
+goal|5|Hm|the harmony reaches the key that was hinted at
+destiny|2|Hm|a bass line that cannot but end on the tonic
+prelude|2|Hm|free arpeggios before the pulse starts
+aftermath|4|Se|only reverberation and one low note
+## calm and silence
+silence|9|Zg|1.5 s without any sound
+quiet|7|Dg|solo instrument only, very soft
+calm|7|Hg|one consonant chord, no new onsets
+peace|7|Hm|pure tuning on the harmonics of the tonic
+still|5|Hg|the motion falls to zero under a held chord
+rest|5|Zg|a rest of one bar in the accompaniment
+sleep|5|Rm|two chords in the rhythm of slow breathing
+dream|6|Hm|chords without roots and a wide, slow vibrato
+soft|4|Dg|attacks of more than 0.1 s
+gentle|4|Tm|harp and flute, no low strokes
+whisper|5|Te|breath noise shaped like a phrase
+hush|3|Dg|a quick decrescendo to a very soft pad
+relax|5|Hm|a suspension resolves downwards
+breathe|7|De|the whole ensemble swells and sinks once in 5 s
+balance|7|Hm|bass and top voice move in contrary motion by equal steps
+settle|3|Rm|the last strokes come further apart
+lull|1|Rm|a rocking figure of two notes
+meditate|3|Tg|a drone with slowly changing partials
+serene|3|Hm|high, soft, wide chords
+solitude|6|Sg|one voice in a large room
+pure|5|Ue|a chord in small whole-number ratios, no beating
+simple|7|Xg|everything reduces to a single line
+plain|2|Tm|no vibrato, no ornaments
+comfort|4|Hm|a warm chord in the middle register
+refuge|2|Sg|the room becomes small and near
+## tension and conflict
+tension|9|Hg|dissonance grows for 8 s
+conflict|8|Hm|two keys at the same time
+problem|7|Hm|a tritone-like interval stays open
+crisis|7|Dg|a dissonant tutti chord, then silence
+pressure|7|De|a low note grows without changing its pitch
+stress|4|Tm|bows near the bridge
+struggle|6|Pm|a rising line falls back twice and gets there the third time
+resist|5|Hm|the bass stays although the harmony pulls away
+break|7|Tm|a sharp stroke; the figure ends in the middle
+crash|6|Tg|cymbals and low piano strings
+clash|5|Hm|a small second-like interval, loud and short
+collision|5|Sm|two lines from left and right meet on one stroke
+friction|6|Te|rough bow noise with beating partials
+opposite|5|Pm|high and low, loud and soft alternate
+against|4|Rm|3 against 2
+obstacle|4|Pm|a melody runs into the same note again and again
+barrier|3|Pm|a rising line cannot get past one pitch
+fail|7|Hm|a cadence goes to the wrong chord
+error|6|Hm|one wrong note in a familiar motif
+mistake|4|Pm|a wrong note is corrected at once
+fragile|7|Tm|a high tone near the limit of breaking
+critical|4|Hg|the most tense chord of the scene, held
+extreme|4|Pg|the highest and lowest registers only
+snap|3|Tm|a Bartók pizzicato
+resolve|8|Hm|the dissonance held since the last scene resolves
+## joy
+joy|7|Hm|a rising major-like arpeggio with light strokes
+happy|5|Rm|dotted rhythm, bright timbre
+hope|9|Hm|the third of the chord rises by a small step and the filter opens
+laugh|3|Pm|a quick staccato descent of the woodwinds
+play|5|Pm|two instruments throw a figure to each other
+celebrate|4|Rm|brass and timpani in short rhythms
+triumph|6|Dg|the main motif in tutti, note values doubled
+victory|5|Hm|a plagal cadence in brass
+win|3|Pm|a rising fourth-like leap to the tonic
+success|5|Hm|the expected cadence comes, bright
+delight|3|Tm|a trill of the celesta
+smile|3|Hm|a gentle raised step in the middle voice
+warm|5|Tg|low strings with slow vibrato
+bless|1|Hm|a soft plagal cadence
+excitement|5|Xg|more onsets, tremolo, crescendo
+enthusiasm|3|Pm|phrases that overlap instead of waiting
+free|7|Rm|the melody leaves the pulse
+liberty|3|Pm|a cadenza of the soloist
+relief|7|Hm|a long dissonance resolves, 6 dB softer
+satisfy|3|Hm|a full cadence with the third on top
+fun|2|Rm|syncopation
+humour|2|Zm|a grand preparation, then one tiny note
+optimism|4|Hm|each phrase ends one step higher than the last
+reward|4|Tm|a bright chord after a long line
+sweet|2|Hm|parallel sixth-like intervals
+## sadness
+sad|6|Hm|the third of the chord falls by a small step
+sorrow|4|Pm|a sighing figure: accented note, step down
+grief|4|Tm|a solo cello in its high register
+tear|3|Pm|one falling drop of the harp
+cry|4|Pe|a glide up and slow fall of the soloist
+lonely|7|Sg|a solo voice, and its answer does not come
+loss|7|Fm|the accompaniment stays, the melody is missing
+regret|3|Fm|the earlier motif in darker harmony
+farewell|4|Hm|the voices leave one after another
+missing|6|Zm|a rest in the place of the main note
+pain|5|Hm|a sharp dissonance on the beat, slow resolution
+hurt|2|Hm|an accented small second-like interval
+suffer|3|Pm|a chromatic descent in the bass
+melancholy|4|Hm|a bright chord followed by its dark relative
+mourn|3|Rm|slow march rhythm, muted
+abandon|3|Zg|the soloist goes on after everybody has stopped
+wound|2|Tm|a scratch of the bow, a soft note after it
+despair|3|Hm|a descending sequence without cadence
+nostalgia|4|Fm|the first motif with slow tape-like pitch drift
+weep|2|Pm|falling second-like steps, overlapping
+disappoint|4|Hm|a deceptive cadence, decrescendo
+sigh|3|Tm|breath and a falling step
+pity|1|Hm|a soft suspension
+longing|5|Hm|a rising sixth-like leap that does not resolve
+forgotten|6|Fm|a motif with half its notes silent
+## fear
+fear|7|Tm|tremolo of low strings, very soft
+danger|8|Hm|a low repeated note with a tritone-like interval above it
+threat|5|Dg|a low crescendo without a stroke at the end
+warning|6|Rm|two short strokes, repeated once
+alarm|5|Pm|two alternating high notes
+terror|2|Xg|a high cluster, crescendo
+panic|3|Xg|fast unrelated figures in all instruments
+risk|6|Hm|a consonant chord with one unstable note
+unknown|8|Hm|a chord from outside the scale of the scene
+strange|5|Ue|the scale changes to another number of steps
+nightmare|2|Pe|a familiar motif with bent intervals
+monster|1|Tg|very low synthesizer with subharmonics
+trap|3|Hm|a progression that always returns to the same dissonance
+poison|2|Hm|one voice slowly goes out of tune in a pure chord
+storm coming|3|Rg|a distant timpani roll
+suspense|6|Hm|a high held note over silence
+anxiety|4|Rm|an irregular fast pulse
+worry|3|Pm|a figure circles around one note
+shock|5|Dg|a stroke out of silence, then nothing
+scream|1|Pe|a very high glide of the strings
+haunt|3|Fm|a motif returns where it does not belong
+escape|4|Pm|a fast rising line ends in open space
+protect|5|Xg|soft pads surround the soloist
+safe|6|Hm|low consonant chord, no movement
+brave|3|Pm|a horn plays a rising fifth-like interval alone
+## closeness
+love|7|Hm|two voices move in parallel and end in unison
+friend|4|Pm|a second instrument joins the soloist
+together|8|Xg|separate lines come into the same rhythm
+trust|6|Hm|a voice leans on a suspension and it is resolved
+care|4|Tm|very soft attacks, near
+embrace|2|Pm|two outer voices close around the melody
+touch|6|Tm|one near, dry note where the hand meets the thing
+heart|5|Rm|a double stroke, low, once every second
+kiss|1|Hm|two notes meet in a unison
+family|4|Hm|the same motif in four registers
+mother|2|Tm|a lullaby rhythm, alto flute
+child|4|Tm|the motif on a celesta, high and simple
+help|4|Pm|a second voice finishes the phrase of the first
+give|3|Fm|a motif is handed to another instrument
+share|5|Fm|one melody divided between two players
+promise|4|Hm|the dominant of the key that will end the film
+belong|3|Hm|a foreign note is taken into the chord
+welcome|2|Hm|an open chord with rising top voice
+invite|2|Pm|a phrase that ends like a question
+meet|5|Sm|voices from left and right arrive in the middle
+marry|1|Fm|two motifs sound at once and fit
+kind|1|Hm|warm middle register, no accents
+listen|6|Zg|the music thins out to one faint note
+answer|7|Pm|the second half of a phrase, in another instrument
+question|8|Pm|a phrase that ends on the second step of the scale
+## wonder
+wonder|7|Hm|a chord moves up by a third-like step, soft
+beauty|5|Tm|a long melody of the cello
+magic|4|Tm|celesta and harp harmonics over a changed chord
+miracle|3|Hm|an unexpected bright chord after dark ones
+awe|5|Dg|sudden soft tutti in a large room
+amaze|3|Pm|a rising sweep with an open end
+discover|8|Hm|the harmony opens into a new key as one new voice enters
+surprise|7|Hm|a deceptive cadence with a sforzando
+explore|6|Pm|the melody tries out new registers one by one
+curious|6|Pm|short rising questions of the woodwinds
+imagine|6|Hm|the scale becomes one without a clear tonic
+inspire|4|Tg|a breath-like swell before the melody
+genius|2|Fm|two earlier motifs prove to fit together
+grand|4|Dg|wide brass chords
+splendour|1|Tm|full chord with bells
+sublime|2|Se|very high and very low, a long room
+extraordinary|5|Hm|a chord far from the tonic, held bright
+rare|7|Xm|one high note that does not come again
+unique|4|Tm|an instrument that is heard only here
+perfect|5|Ue|a pure interval without beating
+ideal|3|Ue|the tuning moves onto exact harmonics
+elegant|2|Pm|a line with small steps and one leap
+poetry|3|Rm|the pulse follows the rhythm of the words
+art|3|Tm|a short solo with full expression
+vision|3|Hm|a hint of the final chord
+## certainty and doubt
+certain|6|Hm|dominant and tonic, firmly
+uncertain|8|Hm|two possible chords alternate, neither is confirmed
+doubt|7|Pm|a note oscillates between two steps
+true|7|Ue|the chord locks into pure tuning
+false|6|Pe|the motif with one interval out of tune
+lie|4|Pe|the motif is right but the bass contradicts it
+maybe|3|Hm|a suspended chord
+probable|5|Xe|notes are chosen at random, one more often than others
+random|6|Xe|notes with pink-noise pitch and time
+guess|5|Pm|three different notes are tried in succession
+prove|5|Hm|a sequence of cadences, each stronger
+believe|3|Hm|a hymn-like progression
+hallucinate|7|Pe|the melody goes on convincingly while the harmony no longer supports it
+illusion|5|Pe|a missing fundamental: the bass is heard but not played
+confuse|4|Rm|two pulses that do not fit
+hesitate|5|Zm|a phrase stops before its last note
+decide|6|Hm|a suspended chord goes clearly one way
+choose|7|Pm|two lines begin together, one continues
+confident|4|Dg|firm attacks, stable pulse
+honest|3|Tm|one instrument, dry, no vibrato
+verify|5|Fm|the motif is repeated in unison by a second player
+assume|2|Hm|the bass is left out and only suggested
+exact|5|Re|strokes without any microtiming
+approximate|3|Re|the players enter a little apart
+paradox|4|Pe|a scale that seems to rise and ends lower
+## order
+order|7|Fm|scattered notes align to a pulse and a chord
+structure|6|Hm|a clear four-part setting
+system|4|Fm|several ostinatos that fit together
+grid|4|Re|strictly even plucked notes
+symmetry|6|Pm|the figure is the same forwards and backwards
+rule|3|Hm|a strict two-part counterpoint
+law|3|Hm|a bass pattern that cannot be changed
+logic|5|Hm|each chord keeps two notes of the one before
+sequence|5|Pm|a figure repeated one step higher each time
+line|3|Pm|a single legato voice
+circle|6|Hm|a circle of fifth-like steps back to the start
+square|4|Rm|four equal phrases of four strokes
+triangle|2|Tm|a triangle stroke; three notes in turn
+sort|5|Pm|random notes are rearranged from low to high
+organize|3|Xm|single entries become a chorale
+plan|4|Fm|the outline of the later melody in long notes
+design|3|Fm|a motif is put together from its intervals
+architecture|4|Hm|chords stacked from the bass up in even intervals
+layer|7|Xm|one register enters for each layer that is named
+step by step|6|Pm|a scale with one note for each step
+list|3|Rm|one soft stroke for each item
+category|2|Tm|each group gets its own instrument
+stable|6|Hm|the tonic in the bass, no movement
+regular|3|Rm|equal note values
+precise|3|Rm|short, dry, exactly placed notes
+## chaos
+chaos|7|Xg|all instruments with unrelated figures, high tension
+noise|7|Te|pink noise rises behind the notes
+mess|3|Xm|overlapping fragments
+disorder|3|Rm|the pulse dissolves
+complex|6|Xm|five independent voices
+explosion|6|Dg|gran cassa, then grains flying outwards
+scatter|5|Sg|grains spread from one point to all places
+shatter|4|Tm|a bright chord breaks into short high notes
+turbulence|5|Xe|grain density and pitch modulated by 1/f noise
+entropy|6|Fe|a motif is permuted a little more in each repetition
+swarm|5|Xg|a cloud of short notes that moves together
+crowd|4|Xg|many instruments speak at once, softly
+flood|5|Xg|the pad rises over the melody until it covers it
+overflow|3|Dg|an arpeggio goes past its top note and spills down
+wild|3|Pm|piccolo runs and leaps
+unstable|5|Hg|chords that never reach a root position
+irregular|3|Rm|groups of 2, 3, 5 and 7 strokes
+interference|6|Te|two close frequencies beat against each other
+distort|4|Te|soft clipping adds odd partials
+corrupt|4|Fe|notes of the motif are replaced at random
+tangle|2|Pm|voices cross again and again
+maze|3|Hm|a progression with several false returns
+riot|1|Xg|loud unpitched strokes everywhere
+fluctuate|3|De|the level wanders by 1/f noise
+mutation|6|Fm|one interval of the motif changes and stays changed
+## connection
+connect|9|Pm|two separate notes are joined by a line and become a chord
+link|5|Pm|a common note is held between two chords
+bridge|6|Hm|a modulation over a common chord
+network|7|Sm|a figure passes between places all over the stage
+relation|4|Pm|two motifs are heard to share an interval
+union|4|Hm|all voices reach a unison
+merge|6|Tg|two timbres become one
+join|4|Xm|a new voice enters on the same note
+combine|5|Fm|two motifs in counterpoint
+integrate|4|Hm|the foreign voice comes into the scale
+interact|4|Pm|two instruments imitate each other
+communicate|5|Pm|call and response
+message|5|Pm|a short signal travels from left to right
+signal|6|Tm|a clear short figure in one high instrument
+transmit|3|Sm|a figure fades in one place while it grows in another
+weave|3|Pm|crossing lines in the middle voices
+thread|4|Pm|one voice can be followed through all chords
+chain|4|Hm|a chain of suspensions
+web|3|Sm|soft plucked notes from all directions
+bond|2|Hm|two notes that always move together
+harmony|7|Hm|a full consonant chord spreads out
+agree|4|Rm|two rhythms become the same
+cooperate|4|Fm|the melody needs all instruments, one note each
+synchronize|7|Re|many free pulses lock into one
+resonate|7|Te|one stroke makes a chord sound in sympathy
+## separation
+separate|6|Sg|one chord splits to the left and right
+divide|6|Pm|one voice becomes two that move apart
+split|5|Pm|a unison opens into two lines
+cut|6|Zg|the sound is cut with a dry stroke
+gap|7|Zm|the middle register is empty between high and low
+isolate|5|Xg|one instrument stays when the others leave
+distant relation|1|Hm|a chord with no common note
+fragment|5|Fm|only pieces of the motif, with rests
+remove|5|Xm|one layer goes and its absence is heard
+detach|3|Rm|legato becomes staccato
+apart|3|Sg|two voices at the far left and right
+divorce|1|Pm|parallel voices go in contrary directions
+diverge|5|Pm|two lines from one note go apart steadily
+branch|6|Pm|a line forks at each phrase
+exclude|2|Xm|one pitch class is left out from here on
+reject|3|Dm|a short, damped, dissonant stroke
+isolation|3|Sg|a solo in a dry room
+difference|5|Tm|the same phrase in two timbres
+contrast|6|Dg|soft and loud, high and low, in two seconds
+unlike|1|Tm|timbre changes from bowed to struck
+individual|4|Tm|one player steps out of the section
+alone|7|Zg|the soloist without any room or chord
+filter|5|Te|a sweep lets only one band through
+select|5|Xm|of many notes three go on
+opaque wall|1|Tg|low-passed sound from behind something
+## water
+water|6|Pm|flowing harp arpeggios
+ocean|7|Dg|long swells of the pads, 8 s each
+sea|4|Dg|low swells with soft noise crests
+wave|8|Dg|one crescendo and decrescendo travels across the stage
+river|5|Pm|continuous eighth notes in one direction
+rain|6|Xg|random short plucked notes, dense and soft
+drop|6|Tm|one plucked note with a pitch that rises at its end
+tide|5|Dg|a slow swell over the whole scene
+stream|4|Pm|a thin line of quick notes
+ice|5|Tm|glass-like high notes without vibrato
+snow|4|Xg|sparse, very soft high grains
+flood of rain|1|Xg|the grain cloud gets denser and louder
+dive|4|Pg|a fast descent, then filtered sound
+float|5|Rm|chords without bass or pulse
+swim|2|Pm|smooth phrases with regular breath
+boil|3|Xg|low bubbling grains, more and more
+evaporate|3|Pg|the notes rise and lose their body
+freeze|7|De|the current sound is held unchanged
+thaw|2|Pe|a held chord begins to move again, note by note
+splash|2|Tm|a short cymbal with harp notes
+bubble|3|Pe|short rising sine glides
+fountain|2|Pm|arpeggios go up and fall back
+whirlpool|3|Sm|a descending figure that circles faster
+shore|2|Dg|noise-like swells on one side
+leak|4|Xm|single notes drop out of a held chord
+## air and weather
+air|5|Te|breath noise and open harmonics
+wind|6|Te|band noise whose centre frequency wanders
+storm|7|Xg|timpani rolls, tremolo, high tension
+thunder|5|Dg|gran cassa with a long low decay
+cloud|6|Xg|a soft grain cloud in the middle register
+sky|5|Sg|high, wide strings
+breeze|2|Te|a soft flute with much air
+hurricane|2|Sm|noise and tremolo circle around the listener
+climate|4|Hm|the mode changes slowly over the scene
+season|4|Hm|the harmony moves to a neighbouring key
+spring|5|Pm|light rising figures of the woodwinds
+summer|3|Tg|warm, full, slow chords
+autumn|3|Pm|descending lines in warm timbre
+winter|4|Tm|thin high sounds, long rests
+fly|6|Pm|a high melody over a moving accompaniment
+soar|4|Pm|a long rising phrase of the strings
+bird|5|Pm|short trills of the piccolo
+wing|2|Rm|fluttering repeated notes
+balloon|1|Pe|a slow upward glide
+breath|6|Te|one audible intake before the phrase
+dust|4|Xg|hardly audible high grains
+sand|3|Te|fine noise grains
+atmosphere|4|Tg|a pad without melody
+pollution|3|Hm|a dissonant noise layer covers a clear chord
+weather|2|Hg|tension and brightness wander
+## heat and cold
+fire|6|Xg|crackling grains over a rough low tone
+burn|5|Te|a tone with growing distortion
+flame|3|Pm|quick flickering figures
+hot|4|Tg|bright brass-like partials
+heat|4|Te|faster and faster beating
+cold|6|Tm|harmonics without vibrato
+warmth|4|Tg|the low middle register fills in
+explode|4|Dg|a stroke with all instruments, then the room
+ash|2|Zg|thin noise after a loud passage
+ignite|5|Tm|one struck note sets off a tremolo
+temperature|3|Te|the speed of random grains follows the value
+cool|3|Tg|the brightness falls and vibrato stops
+smoulder|1|Dg|a low note with small swells
+volcano|3|Dg|a very long crescendo from the bass
+blast|2|Dg|full brass, one stroke
+furnace|1|Te|a rough drone
+lava|1|Pe|thick low glides
+steam|3|Te|a hiss with a fast attack
+electricity|5|Te|a buzzing tone of many equal partials
+glowing|2|Tg|a warm chord with a slow filter
+spark of life|3|Tm|one high note, then the first pulse
+fuel|3|Rm|a rhythmic bass begins and drives the rest
+extinguish|4|Zg|a tremolo is damped at once
+radiate|4|Sg|a note spreads from the middle to all sides
+laser|2|Te|one narrow, steady pure tone
+## matter
+stone|4|Tm|dry low marimba strokes
+rock|3|Rm|a heavy, regular beat
+metal|5|Tm|bell-like inharmonic partials
+iron|3|Tm|anvil-like stroke with short decay
+steel|3|Tm|a bowed metal plate
+glass|5|Tm|glass harmonica, slow attack
+wood|4|Tm|xylophone and wood block
+earth|5|Pg|deep strings, slow
+crystal|4|Ue|pure high intervals, struck
+diamond|2|Tm|a very high pure note with slow decay
+silk|2|Tm|divided strings, muted
+paper|2|Te|short dry noise strokes
+soil|2|Tg|a dark low pad
+silicon|4|Tg|clean electronic short tones
+solid|4|Hm|block chords in root position
+liquid|4|Pe|glides between all notes
+gas|3|Xg|a thin cloud with no fixed pitch
+hard|3|Tg|hard mallets, sharp attack
+rough|5|Hg|beating intervals in the low register
+smooth|5|Pm|legato without audible attacks
+sharp|3|Tm|a short high accent
+hollow|4|Tm|a clarinet-like tone with odd partials only
+elastic|3|Pe|a pitch bends away and springs back
+brittle|3|Tm|very short, dry high notes
+magnet|3|Pe|free notes are drawn to one pitch
+## living nature
+nature|4|Tm|woodwinds and strings, no synthesizers
+life|7|Rm|a soft irregular pulse begins
+tree|5|Pm|a line branches upwards into many voices
+leaf|3|Pm|one light falling figure
+flower|3|Hm|a chord opens from its middle to both sides
+animal|2|Rm|a quick asymmetrical rhythm
+insect|3|Te|a fast tremolo at high pitch
+fish|2|Pm|quick darting figures in the middle register
+whale|3|Pe|long low glides in a large room
+wolf|2|Pe|a long rising and falling glide of a horn
+horse|2|Rm|a triplet gallop
+butterfly|2|Pm|irregular light trills
+species|4|Tm|each group of instruments has its own version of the motif
+evolution|7|Fm|the motif changes by selection: each repetition keeps what fits the chord
+nest|1|Pm|a small figure inside a soft chord
+garden|1|Pm|several gentle figures side by side
+harvest|3|Xm|the figures of earlier scenes are gathered into one chord
+hunt|2|Rm|horn calls and a fast pulse
+wilderness|2|Sg|distant calls, no chord
+predator|2|Pm|a low motif comes closer under a light one
+ecosystem|4|Fm|ostinatos that depend on each other; if one stops, the next one does
+adapt|7|Hm|the motif keeps its contour and takes the new scale
+survive|5|Fm|one voice goes on after all the others have ended
+bee|2|Te|a buzzing tone moves across the stage
+coral|1|Xm|slow layers of small notes settle on a chord
+## body
+body|3|Tm|low, warm strings with body resonance
+hand|3|Tm|five plucked notes
+eye|2|Tg|the filter opens like an iris
+ear|3|Se|the sound comes very near to one side
+voice|6|Tm|the basso profondo or a vowel pad enters
+pulse|7|Rm|a regular low stroke at the speed of a heart
+heartbeat|6|Rm|double strokes that slow or quicken with the story
+blood|2|Rm|a throbbing low note
+bone|2|Tm|dry xylophone notes
+skin|1|Tm|a soft drum touched with the fingers
+nerve|3|Te|a high fast tremor
+brain|5|Xm|many small signals between places
+muscle|2|Dm|strong bow strokes
+step|4|Rm|two low pizzicato notes
+sick|3|Pe|slightly detuned, slow vibrato
+heal|6|Hm|a detuned chord slowly comes into tune
+health|3|Hm|stable, in tune, clear pulse
+fever|2|Te|fast tremolo with rising pitch
+cell|4|Fm|a motif of two notes from which everything is made
+gene|4|Fm|a four-note code repeated in changing order
+virus|4|Fm|a foreign figure appears in one voice after another
+grip|2|Dm|an accent held without decay
+eat|1|Rm|short repeated strokes
+speak|4|Pm|an instrument follows the melody of the sentence just spoken
+sing|5|Pm|a legato melody of the voice
+## knowledge
+know|6|Hm|the familiar motif in clear harmony
+think|6|Pm|slow broken chords with rests
+idea|8|Tm|one bright new interval over a still chord
+understand|8|Hm|a confusing texture turns into one plain chord
+learn|8|Fm|a figure is played with mistakes, then better, then right
+teach|4|Fm|one instrument plays, another repeats
+remember|7|Fm|an early motif at half speed
+forget|8|Fe|the motif loses notes at random until only its rhythm is left
+mind|3|Sg|a pad around the listener
+reason|5|Hm|a clear progression of related chords
+logic step|1|Hm|one common-note modulation
+intuition|3|Hm|a jump to the right chord without preparation
+meaning|5|Fm|a motif is heard with its harmony for the first time
+concept|3|Hm|a single abstract chord
+theory|3|Pm|a plain two-part canon
+science|4|Tm|exact pizzicato and clear tones
+experiment|5|Fm|the same motif in three different harmonies
+measure|5|Rm|equal strokes like marks on a ruler
+observe|4|Zg|the music holds still
+explain|4|Fm|a complex chord is played note by note
+study|2|Pm|a repeated exercise figure
+book|2|Fm|a slow narrative melody
+word|4|Pm|a figure with the rhythm of the word
+language|5|Pm|phrases with speech rhythm
+wisdom|3|Tm|low, slow, few notes
+## computing
+data|7|Xg|a stream of short electronic grains
+computer|5|Tg|the electronic side comes in
+algorithm|5|Fe|a rule changes the motif audibly, step by step
+program|3|Rm|a strict sequence of electronic notes
+code|4|Rm|short and long notes in groups
+digital|4|Te|the pitch moves in steps, not in glides
+binary|4|Rm|only two pitches
+bit|4|Tm|one very short click-like note
+robot|4|Tg|rigid rhythm, synthetic tone
+artificial|4|Tg|an orchestral chord becomes synthetic
+intelligence|4|Xm|separate lines begin to answer each other
+training|6|Fm|many quick repetitions of a figure, each closer to its goal
+prediction|6|Hm|the harmony sets up a chord, and it comes
+benchmark|4|Rm|the same test phrase for each player
+error signal|2|Hm|a dissonance whose size follows the error
+converge|8|Pm|voices from all registers approach one note
+optimize|6|Pm|a wandering line takes a shorter way each time
+search|6|Pm|a figure tries several directions and turns back
+attention|7|Dg|one voice gets louder while the others withdraw
+context|4|Hm|the same note over three different chords
+token|3|Tm|single equal plucked notes, one after another
+parameter|3|Xg|very many soft voices
+overload|4|Xg|too many onsets, then a cut
+crash of a system|2|Zg|a loop gets stuck and stops
+simulation|3|Tg|an orchestral passage repeated by synthesizers
+## machine and work
+machine|6|Rm|several mechanical ostinatos lock together
+engine|5|Rm|a fast low pulse starts up
+wheel|3|Rm|a rotating figure of six notes
+gear|3|Rm|two pulses in the ratio 3 to 2
+clock|6|Rm|a tick exactly once per second
+factory|3|Rm|repeated metallic strokes in layers
+tool|2|Tm|a short metallic sound
+work|4|Rm|steady strokes with accents
+construct|4|Xm|motif upon motif into a chord
+repair|5|Hm|the wrong note of the motif is replaced by the right one
+automatic|3|Re|the figure goes on unchanged when all else changes
+switch|5|Tm|a click; the texture changes at once
+button|1|Tm|one short click
+lever|1|Pm|a small move in the bass, a large one above
+hammer|3|Tm|hard strokes of the timpani
+train|3|Rm|a regular four-stroke rhythm gets faster
+car|1|Pe|a tone rises through three gears
+rocket|3|Dg|low noise and a rising glide
+ship|2|Rm|a slow rocking bass
+weapon|1|Tm|a dry snare stroke
+industry|3|Rm|heavy strokes with metal
+technology|3|Tg|more of the synthesizers
+efficient|6|Xm|the same melody with half the notes
+waste|4|Xg|many superfluous notes around a simple line
+maintenance|1|Rm|a soft regular figure in the background
+## physics
+energy|7|Dg|more onsets, more brightness, stronger bass
+power|6|Dg|low brass and full bass
+force|5|Dg|a crescendo on one chord
+gravity|7|Pe|free notes fall faster and faster to one low pitch
+mass|3|Tg|a low, slow attack
+field|4|Sg|a pad on all sides without a source
+particle|5|Tm|single points of sound
+orbit|6|Sm|a note circles around a pedal note
+rotation|3|Sg|the sound field turns slowly
+oscillate|5|Te|a slow tremolo between two levels
+frequency|5|Pe|the number of strokes rises until it is a pitch
+spectrum|6|Pm|the partials of one tone enter in order
+electron|4|Tm|a small, soft, wandering tone
+photon|3|Tm|a short flash of high sound
+quantum|5|Pe|the pitch jumps between steps with no glide
+relativity|2|Re|two tempos, each regular in itself
+heat death|1|Zg|an even, faint noise
+black hole|4|Pe|all notes glide down into silence
+big bang|4|Dg|silence, one stroke, all registers at once
+magnetism|1|Hm|two notes attract each other to a unison
+charge|3|De|a tone grows in tension and is released
+discharge|3|Tm|a sudden bright stroke after a crescendo
+equilibrium|6|Hm|all voices come to rest in a symmetrical chord
+inertia|3|Dg|the sound goes on after its cause has stopped
+vacuum|5|Zg|the room itself goes, no reverberation
+## sound
+sound|5|Tm|one instrument is clearly exposed
+music|6|Pm|the main melody comes forward for a moment
+song|4|Pm|a simple melody of eight notes
+note|4|Pm|one single note
+chord|4|Hm|one full chord
+melody|5|Pm|the soloist plays the theme
+tone|3|Te|a pure tone that takes on partials
+bell|5|Tm|a bell stroke with long decay
+drum|5|Rm|a drum stroke for the word
+violin|3|Tm|the violin comes forward
+piano|2|Tm|a piano takes the chord
+flute|3|Tm|a flute phrase
+trumpet|3|Tm|a short signal
+choir|3|Tm|vowel pads in four parts
+orchestra|4|Xg|the whole orchestra opens up
+loud|5|Dg|a crescendo of 9 dB
+bang|2|Dg|the gran cassa
+ring|4|Tm|a struck note that is not damped
+hum|3|Te|a soft voice-like drone
+buzz|2|Te|a tone with strong high partials
+click|3|Tm|a dry, short high stroke
+tune|4|Ue|a chord slides into just intervals
+discord|4|Hm|an unresolved cluster
+mute|5|Tm|the instruments put on their mutes
+improvise|4|Pm|the soloist leaves the theme
+## society
+people|5|Xg|many different instruments, softly
+human|7|Tm|a breathing solo instrument against synthesizers
+society|4|Fm|different ostinatos that share one pulse
+law of the land|1|Hm|a firm chorale
+culture|3|Fm|a folk-like melody
+nation|2|Hm|a hymn-like chord sequence
+government|1|Rm|formal dotted rhythm
+democracy|3|Xm|every voice gets the melody once
+vote|2|Pm|single notes add up on two pitches
+equal|6|Dg|all voices at the same level
+justice|3|Hm|the two sides of the stage come to the same chord
+freedom|5|Pm|the melody goes beyond its earlier range
+community|4|Xm|the voices enter one by one into a chorale
+leader|3|Fm|one voice begins and the others follow
+follow|5|Fm|a canon at a short distance
+teacher|1|Fm|a phrase, and its repetition by a younger instrument
+stranger|3|Tm|an instrument of another tuning enters
+village|1|Hm|a simple tune over a drone
+school|1|Fm|simple scales in unison
+public|1|Sg|the sound opens into a large room
+private|2|Se|near and dry, one instrument
+speech|3|Pm|recitative: free rhythm over a held chord
+debate|3|Pm|two instruments interrupt each other
+responsibility|2|Hm|a low note carries the whole chord
+revolution|4|Hm|bass and melody exchange their roles suddenly
+## power and war
+war|5|Rm|snare rhythm and low brass
+battle|3|Rm|two rhythms against each other
+fight|3|Rm|alternating accents from left and right
+attack|5|Dg|hard accents of the full ensemble
+defend|4|Hm|a chord stays unmoved under accents
+enemy|2|Pm|a contrary motif in another key
+soldier|1|Rm|a march rhythm
+army|1|Rm|a march with growing numbers
+king|1|Tm|a brass fanfare
+empire|2|Dg|heavy slow chords in brass
+control|5|Re|free notes are forced to the pulse
+dominate|3|Dg|one voice covers all others
+obey|2|Fm|all voices repeat the leading figure
+rebel|3|Rm|one voice plays against the pulse
+destroy|6|Fm|the theme is broken up by strokes
+defeat|3|Pm|the fanfare descends and ends softly
+occupy|2|Xm|a foreign figure replaces the accompaniment
+bomb|1|Zg|a stroke followed by complete silence
+revenge|1|Fm|an earlier motif returns louder and darker
+siege|1|Rm|the same low figure closes in
+adversarial|4|Hm|one tiny change of a note turns the whole chord
+shield|2|Xg|a steady pad covers the sharp accents
+strategy|2|Fm|a slow bass that proves to be the theme
+invade|2|Sm|a foreign motif moves in from one side
+surrender|3|Dg|the accents stop, a soft unison
+## economy
+money|3|Tm|small metallic notes
+cost|6|Pm|each further note lowers the bass by a step
+price|3|Pm|a short falling figure after each gain
+market|2|Xm|many short calls
+trade|4|Fm|two instruments exchange motifs
+buy|1|Pm|one rising and one falling note
+sell|1|Pm|one falling and one rising note
+debt|3|Hm|suspensions pile up without resolution
+invest|3|Fm|notes disappear now and return doubled later
+profit|2|Hm|a bright added note
+crisis of money|1|Pm|metallic notes fall down the scale
+rich|3|Tg|full harmony with many partials
+poor|3|Xg|one thin voice
+value|3|Tm|a note gets a fuller tone
+limit|8|Pm|a rising line reaches a ceiling note and stays there
+budget|3|Xm|the phrase has a fixed number of notes and then ends
+saturate|7|Xg|the density grows until nothing more can be heard in it
+scarce|5|Xg|long rests between single notes
+demand|2|Rm|an insistent repeated note
+supply|2|Pm|a voice answers the insistent note
+compete|4|Pm|two voices overtake each other upwards
+inflation|3|Pe|the whole tuning rises slowly
+bottleneck|7|Pm|many voices squeeze into one pitch and open again
+resource|2|Hm|a pedal from which all partials are taken
+sustainable|4|Rm|a figure that could go on for ever, unhurried
+## journey and story
+journey|7|Hm|the harmony leaves the tonic and passes through several keys
+path|6|Pm|a stepwise melody over a walking bass
+road|3|Rm|an even walking figure
+travel|4|Sg|the sound moves through the room
+arrive|8|Hm|the tonic comes after a long dominant
+leave|5|Hm|the bass moves away from the tonic
+lost|6|Hm|the tonic cannot be recognized
+find|7|Hm|the tonic becomes clear in one step
+door|5|Tm|a low creaking glide, then a wide chord
+window|3|Tg|a bright band of the spectrum opens
+key|3|Hm|a modulation
+gate|2|Hm|two heavy chords
+map|3|Fm|the outline of all motifs in a few notes
+compass|2|Pm|a line that always returns to one note
+adventure|3|Rm|a syncopated rising theme
+story|5|Fm|the main theme begins like a tale
+hero|3|Tm|a horn theme
+legend|2|Tm|an old theme in low voices
+quest|2|Pm|a theme that stops before its end
+detour|3|Hm|a progression goes through a distant chord
+crossroad|4|Hm|a chord that belongs to two keys
+shortcut|5|Fm|the theme leaves out its middle
+wrong turn|6|Hm|a familiar progression goes to a dark key
+target|3|Pm|a line aims at one note and hits it
+horizon line|1|Pm|a far high note that never comes nearer
+## life and spirit
+death|5|Zg|the pulse stops, one tone goes on
+die|3|Zg|a last soft note without reverberation
+soul|2|Tm|a vowel pad, very soft
+god|2|Dg|an organ-like chord in a large room
+heaven|2|Sg|high, still chords from above
+hell|1|Tg|low rough clusters
+sacred|2|Hm|parallel open intervals
+prayer|2|Pm|a free chant on few notes
+ritual|2|Rm|a slow drum with a repeated melody
+ghost|2|Tg|only the reverberation of a motif
+angel|1|Tm|harp harmonics
+spirit|2|Te|breath and a high harmonic
+fate|3|Rm|a short knocking rhythm
+reborn|3|Fm|the ended motif returns in a bright key
+immortal|1|Hg|a chord that does not decay
+change|8|Hm|one note of the chord moves and its meaning changes
+transform|8|Fm|the motif becomes another one, note by note
+become|4|Tg|a slow cross-change of two timbres
+exist|2|Tm|a plain sustained note
+nothing|6|Zg|complete silence, no room tone
+everything|6|Xg|all motifs at once in one chord
+alive|4|Rm|small irregularities come into a stiff rhythm
+fossil|3|Tm|the skeleton of a motif in dry strokes
+ephemeral|3|Pm|a phrase that ends before it can be grasped
+legacy|3|Fm|the soloist ends and another carries on the melody
