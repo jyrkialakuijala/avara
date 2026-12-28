@@ -1,0 +1,1105 @@
+{"kind": "joint", "chain": "algae > oxygen > rust", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "life > birth > begin", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "fullness > satisfaction > end", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "loss > grief > sadness", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "fall > drop > splash", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "gossip > isotope > trust", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "fork > eat > fullness", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "excitement > hurry > accident", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "isotope > trust > cooperation", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "cross > decision > consequence", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "famine > despair > sadness", "round": 0, "same": 6, "follows": 7}
+{"kind": "joint", "chain": "withered flower > restless > germination", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "toast > breakfast > morning", "round": 0, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "hunger > eat > fullness", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "curiosity > learn > wisdom", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "drift > distance > longing", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "decision > consequence > result", "round": 0, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "insight > answer > question", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "cafe > gossip > isotope", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "rough > sand > erosion", "round": 0, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "learn > wisdom > lead", "round": 0, "same": 4, "follows": 1}
+{"kind": "joint", "chain": "blur > abstraction > thought", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "connection > network > link", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "regular > order > system", "round": 0, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "avalanche > snow > snowflake", "round": 0, "same": 7, "follows": 0}
+{"kind": "joint", "chain": "eat > fullness > satisfaction", "round": 0, "same": 5, "follows": 3}
+{"kind": "joint", "chain": "travel > distance > perspective", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "causality > result > consequence", "round": 0, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "pigment > art > thought", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "knowledge > wisdom > lead", "round": 0, "same": 5, "follows": 0}
+{"kind": "joint", "chain": "wedding cake > feast > fullness", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "prayer > faith > love", "round": 0, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "focus > result > consequence", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "ceramic > pot > cook", "round": 0, "same": 7, "follows": 0}
+{"kind": "joint", "chain": "quack > pond > algae", "round": 0, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "tie > belief > faith", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "consequence > fate > decide", "round": 0, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "measurement > quantity > excess", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "quantity > excess > surplus", "round": 0, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "dye > curiosity > question", "round": 0, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "truce > pottery > sound", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "pot > cook > food", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "whirlwind > speed > blur", "round": 0, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "porous > air > breath", "round": 0, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "curiosity > question > answer", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "nervous > mistake > lesson", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "adventure > story > empathy", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "drop > splash > wet", "round": 0, "same": 6, "follows": 7}
+{"kind": "joint", "chain": "joy > connection > network", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "belief > faith > endurance", "round": 0, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "message > knowledge > wisdom", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "dust > cough > echo", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "speed > blur > abstraction", "round": 0, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "recovery > spirit > life", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "past > regret > scratch", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "hurry > accident > surprise", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "system > function > purpose", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "wanderer > journey > adventure", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "barnacle > anchor > sink", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "sitar > trance > focus", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "fear > anxiety > worry", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "peace > truce > pottery", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "wait > delay > frustration", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "perspective > context > relation", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "dance party > joy > connection", "round": 0, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "family > hunger > eat", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "frustration > anger > rage", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "art > breath > sound", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "cough > echo > repetition", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "strawberry > jam > toast", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "code word > message > knowledge", "round": 0, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "desertification > famine > despair", "round": 0, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "suspect > doubt > delay", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "faith > love > care", "round": 0, "same": 2, "follows": 5}
+{"kind": "joint", "chain": "trance > focus > result", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "grief > sadness > reflection", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "monastery > prayer > faith", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "snow > snowflake > winter", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "pear > hunger > eat", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "radar > track > destination", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "public transport > travel > distance", "round": 0, "same": 4, "follows": 1}
+{"kind": "joint", "chain": "sap > repetition > life", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "shadow > fear > anxiety", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "delay > frustration > shout", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "lenient > peace > truce", "round": 0, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "sound > hearing > communication", "round": 0, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "sand > erosion > canyon", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "sauropod > shadow > fear", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "cliff > fall > drop", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "regret > scratch > disgust", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "restless > germination > sprout", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "cipher > dye > curiosity", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "moire > perception > interpretation", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "romanesco > curiosity > learn", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "germination > sprout > plant", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "vision > insight > answer", "round": 0, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "lesson > knowledge > wisdom", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "interpretation > meaning > purpose", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "smile > joy > happiness", "round": 0, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "delay > frustration > anger", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "order > system > function", "round": 0, "same": 3, "follows": 5}
+{"kind": "joint", "chain": "stalemate > art > breath", "round": 0, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "fall down > dust > cough", "round": 0, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "despair > sadness > reflection", "round": 0, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "result > consequence > fate", "round": 0, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "pause > breath > sound", "round": 0, "same": 1, "follows": 4}
+{"kind": "joint", "chain": "doubt > delay > frustration", "round": 0, "same": 1, "follows": 5}
+{"kind": "joint", "chain": "pun > smile > joy", "round": 0, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "today > past > regret", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "windshield > vision > insight", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "mistake > lesson > knowledge", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "distance > perspective > context", "round": 0, "same": 1, "follows": 5}
+{"kind": "joint", "chain": "vegetable > family > hunger", "round": 0, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "anchor > sink > hygiene", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "breath > sound > hearing", "round": 0, "same": 3, "follows": 5}
+{"kind": "joint", "chain": "spirit > life > birth", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "extinction > loss > grief", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "drumbeat > excitement > hurry", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "footbridge > cross > decision", "round": 0, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "perception > interpretation > meaning", "round": 0, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "sink > hygiene > health", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "joy > happiness > health", "round": 0, "same": 7, "follows": 4}
+{"kind": "joint", "chain": "cook > food > survive", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "feast > fullness > satisfaction", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "journey > adventure > story", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "lapis lazuli > pigment > art", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "repetition > life > birth", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "parallax > measurement > quantity", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "peeling > rough > sand", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "frog > drift > distance", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "air > breath > sound", "round": 0, "same": 7, "follows": 4}
+{"kind": "joint", "chain": "kangaroo > distance > perspective", "round": 0, "same": 7, "follows": 1}
+{"kind": "joint", "chain": "track > destination > desert", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "art > thought > word", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "pond > algae > oxygen", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "astronaut > frog > drift", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "rock > avalanche > snow", "round": 0, "same": 7, "follows": 1}
+{"kind": "joint", "chain": "destination > desert > meet", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "omelet > hunger > eat", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "enchantment > tie > belief", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "jam > toast > breakfast", "round": 0, "same": 3, "follows": 2}
+{"kind": "whole", "chain": "cafe > gossip > isotope > trust > cooperation", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "porous > air > breath > sound > hearing", "round": 0, "holds": 2, "told": "-"}
+{"kind": "whole", "chain": "sap > repetition > life > birth > begin", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "cipher > dye > curiosity > question > answer", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "enchantment > tie > belief > faith > endurance", "round": 0, "holds": 3, "told": "-"}
+{"kind": "whole", "chain": "public transport > travel > distance > perspective > context", "round": 0, "holds": 5, "told": "People take public transport to travel, where distance gives perspective and forms context."}
+{"kind": "whole", "chain": "code word > message > knowledge > wisdom > lead", "round": 0, "holds": 6, "told": "A code word carries a message that becomes knowledge, then wisdom, which guides action."}
+{"kind": "whole", "chain": "footbridge > cross > decision > consequence > result", "round": 0, "holds": 4, "told": "-"}
+{"kind": "whole", "chain": "causality > result > consequence > fate > decide", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "wait > delay > frustration > anger > rage", "round": 0, "holds": 6, "told": "Waiting lengthens into delay, which sours into frustration, hardens into anger, and flares into rage."}
+{"kind": "whole", "chain": "fall down > dust > cough > echo > repetition", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "strawberry > jam > toast > breakfast > morning", "round": 0, "holds": 2, "told": "-"}
+{"kind": "whole", "chain": "wedding cake > feast > fullness > satisfaction > end", "round": 0, "holds": 4, "told": "A wedding cake feeds a feast, whose fullness brings satisfaction, and satisfaction marks the meal's end."}
+{"kind": "whole", "chain": "nervous > mistake > lesson > knowledge > wisdom", "round": 0, "holds": 6, "told": "Nervousness causes a mistake, the mistake teaches a lesson, and gathered knowledge matures into wisdom."}
+{"kind": "whole", "chain": "moire > perception > interpretation > meaning > purpose", "round": 0, "holds": 1, "told": "-"}
+{"kind": "whole", "chain": "today > past > regret > scratch > disgust", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "windshield > vision > insight > answer > question", "round": 0, "holds": 0, "told": "—"}
+{"kind": "whole", "chain": "pun > smile > joy > happiness > health", "round": 0, "holds": 0, "told": "—"}
+{"kind": "whole", "chain": "quack > pond > algae > oxygen > rust", "round": 0, "holds": 0, "told": "—"}
+{"kind": "whole", "chain": "rock > avalanche > snow > snowflake > winter", "round": 0, "holds": 0, "told": "—"}
+{"kind": "whole", "chain": "pear > hunger > eat > fullness > satisfaction", "round": 0, "holds": 0, "told": "—"}
+{"kind": "whole", "chain": "omelet > hunger > eat > fullness > satisfaction", "round": 0, "holds": 0, "told": "—"}
+{"kind": "whole", "chain": "sauropod > shadow > fear > anxiety > worry", "round": 0, "holds": 0, "told": "—"}
+{"kind": "whole", "chain": "wanderer > journey > adventure > story > empathy", "round": 0, "holds": 6, "told": "A wanderer journeys, gains adventure, tells stories, and listeners feel empathy."}
+{"kind": "whole", "chain": "vegetable > family > hunger > eat > fullness", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "cliff > fall > drop > splash > wet", "round": 0, "holds": 7, "told": "A person falls off a cliff, splashes into water, and gets wet from the impact."}
+{"kind": "whole", "chain": "extinction > loss > grief > sadness > reflection", "round": 0, "holds": 7, "told": "The extinction of a species causes loss that generates grief, which deepens into sadness and leads to reflection."}
+{"kind": "whole", "chain": "desertification > famine > despair > sadness > reflection", "round": 0, "holds": 7, "told": "Desertification leads to famine and despair, which transitions into sadness and eventually allows for reflection."}
+{"kind": "whole", "chain": "withered flower > restless > germination > sprout > plant", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "dance party > joy > connection > network > link", "round": 0, "holds": 4, "told": "A dance party creates joy and social connection, which can be visualized as a network composed of links."}
+{"kind": "whole", "chain": "ceramic > pot > cook > food > survive", "round": 0, "holds": 4, "told": "Using a ceramic pot to cook food provides the nutrition necessary for survival."}
+{"kind": "whole", "chain": "fork > eat > fullness > satisfaction > end", "round": 0, "holds": 4, "told": "Using a fork to eat leads to fullness and satisfaction, eventually reaching an endpoint or state of completion."}
+{"kind": "whole", "chain": "whirlwind > speed > blur > abstraction > thought", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "sitar > trance > focus > result > consequence", "round": 0, "holds": 4, "told": "Playing a sitar induces a trance that focuses the mind on producing a specific artistic result."}
+{"kind": "whole", "chain": "kangaroo > distance > perspective > context > relation", "round": 0, "holds": 4, "told": "Observing a kangaroo from a distance provides a perspective that offers broader context for understanding their relations."}
+{"kind": "whole", "chain": "recovery > spirit > life > birth > begin", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "romanesco > curiosity > learn > wisdom > lead", "round": 0, "holds": 4, "told": "Curiosity about a Romanesco vegetable encourages learning about its structure, eventually yielding wisdom that guides future actions."}
+{"kind": "whole", "chain": "barnacle > anchor > sink > hygiene > health", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "radar > track > destination > desert > meet", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "monastery > prayer > faith > love > care", "round": 0, "holds": 7, "told": "Monks in a monastery pray to deepen their faith, which fosters a spiritual love that motivates them to care for others."}
+{"kind": "whole", "chain": "peeling > rough > sand > erosion > canyon", "round": 0, "holds": 7, "told": "Skin peels into rough fragments that sand away through erosion, carving the land into a canyon."}
+{"kind": "whole", "chain": "suspect > doubt > delay > frustration > shout", "round": 0, "holds": 7, "told": "A suspect breeds doubt, causing delay that builds frustration until it erupts as a shout."}
+{"kind": "whole", "chain": "drumbeat > excitement > hurry > accident > surprise", "round": 0, "holds": 6, "told": "A drumbeat whips up excitement, a reckless hurry causes an accident, and the sudden shock brings surprise."}
+{"kind": "whole", "chain": "astronaut > frog > drift > distance > longing", "round": 0, "holds": 0, "told": "The link from astronaut to frog is broken; no causal step connects the suited explorer to the amphibian."}
+{"kind": "whole", "chain": "pause > breath > sound > hearing > communication", "round": 0, "holds": 4, "told": "A pause shapes a breath, breath makes sound, sound is heard, and hearing enables communication."}
+{"kind": "whole", "chain": "lapis lazuli > pigment > art > thought > word", "round": 0, "holds": 6, "told": "Crushed lapis lazuli becomes pigment, pigment creates art, and art crystallizes into thought given word."}
+{"kind": "whole", "chain": "stalemate > art > breath > sound > hearing", "round": 0, "holds": 0, "told": "The shift from stalemate to art has no causal grounding; the chain breaks at its opening leap."}
+{"kind": "whole", "chain": "parallax > measurement > quantity > excess > surplus", "round": 0, "holds": 6, "told": "Parallax enables precise measurement, measurement yields quantity, and quantity beyond what is needed becomes excess or surplus."}
+{"kind": "whole", "chain": "lenient > peace > truce > pottery > sound", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "regular > order > system > function > purpose", "round": 0, "holds": 1, "told": "-"}
+{"kind": "fresh", "chain": "desertification > famine > despair > sadness > reflection", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "nervous > mistake > lesson > knowledge > wisdom", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "monastery > prayer > faith > love > care", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "wanderer > journey > adventure > story > empathy", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "vegetable > family > hunger > eat > fullness", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "radar > track > destination > desert > meet", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "lapis lazuli > pigment > art > thought > word", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "fall down > dust > cough > echo > repetition", "round": 0, "fresh": 5}
+{"kind": "fresh", "chain": "public transport > travel > distance > perspective > context", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "sitar > trance > focus > result > consequence", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "cipher > dye > curiosity > question > answer", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "lenient > peace > truce > pottery > sound", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "today > past > regret > scratch > disgust", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "dance party > joy > connection > network > link", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "wedding cake > feast > fullness > satisfaction > end", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "cliff > fall > drop > splash > wet", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "rock > avalanche > snow > snowflake > winter", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "causality > result > consequence > fate > decide", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "drumbeat > excitement > hurry > accident > surprise", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "code word > message > knowledge > wisdom > lead", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "quack > pond > algae > oxygen > rust", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "omelet > hunger > eat > fullness > satisfaction", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "pear > hunger > eat > fullness > satisfaction", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "stalemate > art > breath > sound > hearing", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "peeling > rough > sand > erosion > canyon", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "sauropod > shadow > fear > anxiety > worry", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "regular > order > system > function > purpose", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "barnacle > anchor > sink > hygiene > health", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "withered flower > restless > germination > sprout > plant", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "strawberry > jam > toast > breakfast > morning", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "footbridge > cross > decision > consequence > result", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "fork > eat > fullness > satisfaction > end", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "moire > perception > interpretation > meaning > purpose", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "pun > smile > joy > happiness > health", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "windshield > vision > insight > answer > question", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "parallax > measurement > quantity > excess > surplus", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "recovery > spirit > life > birth > begin", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "romanesco > curiosity > learn > wisdom > lead", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "enchantment > tie > belief > faith > endurance", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "cafe > gossip > isotope > trust > cooperation", "round": 0, "fresh": 5}
+{"kind": "fresh", "chain": "porous > air > breath > sound > hearing", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "kangaroo > distance > perspective > context > relation", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "extinction > loss > grief > sadness > reflection", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "ceramic > pot > cook > food > survive", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "wait > delay > frustration > anger > rage", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "sap > repetition > life > birth > begin", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "suspect > doubt > delay > frustration > shout", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "astronaut > frog > drift > distance > longing", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "whirlwind > speed > blur > abstraction > thought", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "pause > breath > sound > hearing > communication", "round": 0, "fresh": 1}
+{"kind": "joint", "chain": "system > function > purpose", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "measurement > quantity > excess", "round": 1, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "kangaroo > distance > perspective", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "peace > truce > pottery", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "smile > joy > happiness", "round": 1, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "insight > answer > question", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "recovery > spirit > life", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "track > destination > desert", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "sap > repetition > life", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "cliff > fall > drop", "round": 1, "same": 7, "follows": 5}
+{"kind": "joint", "chain": "wanderer > journey > adventure", "round": 1, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "art > thought > word", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "hurry > accident > surprise", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "pear > hunger > eat", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "dust > cough > echo", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "delay > frustration > anger", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "repetition > life > birth", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "regret > scratch > disgust", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "art > breath > sound", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "learn > wisdom > lead", "round": 1, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "peeling > rough > sand", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "destination > desert > meet", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "drop > splash > wet", "round": 1, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "eat > fullness > satisfaction", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "enchantment > tie > belief", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "nervous > mistake > lesson", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "frustration > anger > rage", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "gossip > isotope > trust", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "breath > sound > hearing", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "fall down > dust > cough", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "travel > distance > perspective", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "windshield > vision > insight", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "doubt > delay > frustration", "round": 1, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "pause > breath > sound", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "algae > oxygen > rust", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "desertification > famine > despair", "round": 1, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "fall > drop > splash", "round": 1, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "porous > air > breath", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "famine > despair > sadness", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "tie > belief > faith", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "radar > track > destination", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "pun > smile > joy", "round": 1, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "avalanche > snow > snowflake", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "belief > faith > endurance", "round": 1, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "prayer > faith > love", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "loss > grief > sadness", "round": 1, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "drumbeat > excitement > hurry", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "withered flower > restless > germination", "round": 1, "same": 3, "follows": 1}
+{"kind": "joint", "chain": "ceramic > pot > cook", "round": 1, "same": 6, "follows": 2}
+{"kind": "joint", "chain": "knowledge > wisdom > lead", "round": 1, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "pond > algae > oxygen", "round": 1, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "sitar > trance > focus", "round": 1, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "focus > result > consequence", "round": 1, "same": 1, "follows": 5}
+{"kind": "joint", "chain": "air > breath > sound", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "cipher > dye > curiosity", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "lenient > peace > truce", "round": 1, "same": 3, "follows": 5}
+{"kind": "joint", "chain": "past > regret > scratch", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "sand > erosion > canyon", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "toast > breakfast > morning", "round": 1, "same": 6, "follows": 0}
+{"kind": "joint", "chain": "connection > network > link", "round": 1, "same": 1, "follows": 4}
+{"kind": "joint", "chain": "blur > abstraction > thought", "round": 1, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "journey > adventure > story", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "cough > echo > repetition", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "speed > blur > abstraction", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "parallax > measurement > quantity", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "romanesco > curiosity > learn", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "spirit > life > birth", "round": 1, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "life > birth > begin", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "distance > perspective > context", "round": 1, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "stalemate > art > breath", "round": 1, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "cook > food > survive", "round": 1, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "vegetable > family > hunger", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "barnacle > anchor > sink", "round": 1, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "rough > sand > erosion", "round": 1, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "interpretation > meaning > purpose", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "wedding cake > feast > fullness", "round": 1, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "snow > snowflake > winter", "round": 1, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "perspective > context > relation", "round": 1, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "decision > consequence > result", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "suspect > doubt > delay", "round": 1, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "vision > insight > answer", "round": 1, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "sink > hygiene > health", "round": 1, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "whirlwind > speed > blur", "round": 1, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "footbridge > cross > decision", "round": 1, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "consequence > fate > decide", "round": 1, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "mistake > lesson > knowledge", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "germination > sprout > plant", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "drift > distance > longing", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "isotope > trust > cooperation", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "restless > germination > sprout", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "jam > toast > breakfast", "round": 1, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "anchor > sink > hygiene", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "extinction > loss > grief", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "perception > interpretation > meaning", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "today > past > regret", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "faith > love > care", "round": 1, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "wait > delay > frustration", "round": 1, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "quack > pond > algae", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "curiosity > learn > wisdom", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "pigment > art > thought", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "strawberry > jam > toast", "round": 1, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "astronaut > frog > drift", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "family > hunger > eat", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "shadow > fear > anxiety", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "moire > perception > interpretation", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "order > system > function", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "omelet > hunger > eat", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "feast > fullness > satisfaction", "round": 1, "same": 1, "follows": 4}
+{"kind": "joint", "chain": "lesson > knowledge > wisdom", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "lapis lazuli > pigment > art", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "code word > message > knowledge", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "pot > cook > food", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "cafe > gossip > isotope", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "fullness > satisfaction > end", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "result > consequence > fate", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "fear > anxiety > worry", "round": 1, "same": 1, "follows": 5}
+{"kind": "joint", "chain": "fork > eat > fullness", "round": 1, "same": 1, "follows": 4}
+{"kind": "joint", "chain": "hunger > eat > fullness", "round": 1, "same": 1, "follows": 6}
+{"kind": "joint", "chain": "cross > decision > consequence", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "sound > hearing > communication", "round": 1, "same": 1, "follows": 4}
+{"kind": "joint", "chain": "public transport > travel > distance", "round": 1, "same": 7, "follows": 4}
+{"kind": "joint", "chain": "grief > sadness > reflection", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "quantity > excess > surplus", "round": 1, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "rock > avalanche > snow", "round": 1, "same": 7, "follows": 0}
+{"kind": "joint", "chain": "adventure > story > empathy", "round": 1, "same": 4, "follows": 1}
+{"kind": "joint", "chain": "causality > result > consequence", "round": 1, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "excitement > hurry > accident", "round": 1, "same": 4, "follows": 1}
+{"kind": "joint", "chain": "joy > happiness > health", "round": 1, "same": 7, "follows": 1}
+{"kind": "joint", "chain": "despair > sadness > reflection", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "trance > focus > result", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "sauropod > shadow > fear", "round": 1, "same": 7, "follows": 1}
+{"kind": "joint", "chain": "frog > drift > distance", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "curiosity > question > answer", "round": 1, "same": 7, "follows": 4}
+{"kind": "joint", "chain": "monastery > prayer > faith", "round": 1, "same": 7, "follows": 4}
+{"kind": "joint", "chain": "regular > order > system", "round": 1, "same": 4, "follows": 7}
+{"kind": "joint", "chain": "message > knowledge > wisdom", "round": 1, "same": 7, "follows": 1}
+{"kind": "joint", "chain": "dance party > joy > connection", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "truce > pottery > sound", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "dye > curiosity > question", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "joy > connection > network", "round": 1, "same": 7, "follows": 1}
+{"kind": "joint", "chain": "delay > frustration > shout", "round": 1, "same": 6, "follows": 5}
+{"kind": "whole", "chain": "lenient > peace > truce > pottery > sound", "round": 1, "holds": 1, "told": "-"}
+{"kind": "whole", "chain": "stalemate > art > breath > sound > hearing", "round": 1, "holds": 2, "told": "-"}
+{"kind": "whole", "chain": "sap > repetition > life > birth > begin", "round": 1, "holds": 1, "told": "-"}
+{"kind": "whole", "chain": "romanesco > curiosity > learn > wisdom > lead", "round": 1, "holds": 3, "told": "-"}
+{"kind": "whole", "chain": "ceramic > pot > cook > food > survive", "round": 1, "holds": 6, "told": "Making ceramic pots allows cooking food, which provides the sustenance needed to survive."}
+{"kind": "whole", "chain": "rock > avalanche > snow > snowflake > winter", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "kangaroo > distance > perspective > context > relation", "round": 1, "holds": 2, "told": "-"}
+{"kind": "whole", "chain": "extinction > loss > grief > sadness > reflection", "round": 1, "holds": 5, "told": "The loss from extinction causes grief, which turns into sadness and eventually deep reflection."}
+{"kind": "whole", "chain": "windshield > vision > insight > answer > question", "round": 1, "holds": 3, "told": "A clear windshield helps you see, and seeing may lead to insight, answers, and new questions."}
+{"kind": "whole", "chain": "omelet > hunger > eat > fullness > satisfaction", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "strawberry > jam > toast > breakfast > morning", "round": 1, "holds": 2, "told": "Strawberries become jam, jam is spread on toast, toast is a breakfast food, and breakfast marks the morning."}
+{"kind": "whole", "chain": "recovery > spirit > life > birth > begin", "round": 1, "holds": 2, "told": "Recovery lifts spirit, spirit relates to life, life connects to birth, and birth is a beginning."}
+{"kind": "whole", "chain": "sitar > trance > focus > result > consequence", "round": 1, "holds": 3, "told": "Sitar music can induce trance, trance may sharpen focus, focus yields results, and results have consequences."}
+{"kind": "whole", "chain": "lapis lazuli > pigment > art > thought > word", "round": 1, "holds": 6, "told": "Lapis lazuli is ground into pigment, pigment is used in art, art provokes thought, and thought becomes word."}
+{"kind": "whole", "chain": "drumbeat > excitement > hurry > accident > surprise", "round": 1, "holds": 7, "told": "Drumbeats create excitement, excitement causes hurry, hurry leads to accidents, and accidents bring surprise."}
+{"kind": "whole", "chain": "cipher > dye > curiosity > question > answer", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "wait > delay > frustration > anger > rage", "round": 1, "holds": 5, "told": "Waiting causes delay, which frustrates, builds anger, and can explode into rage."}
+{"kind": "whole", "chain": "regular > order > system > function > purpose", "round": 1, "holds": 3, "told": "Regularity creates order, order forms system, system enables function, function serves purpose."}
+{"kind": "whole", "chain": "monastery > prayer > faith > love > care", "round": 1, "holds": 6, "told": "Monastery enables prayer, prayer deepens faith, faith becomes love, love expresses as care."}
+{"kind": "whole", "chain": "astronaut > frog > drift > distance > longing", "round": 1, "holds": 0, "told": "Astronaut and frog share no causal link; chain breaks immediately."}
+{"kind": "whole", "chain": "vegetable > family > hunger > eat > fullness", "round": 1, "holds": 1, "told": "Vegetable relates to family and hunger, but hunger causes eat which causes fullness; chain barely holds."}
+{"kind": "whole", "chain": "wedding cake > feast > fullness > satisfaction > end", "round": 1, "holds": 4, "told": "Wedding cake at feast creates fullness, fullness brings satisfaction, satisfaction leads to end."}
+{"kind": "whole", "chain": "code word > message > knowledge > wisdom > lead", "round": 1, "holds": 5, "told": "Code word conveys message, message provides knowledge, knowledge applied becomes wisdom, wisdom enables leadership."}
+{"kind": "whole", "chain": "whirlwind > speed > blur > abstraction > thought", "round": 1, "holds": 2, "told": "Whirlwind has speed causing blur, but blur to abstraction to thought is forced and unclear."}
+{"kind": "whole", "chain": "desertification > famine > despair > sadness > reflection", "round": 1, "holds": 4, "told": "Drought spreads, hunger follows, loss breeds sorrow, and sometimes sorrow still turns to thought."}
+{"kind": "whole", "chain": "quack > pond > algae > oxygen > rust", "round": 1, "holds": 0, "told": "A duck’s call joins nothing; the pond’s algae and rust follow their own separate causes entirely."}
+{"kind": "whole", "chain": "fork > eat > fullness > satisfaction > end", "round": 1, "holds": 4, "told": "Using a fork fills the stomach, easing appetite into a contented, though temporary, state of rest."}
+{"kind": "whole", "chain": "moire > perception > interpretation > meaning > purpose", "round": 1, "holds": 4, "told": "Visual patterns shape what we see, guiding thought toward sense, though not always toward any true intent."}
+{"kind": "whole", "chain": "parallax > measurement > quantity > excess > surplus", "round": 1, "holds": 0, "told": "Parallax gives distance; calling that measure \"excess\" shifts the meaning, so quantity fails to reach surplus."}
+{"kind": "whole", "chain": "sauropod > shadow > fear > anxiety > worry", "round": 1, "holds": 4, "told": "A huge dinosaur casts a dark form, which may startle a viewer into a lingering, restless dread."}
+{"kind": "whole", "chain": "dance party > joy > connection > network > link", "round": 1, "holds": 4, "told": "Shared merriment builds human ties, which can organize into structured systems, where each point holds a single link."}
+{"kind": "whole", "chain": "withered flower > restless > germination > sprout > plant", "round": 1, "holds": 0, "told": "A dead bloom does not cause unease, and that mood cannot honestly trigger the biological seed's start."}
+{"kind": "whole", "chain": "today > past > regret > scratch > disgust", "round": 1, "holds": 1, "told": "-"}
+{"kind": "whole", "chain": "wanderer > journey > adventure > story > empathy", "round": 1, "holds": 7, "told": "A wanderer journeys, gains adventure, tells its story, and the telling evokes empathy in others."}
+{"kind": "whole", "chain": "public transport > travel > distance > perspective > context", "round": 1, "holds": 4, "told": "Using public transport to travel across distance changes your perspective and helps you understand context."}
+{"kind": "whole", "chain": "radar > track > destination > desert > meet", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "peeling > rough > sand > erosion > canyon", "round": 1, "holds": 7, "told": "Paint peeling, a rough surface, sand from erosion, and vast canyons show gradual material wearing away."}
+{"kind": "whole", "chain": "enchantment > tie > belief > faith > endurance", "round": 1, "holds": 4, "told": "Enchantment creates a tie, strengthens belief into faith, and faith endures through difficulty."}
+{"kind": "whole", "chain": "pun > smile > joy > happiness > health", "round": 1, "holds": 3, "told": "A pun causes a smile, smiles reflect joy, and happiness contributes to health."}
+{"kind": "whole", "chain": "suspect > doubt > delay > frustration > shout", "round": 1, "holds": 7, "told": "Suspecting something, doubting the outcome, delaying action, feeling frustration, and finally shouting show escalating irritation."}
+{"kind": "whole", "chain": "nervous > mistake > lesson > knowledge > wisdom", "round": 1, "holds": 6, "told": "Nervousness causes a mistake, from which we learn, gaining knowledge that may lead to wisdom."}
+{"kind": "whole", "chain": "porous > air > breath > sound > hearing", "round": 1, "holds": 0, "told": "Porous material allows air, which enables breath, but breath is not inherently sound, and sound is not hearing."}
+{"kind": "whole", "chain": "cliff > fall > drop > splash > wet", "round": 1, "holds": 5, "told": "Falling from a cliff causes a drop into water, making a splash that results in something being wet."}
+{"kind": "whole", "chain": "fall down > dust > cough > echo > repetition", "round": 1, "holds": 0, "told": "Falling down kicks up dust causing a cough, but an echo is a sound reflection unrelated to coughing or repetition."}
+{"kind": "whole", "chain": "cafe > gossip > isotope > trust > cooperation", "round": 1, "holds": 0, "told": "Gossip spreads in a cafe, but it is an isotope, a nuclear term, which breaks the logical chain to trust."}
+{"kind": "whole", "chain": "causality > result > consequence > fate > decide", "round": 1, "holds": 0, "told": "Causality leads to results and consequences, but fate does not logically lead to the act of deciding."}
+{"kind": "whole", "chain": "footbridge > cross > decision > consequence > result", "round": 1, "holds": 6, "told": "Crossing a footbridge represents a decision, which has consequences that ultimately lead to a result."}
+{"kind": "whole", "chain": "pear > hunger > eat > fullness > satisfaction", "round": 1, "holds": 0, "told": "Hunger leads to eating a pear, resulting in fullness, but the order implies hunger comes from the pear."}
+{"kind": "whole", "chain": "barnacle > anchor > sink > hygiene > health", "round": 1, "holds": 1, "told": "-"}
+{"kind": "whole", "chain": "pause > breath > sound > hearing > communication", "round": 1, "holds": 5, "told": "-"}
+{"kind": "fresh", "chain": "pun > smile > joy > happiness > health", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "regular > order > system > function > purpose", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "recovery > spirit > life > birth > begin", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "barnacle > anchor > sink > hygiene > health", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "desertification > famine > despair > sadness > reflection", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "enchantment > tie > belief > faith > endurance", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "sitar > trance > focus > result > consequence", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "vegetable > family > hunger > eat > fullness", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "parallax > measurement > quantity > excess > surplus", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "moire > perception > interpretation > meaning > purpose", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "windshield > vision > insight > answer > question", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "strawberry > jam > toast > breakfast > morning", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "code word > message > knowledge > wisdom > lead", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "dance party > joy > connection > network > link", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "cafe > gossip > isotope > trust > cooperation", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "drumbeat > excitement > hurry > accident > surprise", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "radar > track > destination > desert > meet", "round": 1, "fresh": 4}
+{"kind": "fresh", "chain": "porous > air > breath > sound > hearing", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "ceramic > pot > cook > food > survive", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "wanderer > journey > adventure > story > empathy", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "monastery > prayer > faith > love > care", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "causality > result > consequence > fate > decide", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "cliff > fall > drop > splash > wet", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "peeling > rough > sand > erosion > canyon", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "stalemate > art > breath > sound > hearing", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "suspect > doubt > delay > frustration > shout", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "wedding cake > feast > fullness > satisfaction > end", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "today > past > regret > scratch > disgust", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "whirlwind > speed > blur > abstraction > thought", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "romanesco > curiosity > learn > wisdom > lead", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "pear > hunger > eat > fullness > satisfaction", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "sap > repetition > life > birth > begin", "round": 1, "fresh": 4}
+{"kind": "fresh", "chain": "public transport > travel > distance > perspective > context", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "lenient > peace > truce > pottery > sound", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "omelet > hunger > eat > fullness > satisfaction", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "pause > breath > sound > hearing > communication", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "kangaroo > distance > perspective > context > relation", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "quack > pond > algae > oxygen > rust", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "wait > delay > frustration > anger > rage", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "footbridge > cross > decision > consequence > result", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "lapis lazuli > pigment > art > thought > word", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "rock > avalanche > snow > snowflake > winter", "round": 1, "fresh": 5}
+{"kind": "fresh", "chain": "sauropod > shadow > fear > anxiety > worry", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "astronaut > frog > drift > distance > longing", "round": 1, "fresh": 4}
+{"kind": "fresh", "chain": "fall down > dust > cough > echo > repetition", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "cipher > dye > curiosity > question > answer", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "withered flower > restless > germination > sprout > plant", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "extinction > loss > grief > sadness > reflection", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "nervous > mistake > lesson > knowledge > wisdom", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "fork > eat > fullness > satisfaction > end", "round": 1, "fresh": 0}
+{"kind": "joint", "chain": "flute > standing wave > resonance", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "drum > echo > repetition", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "hammer > vibration > wave", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "climax > resolution > decision", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "bow of violin > vibration > resonance", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "reed of instrument > vibration > resonance", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "winter > hibernation > spring", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "quiet > focus > result", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "string > vibration > resonance", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "violin > vibration > wave", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "return > revenge > cycle", "round": 0, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "friction > spark > fire", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "rhythm > dance > joy", "round": 0, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "resonance > amplification > loud", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "string > vibration > sound", "round": 0, "same": 6, "follows": 7}
+{"kind": "joint", "chain": "reed of instrument > music > rhythm", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "drum > beat > dance", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "bow of violin > vibration > wave", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "air > sound > echo", "round": 0, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "vibration > wave > surf", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "quiet > peace > harmony", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "friction > vibration > sound", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "echo > repetition > habit", "round": 0, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "room > reverberation > resonance", "round": 0, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "drum > sound > echo", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "bow of violin > vibration > sound", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "piano > vibration > sound", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "ring > finger > press", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "bow of violin > friction > vibration", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "organ > standing wave > overtone", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "hibernation > survive > tomorrow", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "choir > lift > height", "round": 0, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "singer > praise > pride", "round": 0, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "ring > marriage > family", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "lift > height > dizziness", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "concert hall > reverberation > resonance", "round": 0, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "beat > dance > exercise", "round": 0, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "trill > flutter > anxiety", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "choir > lift > rescue", "round": 0, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "winter > hibernation > survive", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "flute > standing wave > overtone", "round": 0, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "friction > vibration > wave", "round": 0, "same": 3, "follows": 5}
+{"kind": "joint", "chain": "air > breath > vibration", "round": 0, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "sleep > dream > imagination", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "risk > chance > probability", "round": 0, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "organ > standing wave > resonance", "round": 0, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "peace > truce > breath", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "reverberation > resonance > amplification", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "bow of violin > sound > echo", "round": 0, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "violin > tear > salt", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "breath > vibration > resonance", "round": 0, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "resonance > collapse > silence", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "tear > salt > chemistry", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "lift > rescue > gratitude", "round": 0, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "string > music > rhythm", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "piano > vibration > wave", "round": 0, "same": 3, "follows": 5}
+{"kind": "joint", "chain": "tear > blur > abstraction", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "hibernation > spring > tension", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "spark > fire > ember", "round": 0, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "bow of violin > music > rhythm", "round": 0, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "bell > ring > marriage", "round": 0, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "silence > peace > truce", "round": 0, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "flute > air > breath", "round": 0, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "hammer > vibration > sound", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "tension > conflict > climax", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "song > voice > echo", "round": 0, "same": 5, "follows": 3}
+{"kind": "joint", "chain": "journey > return > revenge", "round": 0, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "reed of instrument > vibration > sound", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "violin > music > rhythm", "round": 0, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "reed of instrument > sound > echo", "round": 0, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "tuning > accuracy > trust", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "friction > vibration > resonance", "round": 0, "same": 5, "follows": 3}
+{"kind": "joint", "chain": "timbre > identity > self", "round": 0, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "violin > vibration > sound", "round": 0, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "amplification > loud > attention", "round": 0, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "wave > surf > balance", "round": 0, "same": 3, "follows": 1}
+{"kind": "joint", "chain": "voice > echo > repetition", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "dissonance > conflict > tension", "round": 0, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "repetition > boredom > daydream", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "dance > joy > happiness", "round": 0, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "improvisation > risk > chance", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "breath > sound > echo", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "breath > vibration > wave", "round": 0, "same": 7, "follows": 5}
+{"kind": "joint", "chain": "vibration > sound > echo", "round": 0, "same": 7, "follows": 4}
+{"kind": "joint", "chain": "hammer > vibration > resonance", "round": 0, "same": 7, "follows": 3}
+{"kind": "joint", "chain": "praise > pride > parade", "round": 0, "same": 4, "follows": 1}
+{"kind": "joint", "chain": "lullaby > sleep > dream", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "bell > ring > finger", "round": 0, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "echo > repetition > boredom", "round": 0, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "standing wave > overtone > timbre", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "hibernation > spring > leap", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "silence > quiet > focus", "round": 0, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "flutter > anxiety > tension", "round": 0, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "string > vibration > wave", "round": 0, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "conflict > climax > resolution", "round": 0, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "vibration > sound > hearing", "round": 0, "same": 7, "follows": 5}
+{"kind": "joint", "chain": "bell > sound > echo", "round": 0, "same": 7, "follows": 4}
+{"kind": "joint", "chain": "silence > quiet > peace", "round": 0, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "flute > music > rhythm", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "surf > balance > success", "round": 0, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "crescendo > climax > resolution", "round": 0, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "trill > excitement > hurry", "round": 0, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "flute > air > sound", "round": 0, "same": 1, "follows": 6}
+{"kind": "joint", "chain": "violin > vibration > resonance", "round": 0, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "dissonance > conflict > climax", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "drum > heartbeat > rhythm", "round": 0, "same": 4, "follows": 5}
+{"kind": "joint", "chain": "piano > melody > rhythm", "round": 0, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "violin > tear > blur", "round": 0, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "reed of instrument > vibration > wave", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "vibration > resonance > amplification", "round": 0, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "piano > vibration > resonance", "round": 0, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "room > resonance > amplification", "round": 0, "same": 5, "follows": 2}
+{"kind": "joint", "chain": "overtone > timbre > identity", "round": 0, "same": 6, "follows": 3}
+{"kind": "joint", "chain": "accuracy > trust > cooperation", "round": 0, "same": 6, "follows": 6}
+{"kind": "whole", "chain": "resonance > collapse > silence", "round": 0, "holds": 4, "told": "Resonance may shatter a structure, leaving the silence that follows its destruction."}
+{"kind": "whole", "chain": "friction > spark > fire > ember", "round": 0, "holds": 7, "told": "Friction creates a spark that ignites a fire, eventually leaving behind a glowing ember."}
+{"kind": "whole", "chain": "bell > ring > marriage > family", "round": 0, "holds": 0, "told": "The word \"ring\" shifts meaning from the sound of a bell to a marital band."}
+{"kind": "whole", "chain": "flute > music > rhythm", "round": 0, "holds": 0, "told": "Music is composed of rhythm, not a causal result generated by it."}
+{"kind": "whole", "chain": "flute > air > sound > echo", "round": 0, "holds": 4, "told": "A flute moves air to create sound, which may reflect off surfaces as an echo."}
+{"kind": "whole", "chain": "reed of instrument > vibration > wave > surf", "round": 0, "holds": 7, "told": "A vibrating reed creates a wave, which travels outward to eventually break as surf."}
+{"kind": "whole", "chain": "flute > standing wave > overtone", "round": 0, "holds": 4, "told": "A flute produces a standing wave whose physical structure determines the resulting overtones."}
+{"kind": "whole", "chain": "string > vibration > sound > hearing", "round": 0, "holds": 7, "told": "A vibrating string makes sound waves that reach the ear and are heard as sound."}
+{"kind": "whole", "chain": "bow of violin > vibration > sound > hearing", "round": 0, "holds": 7, "told": "Drawing a bow across strings creates vibrations that produce sound waves perceived by the ear."}
+{"kind": "whole", "chain": "choir > lift > height > dizziness", "round": 0, "holds": 0, "told": "A choir singing does not cause a lift, so the chain breaks at the first step."}
+{"kind": "whole", "chain": "reed of instrument > music > rhythm", "round": 0, "holds": 4, "told": "A vibrating reed produces musical tones, which can form rhythm, though the causal link is weak."}
+{"kind": "whole", "chain": "string > music > rhythm", "round": 0, "holds": 4, "told": "A vibrating string can produce musical notes that contribute to rhythm, though the link is indirect."}
+{"kind": "whole", "chain": "bell > sound > echo", "round": 0, "holds": 6, "told": "A striking bell produces sound waves that reflect off surfaces and return as echoes."}
+{"kind": "whole", "chain": "winter > hibernation > spring > tension", "round": 0, "holds": 0, "told": "Winter enables hibernation, but spring following winter does not logically produce tension as a consequence."}
+{"kind": "whole", "chain": "bow of violin > vibration > wave > surf", "round": 0, "holds": 0, "told": "A violin bow creates vibrations and waves, but these do not cause ocean surf, breaking the chain."}
+{"kind": "whole", "chain": "echo > repetition > boredom > daydream", "round": 0, "holds": 4, "told": "A repeated echo feels monotonous, which can induce a state of daydreaming."}
+{"kind": "whole", "chain": "drum > beat > dance > exercise", "round": 0, "holds": 7, "told": "Drumming creates a beat that prompts dancing, which serves as physical exercise."}
+{"kind": "whole", "chain": "silence > quiet > focus > result", "round": 0, "holds": 4, "told": "Stillness allows for quiet focus, which is often necessary to achieve a result."}
+{"kind": "whole", "chain": "flute > standing wave > resonance", "round": 0, "holds": 7, "told": "A flute creates standing waves within its tube, producing resonance."}
+{"kind": "whole", "chain": "violin > vibration > resonance", "round": 0, "holds": 7, "told": "The violin's vibrating strings drive the body's resonance to amplify sound."}
+{"kind": "whole", "chain": "hammer > vibration > sound > echo", "round": 0, "holds": 7, "told": "Striking a hammer creates vibrations that generate sound waves and potential echoes."}
+{"kind": "whole", "chain": "reed of instrument > vibration > resonance", "round": 0, "holds": 5, "told": "A reed vibrates, setting air resonating in an instrument."}
+{"kind": "whole", "chain": "singer > praise > pride > parade", "round": 0, "holds": 4, "told": "A singer receives praise, which swells into pride, celebrated in a parade."}
+{"kind": "whole", "chain": "lullaby > sleep > dream > imagination", "round": 0, "holds": 6, "told": "A lullaby induces sleep, in which dreams arise from imagination."}
+{"kind": "whole", "chain": "silence > peace > truce > breath", "round": 0, "holds": 2, "told": "Silence brings peace, allowing a truce and finally a breath."}
+{"kind": "whole", "chain": "friction > vibration > sound > echo", "round": 0, "holds": 7, "told": "Friction creates vibration, which produces sound that returns as an echo."}
+{"kind": "whole", "chain": "drum > heartbeat > rhythm", "round": 0, "holds": 5, "told": "A drum mimics a heartbeat, establishing a steady rhythm."}
+{"kind": "whole", "chain": "song > voice > echo", "round": 0, "holds": 3, "told": "A song comes from a voice, but an echo is not implied."}
+{"kind": "whole", "chain": "concert hall > reverberation > resonance", "round": 0, "holds": 6, "told": "A concert hall’s reverberation creates rich resonance in the acoustic space."}
+{"kind": "whole", "chain": "organ > standing wave > overtone", "round": 0, "holds": 6, "told": "A pipe organ produces standing waves in its pipes, whose higher resonant modes are overtones."}
+{"kind": "whole", "chain": "string > vibration > wave", "round": 0, "holds": 7, "told": "A vibrating string transfers its motion to the surrounding medium as a wave."}
+{"kind": "whole", "chain": "crescendo > climax > resolution > decision", "round": 0, "holds": 5, "told": "Music can build to a climax, resolve, and inspire a decision, though the final step is metaphorical."}
+{"kind": "whole", "chain": "tension > conflict > climax > resolution", "round": 0, "holds": 7, "told": "Tension escalates into conflict, which peaks in a climax and then falls into resolution."}
+{"kind": "whole", "chain": "flute > standing wave > overtone > timbre", "round": 0, "holds": 6, "told": "The standing waves inside a flute produce overtones that collectively determine its characteristic timbre."}
+{"kind": "whole", "chain": "wave > surf > balance > success", "round": 0, "holds": 4, "told": "One can ride a wave, maintain balance, and experience success, though these are loose connections."}
+{"kind": "whole", "chain": "hammer > vibration > sound > hearing", "round": 0, "holds": 7, "told": "A hammer strikes to create vibrations, which propagate as sound waves that the ear can hear."}
+{"kind": "whole", "chain": "dissonance > conflict > tension", "round": 0, "holds": 3, "told": "Dissonance is akin to conflict, which generates tension, but the terms are too metaphorically linked here."}
+{"kind": "whole", "chain": "vibration > sound > echo", "round": 0, "holds": 7, "told": "Vibrations travel as sound waves that reflect off surfaces, creating distinct repetitions known as echoes."}
+{"kind": "whole", "chain": "silence > quiet > peace > harmony", "round": 0, "holds": 2, "told": "Absolute silence transitions to quiet, but finding peace does not automatically produce musical harmony."}
+{"kind": "whole", "chain": "reed of instrument > sound > echo", "round": 0, "holds": 7, "told": "A vibrating reed produces sound waves that travel outward and reflect back as an echo."}
+{"kind": "whole", "chain": "breath > vibration > wave > surf", "round": 0, "holds": 4, "told": "Air from breath causes vibrations creating waves, though attributing them to the ocean's surf is metaphorical."}
+{"kind": "whole", "chain": "violin > tear > blur > abstraction", "round": 0, "holds": 1, "told": "Playing violin may cause tears, but blurring focus does not logically lead to artistic abstraction."}
+{"kind": "whole", "chain": "bow of violin > friction > vibration", "round": 0, "holds": 7, "told": "The bow creates friction against strings, generating the rapid vibrations necessary to produce musical sound."}
+{"kind": "whole", "chain": "drum > echo > repetition > habit", "round": 0, "holds": 4, "told": "Drumming creates echoes, but equating sound repetition with the psychological formation of habit is weak."}
+{"kind": "whole", "chain": "piano > vibration > resonance", "round": 0, "holds": 7, "told": "Striking keys causes strings to vibrate, producing sympathetic resonance that enriches the sustained sound."}
+{"kind": "whole", "chain": "bow of violin > vibration > resonance", "round": 0, "holds": 6, "told": "The bow scratches the string, vibration shakes the air, resonance answers."}
+{"kind": "whole", "chain": "resonance > amplification > loud > attention", "round": 0, "holds": 5, "told": "Resonance amplifies sound, loudness carries, attention follows noise."}
+{"kind": "whole", "chain": "reed of instrument > vibration > resonance > amplification", "round": 0, "holds": 7, "told": "The reed vibrates, the wood answers with resonance, and the sound grows loud."}
+{"kind": "whole", "chain": "drum > sound > echo", "round": 0, "holds": 6, "told": "The drum strikes, the sound rolls out, and the wall throws it back."}
+{"kind": "whole", "chain": "trill > flutter > anxiety > tension", "round": 0, "holds": 3, "told": "A trill is quick; flutter is wings; the chain trades one meaning for another."}
+{"kind": "whole", "chain": "string > vibration > sound > echo", "round": 0, "holds": 6, "told": "The string trembles, the air carries sound, and the echo returns."}
+{"kind": "whole", "chain": "overtone > timbre > identity > self", "round": 0, "holds": 1, "told": "Overtones shape timbre, but identity and self arrive by hidden steps."}
+{"kind": "whole", "chain": "bow of violin > music > rhythm", "round": 0, "holds": 4, "told": "The bow sounds notes, music moves, and rhythm beats inside it."}
+{"kind": "whole", "chain": "hammer > vibration > resonance", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "journey > adventure > story > empathy", "round": 0, "holds": 7, "told": "A journey becomes an adventure, is told as a story, and evokes empathy."}
+{"kind": "whole", "chain": "violin > vibration > wave", "round": 0, "holds": 7, "told": "A violin vibrates, creating a wave that travels."}
+{"kind": "whole", "chain": "violin > vibration > sound > echo", "round": 0, "holds": 7, "told": "A violin vibrates to create sound that bounces back."}
+{"kind": "whole", "chain": "hammer > vibration > wave > surf", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "journey > return > revenge > cycle", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "choir > lift > rescue > gratitude", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "winter > hibernation > survive > tomorrow", "round": 0, "holds": 7, "told": "Hibernation through winter allows survival into the next day."}
+{"kind": "whole", "chain": "piano > vibration > wave > surf", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "bow of violin > sound > echo", "round": 0, "holds": 6, "told": "A bow drawn across violin strings creates sound that reflects off surfaces as an echo."}
+{"kind": "whole", "chain": "improvisation > risk > chance > probability", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "piano > vibration > sound > hearing", "round": 0, "holds": 7, "told": "Striking piano keys creates vibrations producing sound waves that reach the ear as hearing."}
+{"kind": "whole", "chain": "piano > vibration > wave", "round": 0, "holds": 6, "told": "A piano produces vibrations that generate waves through the air."}
+{"kind": "whole", "chain": "bell > ring > finger > press", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "room > reverberation > resonance > amplification", "round": 0, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "rhythm > dance > joy > happiness", "round": 0, "holds": 3, "told": "Rhythm inspires dance, which brings joy and can contribute to happiness."}
+{"kind": "whole", "chain": "bow of violin > vibration > wave", "round": 0, "holds": 6, "told": "Drawing a bow across violin strings creates vibrations that travel outward as mechanical waves."}
+{"kind": "whole", "chain": "hammer > vibration > wave", "round": 0, "holds": 6, "told": "Striking a hammer causes the material to vibrate, producing mechanical waves through the medium."}
+{"kind": "whole", "chain": "breath > sound > echo", "round": 0, "holds": 5, "told": "Exhaling creates sound waves that can reflect off distant surfaces and return as an echo."}
+{"kind": "whole", "chain": "breath > sound > hearing > communication", "round": 0, "holds": 7, "told": "Exhaled air creates sound waves that reach the ear, allowing us to perceive and exchange meaning."}
+{"kind": "whole", "chain": "friction > vibration > wave", "round": 0, "holds": 6, "told": "Rubbing surfaces together generates vibrations that propagate outward as mechanical waves through the material."}
+{"kind": "whole", "chain": "reed of instrument > vibration > sound > hearing", "round": 0, "holds": 7, "told": "A vibrating reed produces sound waves that travel to the ear, allowing a person to hear."}
+{"kind": "whole", "chain": "violin > tear > salt > chemistry", "round": 0, "holds": 0, "told": "Tears contain salt, but a violin does not cause tears and the chain abandons physical causality."}
+{"kind": "whole", "chain": "flute > air > breath", "round": 0, "holds": 0, "told": "Blowing air through a flute produces sound, but the chain runs backwards from result to source."}
+{"kind": "whole", "chain": "reverberation > resonance > amplification > loud", "round": 0, "holds": 3, "told": "Reverberation may reinforce a frequency, but true amplification requires an external energy source."}
+{"kind": "whole", "chain": "reed of instrument > vibration > wave", "round": 0, "holds": 7, "told": "Striking an instrument reed causes mechanical vibrations that radiate outward as sound waves."}
+{"kind": "whole", "chain": "trill > excitement > hurry > accident", "round": 0, "holds": 2, "told": "A trill might suggest excitement, but rushing to an accident requires unwarranted behavioral assumptions."}
+{"kind": "whole", "chain": "vibration > resonance > amplification > loud", "round": 0, "holds": 3, "told": "Resonance emphasizes frequencies, but creating loudness via amplification demands an active power source."}
+{"kind": "whole", "chain": "violin > music > rhythm", "round": 0, "holds": 6, "told": "The violin produces music which is inherently structured by specific rhythmic patterns and timing."}
+{"kind": "whole", "chain": "piano > vibration > sound > echo", "round": 0, "holds": 7, "told": "Pressing a piano key creates vibrations that generate sound waves reflecting off distant surfaces."}
+{"kind": "whole", "chain": "vibration > sound > hearing > communication", "round": 0, "holds": 6, "told": "Vibrations become sound perceived by ears, which humans frequently utilize to exchange information."}
+{"kind": "whole", "chain": "dissonance > conflict > climax > resolution", "round": 0, "holds": 6, "told": "A discordant situation escalates into conflict reaching a peak before finally finding a resolution."}
+{"kind": "whole", "chain": "friction > vibration > resonance", "round": 0, "holds": 5, "told": "Rubbing generates tremors whose matched frequency can set a body singing in sympathy."}
+{"kind": "whole", "chain": "organ > standing wave > overtone > timbre", "round": 0, "holds": 7, "told": "Air columns trap matching frequencies that multiply into harmonics shaping an instrument's voice."}
+{"kind": "whole", "chain": "string > vibration > wave > surf", "round": 0, "holds": 1, "told": "Plucked strings vibrate, but only shallow water swells into breakers at a distant shore."}
+{"kind": "whole", "chain": "piano > melody > rhythm", "round": 0, "holds": 2, "told": "Tones arranged in time strike rhythm, yet melody is the tune, not its beating pulse."}
+{"kind": "whole", "chain": "breath > vibration > resonance", "round": 0, "holds": 4, "told": "Warm air shivers through vocal folds, and the chest and throat amplify that shivering tone."}
+{"kind": "whole", "chain": "winter > hibernation > spring > leap", "round": 0, "holds": 1, "told": "Deep sleep bridges winter, yet the awakening is not a leap nor its certain cause."}
+{"kind": "whole", "chain": "song > voice > echo > repetition", "round": 0, "holds": 4, "told": "A singer's sound bounces off stone walls and returns, tempting a listener to answer in kind."}
+{"kind": "whole", "chain": "room > reverberation > resonance", "round": 0, "holds": 5, "told": "Hard walls reflect sound into a lingering wash that can match and sustain the room's own tone."}
+{"kind": "whole", "chain": "string > vibration > resonance", "round": 0, "holds": 6, "told": "A vibrating string produces resonance."}
+{"kind": "whole", "chain": "concert hall > reverberation > resonance > amplification", "round": 0, "holds": 2, "told": "Reverb is not the same as resonance, and resonance does not inherently amplify."}
+{"kind": "whole", "chain": "organ > standing wave > resonance", "round": 0, "holds": 7, "told": "An organ pipe's standing wave is a form of resonance."}
+{"kind": "whole", "chain": "flute > air > breath > vibration", "round": 0, "holds": 0, "told": "Air does not cause breath; the sequence reverses causality."}
+{"kind": "fresh", "chain": "trill > excitement > hurry > accident", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "choir > lift > height > dizziness", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "concert hall > reverberation > resonance > amplification", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "string > vibration > sound > echo", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "bow of violin > vibration > wave", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "resonance > amplification > loud > attention", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "breath > vibration > wave > surf", "round": 0, "fresh": 5}
+{"kind": "fresh", "chain": "friction > vibration > wave", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "winter > hibernation > survive > tomorrow", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "drum > heartbeat > rhythm", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "song > voice > echo > repetition", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "bow of violin > vibration > resonance", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "reed of instrument > vibration > resonance > amplification", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "reed of instrument > music > rhythm", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "flute > standing wave > resonance", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "reed of instrument > vibration > wave > surf", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "hammer > vibration > wave", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "breath > sound > hearing > communication", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "violin > vibration > wave", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "breath > vibration > wave", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "string > vibration > wave", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "overtone > timbre > identity > self", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "flute > air > breath", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "bow of violin > music > rhythm", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "drum > beat > dance > exercise", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "reverberation > resonance > amplification > loud", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "crescendo > climax > resolution > decision", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "room > reverberation > resonance", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "breath > vibration > resonance", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "bow of violin > friction > vibration", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "violin > tear > blur > abstraction", "round": 0, "fresh": 5}
+{"kind": "fresh", "chain": "reed of instrument > vibration > resonance", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "rhythm > dance > joy > happiness", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "violin > vibration > sound > echo", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "string > vibration > resonance", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "drum > echo > repetition > habit", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "winter > hibernation > spring > leap", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "violin > tear > salt > chemistry", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "choir > lift > rescue > gratitude", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "violin > vibration > resonance", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "lullaby > sleep > dream > imagination", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "vibration > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "tuning > accuracy > trust > cooperation", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "trill > flutter > anxiety > tension", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "bell > ring > finger > press", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "friction > vibration > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "hammer > vibration > wave > surf", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "silence > quiet > focus > result", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "organ > standing wave > resonance", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "vibration > sound > hearing > communication", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "piano > vibration > sound > hearing", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "wave > surf > balance > success", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "reed of instrument > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "drum > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "flute > standing wave > overtone > timbre", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "room > reverberation > resonance > amplification", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "vibration > resonance > amplification > loud", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "journey > adventure > story > empathy", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "flute > standing wave > overtone", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "bell > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "piano > melody > rhythm", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "breath > sound > echo", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "silence > peace > truce > breath", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "bell > ring > marriage > family", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "string > music > rhythm", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "hammer > vibration > resonance", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "piano > vibration > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "reed of instrument > vibration > wave", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "singer > praise > pride > parade", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "string > vibration > sound > hearing", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "bow of violin > vibration > wave > surf", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "concert hall > reverberation > resonance", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "dissonance > conflict > tension", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "friction > vibration > resonance", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "echo > repetition > boredom > daydream", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "string > vibration > wave > surf", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "flute > air > breath > vibration", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "resonance > collapse > silence", "round": 0, "fresh": 4}
+{"kind": "fresh", "chain": "silence > quiet > peace > harmony", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "reed of instrument > vibration > sound > hearing", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "violin > music > rhythm", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "flute > air > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "friction > spark > fire > ember", "round": 0, "fresh": 3}
+{"kind": "fresh", "chain": "bow of violin > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "hammer > vibration > sound > echo", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "organ > standing wave > overtone", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "piano > vibration > wave", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "journey > return > revenge > cycle", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "piano > vibration > wave > surf", "round": 0, "fresh": 6}
+{"kind": "fresh", "chain": "dissonance > conflict > climax > resolution", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "room > resonance > amplification > loud", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "piano > vibration > resonance", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "song > voice > echo", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "improvisation > risk > chance > probability", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "tension > conflict > climax > resolution", "round": 0, "fresh": 0}
+{"kind": "fresh", "chain": "flute > music > rhythm", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "bow of violin > vibration > sound > hearing", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "hammer > vibration > sound > hearing", "round": 0, "fresh": 1}
+{"kind": "fresh", "chain": "organ > standing wave > overtone > timbre", "round": 0, "fresh": 2}
+{"kind": "fresh", "chain": "winter > hibernation > spring > tension", "round": 0, "fresh": 2}
+{"kind": "joint", "chain": "amplification > loud > attention", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "resonance > amplification > loud", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "reverberation > resonance > amplification", "round": 1, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "violin > music > rhythm", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "ring > marriage > family", "round": 1, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "overtone > timbre > identity", "round": 1, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "tension > conflict > climax", "round": 1, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "vibration > sound > echo", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "echo > repetition > habit", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "improvisation > risk > chance", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "wave > surf > balance", "round": 1, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "violin > tear > blur", "round": 1, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "surf > balance > success", "round": 1, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "bow of violin > music > rhythm", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "bow of violin > sound > echo", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "room > resonance > amplification", "round": 1, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "bow of violin > vibration > wave", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "sleep > dream > imagination", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "beat > dance > exercise", "round": 1, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "violin > vibration > resonance", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "reed of instrument > vibration > resonance", "round": 1, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "vibration > wave > surf", "round": 1, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "dissonance > conflict > climax", "round": 1, "same": 3, "follows": 1}
+{"kind": "joint", "chain": "quiet > focus > result", "round": 1, "same": 5, "follows": 4}
+{"kind": "joint", "chain": "hammer > vibration > wave", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "tear > blur > abstraction", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "bell > ring > marriage", "round": 1, "same": 1, "follows": 0}
+{"kind": "joint", "chain": "reed of instrument > music > rhythm", "round": 1, "same": 5, "follows": 3}
+{"kind": "joint", "chain": "dissonance > conflict > tension", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "timbre > identity > self", "round": 1, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "room > reverberation > resonance", "round": 1, "same": 7, "follows": 5}
+{"kind": "joint", "chain": "accuracy > trust > cooperation", "round": 1, "same": 6, "follows": 4}
+{"kind": "joint", "chain": "dance > joy > happiness", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "piano > melody > rhythm", "round": 1, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "flute > standing wave > overtone", "round": 1, "same": 4, "follows": 3}
+{"kind": "joint", "chain": "conflict > climax > resolution", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "violin > vibration > wave", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "violin > vibration > sound", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "rhythm > dance > joy", "round": 1, "same": 3, "follows": 2}
+{"kind": "joint", "chain": "lift > rescue > gratitude", "round": 1, "same": 4, "follows": 2}
+{"kind": "joint", "chain": "breath > vibration > resonance", "round": 1, "same": 2, "follows": 1}
+{"kind": "joint", "chain": "winter > hibernation > spring", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "song > voice > echo", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "piano > vibration > resonance", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "bow of violin > vibration > sound", "round": 1, "same": 2, "follows": 5}
+{"kind": "joint", "chain": "flute > music > rhythm", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "vibration > sound > hearing", "round": 1, "same": 2, "follows": 6}
+{"kind": "joint", "chain": "resonance > collapse > silence", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "flute > air > sound", "round": 1, "same": 2, "follows": 6}
+{"kind": "joint", "chain": "violin > tear > salt", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "bell > ring > finger", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "hibernation > spring > leap", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "organ > standing wave > resonance", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "tuning > accuracy > trust", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "friction > vibration > sound", "round": 1, "same": 2, "follows": 5}
+{"kind": "joint", "chain": "hibernation > survive > tomorrow", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "reed of instrument > vibration > wave", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "string > vibration > sound", "round": 1, "same": 2, "follows": 6}
+{"kind": "joint", "chain": "risk > chance > probability", "round": 1, "same": 1, "follows": 1}
+{"kind": "joint", "chain": "hammer > vibration > resonance", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "peace > truce > breath", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "bow of violin > friction > vibration", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "drum > echo > repetition", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "quiet > peace > harmony", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "choir > lift > rescue", "round": 1, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "trill > excitement > hurry", "round": 1, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "drum > heartbeat > rhythm", "round": 1, "same": 1, "follows": 4}
+{"kind": "joint", "chain": "friction > vibration > resonance", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "repetition > boredom > daydream", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "hammer > vibration > sound", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "trill > flutter > anxiety", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "string > vibration > resonance", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "air > breath > vibration", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "crescendo > climax > resolution", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "tear > salt > chemistry", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "praise > pride > parade", "round": 1, "same": 2, "follows": 3}
+{"kind": "joint", "chain": "organ > standing wave > overtone", "round": 1, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "drum > beat > dance", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "concert hall > reverberation > resonance", "round": 1, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "hibernation > spring > tension", "round": 1, "same": 1, "follows": 2}
+{"kind": "joint", "chain": "silence > quiet > peace", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "flute > standing wave > resonance", "round": 1, "same": 6, "follows": 5}
+{"kind": "joint", "chain": "air > sound > echo", "round": 1, "same": 7, "follows": 3}
+{"kind": "joint", "chain": "string > music > rhythm", "round": 1, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "return > revenge > cycle", "round": 1, "same": 3, "follows": 3}
+{"kind": "joint", "chain": "silence > peace > truce", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "spark > fire > ember", "round": 1, "same": 7, "follows": 2}
+{"kind": "joint", "chain": "ring > finger > press", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "singer > praise > pride", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "lift > height > dizziness", "round": 1, "same": 4, "follows": 4}
+{"kind": "joint", "chain": "piano > vibration > wave", "round": 1, "same": 5, "follows": 6}
+{"kind": "joint", "chain": "winter > hibernation > survive", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "piano > vibration > sound", "round": 1, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "vibration > resonance > amplification", "round": 1, "same": 3, "follows": 4}
+{"kind": "joint", "chain": "friction > spark > fire", "round": 1, "same": 5, "follows": 7}
+{"kind": "joint", "chain": "friction > vibration > wave", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "echo > repetition > boredom", "round": 1, "same": 2, "follows": 2}
+{"kind": "joint", "chain": "standing wave > overtone > timbre", "round": 1, "same": 6, "follows": 6}
+{"kind": "joint", "chain": "reed of instrument > vibration > sound", "round": 1, "same": 7, "follows": 7}
+{"kind": "joint", "chain": "breath > sound > echo", "round": 1, "same": 6, "follows": 4}
+{"kind": "joint", "chain": "drum > sound > echo", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "breath > vibration > wave", "round": 1, "same": 5, "follows": 5}
+{"kind": "joint", "chain": "flute > air > breath", "round": 1, "same": 0, "follows": 2}
+{"kind": "joint", "chain": "voice > echo > repetition", "round": 1, "same": 3, "follows": 1}
+{"kind": "joint", "chain": "reed of instrument > sound > echo", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "lullaby > sleep > dream", "round": 1, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "silence > quiet > focus", "round": 1, "same": 1, "follows": 3}
+{"kind": "joint", "chain": "bow of violin > vibration > resonance", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "climax > resolution > decision", "round": 1, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "journey > return > revenge", "round": 1, "same": 0, "follows": 1}
+{"kind": "joint", "chain": "choir > lift > height", "round": 1, "same": 0, "follows": 0}
+{"kind": "joint", "chain": "bell > sound > echo", "round": 1, "same": 7, "follows": 6}
+{"kind": "joint", "chain": "flutter > anxiety > tension", "round": 1, "same": 2, "follows": 4}
+{"kind": "joint", "chain": "string > vibration > wave", "round": 1, "same": 7, "follows": 7}
+{"kind": "whole", "chain": "journey > adventure > story > empathy", "round": 1, "holds": 5, "told": "A journey may become an adventure, be told as a story, and evoke empathy."}
+{"kind": "whole", "chain": "organ > standing wave > overtone > timbre", "round": 1, "holds": 6, "told": "Standing waves in an organ pipe produce overtones that shape its timbre."}
+{"kind": "whole", "chain": "bell > sound > echo", "round": 1, "holds": 4, "told": "A bell rings, sound travels, and may reflect as an echo."}
+{"kind": "whole", "chain": "room > reverberation > resonance > amplification", "round": 1, "holds": 0, "told": "Reverberation is decaying resonance, which typically attenuates rather than amplifies sound."}
+{"kind": "whole", "chain": "string > vibration > wave > surf", "round": 1, "holds": 0, "told": "String vibrations generate waves, but only water waves become surf; the meaning shifts."}
+{"kind": "whole", "chain": "resonance > collapse > silence", "round": 1, "holds": 4, "told": "Resonance can induce structural collapse, which then results in silence."}
+{"kind": "whole", "chain": "piano > vibration > wave > surf", "round": 1, "holds": 0, "told": "Piano vibrations create waves, but surf requires water waves; the term changes meaning."}
+{"kind": "whole", "chain": "hammer > vibration > wave", "round": 1, "holds": 4, "told": "Striking a hammer causes vibration, which can propagate as a wave."}
+{"kind": "whole", "chain": "tension > conflict > climax > resolution", "round": 1, "holds": 6, "told": "In stories, mounting tension escalates into conflict, peaks at the climax, and finds release through resolution."}
+{"kind": "whole", "chain": "flute > standing wave > overtone", "round": 1, "holds": 7, "told": "A flute produces standing waves in its air column, which naturally decompose into a harmonic series of overtones."}
+{"kind": "whole", "chain": "reed of instrument > vibration > resonance", "round": 1, "holds": 5, "told": "An instrument's reed vibrates and can couple with an air column to produce resonant standing waves."}
+{"kind": "whole", "chain": "organ > standing wave > overtone", "round": 1, "holds": 7, "told": "An organ pipe supports standing waves of air, whose harmonic modes generate a series of overtones."}
+{"kind": "whole", "chain": "bow of violin > sound > echo", "round": 1, "holds": 3, "told": "A bowed violin creates sound waves that may reflect off distant surfaces to return as echoes."}
+{"kind": "whole", "chain": "lullaby > sleep > dream > imagination", "round": 1, "holds": 5, "told": "A lullaby induces sleep, during which dreams arise as the sleeping mind generates imagery and imagination."}
+{"kind": "whole", "chain": "bell > ring > finger > press", "round": 1, "holds": 1, "told": "A ringing bell might be silenced by pressing a finger against it to dampen the vibration."}
+{"kind": "whole", "chain": "hammer > vibration > resonance", "round": 1, "holds": 6, "told": "Striking a hammer sets its material into vibration, which can excite resonant frequencies in the struck object."}
+{"kind": "whole", "chain": "winter > hibernation > spring > leap", "round": 1, "holds": 2, "told": "Winter leads to hibernation and spring, but the final leap does not logically follow."}
+{"kind": "whole", "chain": "trill > flutter > anxiety > tension", "round": 1, "holds": 6, "told": "A trill causes flutter which induces anxiety, ultimately building into a state of tension."}
+{"kind": "whole", "chain": "bow of violin > music > rhythm", "round": 1, "holds": 4, "told": "The bow creates music which contains rhythm, though the causal link is merely structural."}
+{"kind": "whole", "chain": "violin > tear > blur > abstraction", "round": 1, "holds": 3, "told": "A violin evokes tears that blur vision, but the jump to abstraction is subjective."}
+{"kind": "whole", "chain": "bow of violin > vibration > wave", "round": 1, "holds": 6, "told": "The bow causes vibration which generates a wave, following a clear physical mechanism."}
+{"kind": "whole", "chain": "flute > standing wave > resonance", "round": 1, "holds": 5, "told": "A flute creates a standing wave inside the instrument, which is essential for resonance."}
+{"kind": "whole", "chain": "violin > vibration > resonance", "round": 1, "holds": 4, "told": "A violin vibrates, and this vibration can produce resonance, though it is not guaranteed."}
+{"kind": "whole", "chain": "piano > melody > rhythm", "round": 1, "holds": 3, "told": "A piano plays a melody which has rhythm, but the piano itself does not create rhythm."}
+{"kind": "whole", "chain": "violin > music > rhythm", "round": 1, "holds": 3, "told": "A violin produces music, and music can contain rhythm, but rhythm is not the final consequence."}
+{"kind": "whole", "chain": "drum > heartbeat > rhythm", "round": 1, "holds": 2, "told": "A drum's beat might resemble a heartbeat, which has rhythm, but the causal chain is metaphorical."}
+{"kind": "whole", "chain": "choir > lift > height > dizziness", "round": 1, "holds": 0, "told": "The chain breaks at the second step because singing in a choir does not physically lift anything."}
+{"kind": "whole", "chain": "improvisation > risk > chance > probability", "round": 1, "holds": 4, "told": "Improvisation involves risk, which involves chance, which can be measured by probability, though the terms shift in meaning."}
+{"kind": "whole", "chain": "string > vibration > resonance", "round": 1, "holds": 7, "told": "A string vibrates, and that vibration can produce resonance."}
+{"kind": "whole", "chain": "reed of instrument > vibration > resonance > amplification", "round": 1, "holds": 5, "told": "A reed vibrates, creating resonance, and resonance can amplify sound, though amplification is not automatic."}
+{"kind": "whole", "chain": "crescendo > climax > resolution > decision", "round": 1, "holds": 3, "told": "Music builds to a climax and resolves, but a decision is not a necessary result of musical resolution."}
+{"kind": "whole", "chain": "reed of instrument > music > rhythm", "round": 1, "holds": 4, "told": "A reed produces music, and music can have rhythm, but rhythm is not the direct consequence."}
+{"kind": "whole", "chain": "trill > excitement > hurry > accident", "round": 1, "holds": 3, "told": "A trill might excite someone, leading to hurry, but the link to an accident is pure chance, not causation."}
+{"kind": "whole", "chain": "piano > vibration > sound > echo", "round": 1, "holds": 7, "told": "Piano strings vibrate, create sound waves, which bounce off surfaces to produce an echo."}
+{"kind": "whole", "chain": "friction > vibration > sound > echo", "round": 1, "holds": 6, "told": "Friction causes vibration which generates sound, and that sound can reflect to create an echo, though a medium is missing."}
+{"kind": "whole", "chain": "piano > vibration > sound > hearing", "round": 1, "holds": 7, "told": "A piano vibrates to create sound waves that travel to an ear, resulting in the experience of hearing."}
+{"kind": "whole", "chain": "flute > air > breath", "round": 1, "holds": 3, "told": "Flutes use air to make sound, but describing air itself as breath changes the subject from physical gas to living respiration."}
+{"kind": "whole", "chain": "bow of violin > vibration > wave > surf", "round": 1, "holds": 1, "told": "A violin bow vibrates to make waves, but ocean surf requires wind and geography, making this jump nonsensical without a metaphor shift."}
+{"kind": "whole", "chain": "choir > lift > rescue > gratitude", "round": 1, "holds": 0, "told": "A choir singing does not mechanically lift anything, breaking the chain immediately unless \"lift\" is a confusing metaphor."}
+{"kind": "whole", "chain": "friction > spark > fire > ember", "round": 1, "holds": 7, "told": "Rubbing surfaces creates sparks that ignite fire, and the dying flames eventually leave behind glowing embers."}
+{"kind": "whole", "chain": "friction > vibration > wave", "round": 1, "holds": 5, "told": "Friction can induce vibration, which propagates as a wave."}
+{"kind": "whole", "chain": "flute > air > sound > echo", "round": 1, "holds": 6, "told": "A flute vibrates air to create sound, which reflects as an echo."}
+{"kind": "whole", "chain": "hammer > vibration > sound > hearing", "round": 1, "holds": 6, "told": "A hammer strike creates vibrations that produce sound waves detectable by hearing."}
+{"kind": "whole", "chain": "breath > sound > hearing > communication", "round": 1, "holds": 5, "told": "Exhaled breath creates sound waves that can be heard to convey messages."}
+{"kind": "whole", "chain": "string > music > rhythm", "round": 1, "holds": 4, "told": "String vibrations form music, which contains rhythm, though the logic is loose."}
+{"kind": "whole", "chain": "singer > praise > pride > parade", "round": 1, "holds": 3, "told": "Praising a singer might cause pride, but a parade only loosely follows."}
+{"kind": "whole", "chain": "organ > standing wave > resonance", "round": 1, "holds": 4, "told": "An organ creates standing waves, which are a form of resonance."}
+{"kind": "whole", "chain": "reed of instrument > vibration > wave > surf", "round": 1, "holds": 1, "told": "An instrument's reed vibrates to make waves, but this does not cause ocean surf."}
+{"kind": "whole", "chain": "string > vibration > sound > echo", "round": 1, "holds": 5, "told": "A vibrating string makes sound, and a reflected sound returns as an echo."}
+{"kind": "whole", "chain": "vibration > resonance > amplification > loud", "round": 1, "holds": 6, "told": "Resonant vibration amplifies energy, and amplified vibration becomes louder sound."}
+{"kind": "whole", "chain": "hammer > vibration > wave > surf", "round": 1, "holds": 2, "told": "A hammer causes vibration that can make water waves, but \"surf\" shifts the meaning."}
+{"kind": "whole", "chain": "tuning > accuracy > trust > cooperation", "round": 1, "holds": 3, "told": "Tuning toward accuracy may build trust, which can support cooperation, but the path is weak."}
+{"kind": "whole", "chain": "reed of instrument > vibration > wave", "round": 1, "holds": 7, "told": "An instrument's reed vibrates and produces a wave."}
+{"kind": "whole", "chain": "vibration > sound > echo", "round": 1, "holds": 7, "told": "Vibration produces sound, and reflected sound becomes an echo."}
+{"kind": "whole", "chain": "silence > quiet > focus > result", "round": 1, "holds": 3, "told": "Silence can become quietness, quietness can aid focus, and focus can produce a result."}
+{"kind": "whole", "chain": "room > resonance > amplification > loud", "round": 1, "holds": 6, "told": "A room can resonate, resonance can amplify sound, and amplified sound becomes louder."}
+{"kind": "whole", "chain": "silence > quiet > peace > harmony", "round": 1, "holds": 6, "told": "Quiet stillness can settle into peace, whose balance may be called harmony, though the shifts are mostly poetic."}
+{"kind": "whole", "chain": "song > voice > echo", "round": 1, "holds": 0, "told": "A song does not produce a voice; the causal direction is reversed and the chain breaks."}
+{"kind": "whole", "chain": "flute > standing wave > overtone > timbre", "round": 1, "holds": 4, "told": "A flute's standing waves include overtones that shape timbre, but treating overtone and timbre as separate causal steps is loose."}
+{"kind": "whole", "chain": "bow of violin > vibration > sound > hearing", "round": 1, "holds": 7, "told": "Bow-driven vibrations make sound waves that reach the ear, a clean physical causal chain."}
+{"kind": "whole", "chain": "journey > return > revenge > cycle", "round": 1, "holds": 0, "told": "A journey does not require return, nor return revenge; the links are narrative guesses, not causes."}
+{"kind": "whole", "chain": "violin > vibration > sound > echo", "round": 1, "holds": 4, "told": "A violin's vibrations make sound, and that sound can echo, though the last link is incidental."}
+{"kind": "whole", "chain": "song > voice > echo > repetition", "round": 1, "holds": 0, "told": "A song does not cause a voice, and an echo does not cause repetition; the chain fails."}
+{"kind": "whole", "chain": "silence > peace > truce > breath", "round": 1, "holds": 4, "told": "Silence may allow peace, peace may lead to a truce, which restores breathing, but each step is fragile."}
+{"kind": "whole", "chain": "hammer > vibration > sound > echo", "round": 1, "holds": 7, "told": "A hammer strikes to create vibrations, which travel as sound waves and bounce back as echoes."}
+{"kind": "whole", "chain": "string > vibration > sound > hearing", "round": 1, "holds": 7, "told": "Vibrating strings create sound waves that travel through the air and are perceived by the ear."}
+{"kind": "whole", "chain": "piano > vibration > resonance", "round": 1, "holds": 4, "told": "Striking piano keys causes vibrations that are amplified by the instrument's resonance."}
+{"kind": "whole", "chain": "breath > vibration > wave > surf", "round": 1, "holds": 2, "told": "Air moving from breath creates vibrations or waves, though surf specifically requires wind over a large body of water."}
+{"kind": "whole", "chain": "dissonance > conflict > tension", "round": 1, "holds": 5, "told": "Clashing sounds or opposing forces create dissonance that develops into conflict and palpable tension."}
+{"kind": "whole", "chain": "breath > vibration > resonance", "round": 1, "holds": 3, "told": "Breath causes vocal cords to vibrate, but achieving resonance requires specific shaping of the throat and mouth."}
+{"kind": "whole", "chain": "drum > beat > dance > exercise", "round": 1, "holds": 7, "told": "Drumming creates a beat for people to dance to, which serves as a form of physical exercise."}
+{"kind": "whole", "chain": "winter > hibernation > survive > tomorrow", "round": 1, "holds": 5, "told": "Winter forces animals to hibernate, allowing them to survive the cold season until tomorrow arrives."}
+{"kind": "whole", "chain": "reed of instrument > sound > echo", "round": 1, "holds": 6, "told": "A reed makes a sound that may return as an echo from distant surfaces."}
+{"kind": "whole", "chain": "violin > vibration > wave", "round": 1, "holds": 7, "told": "Bowing a violin vibrates its strings, which send pressure waves through the air."}
+{"kind": "whole", "chain": "reed of instrument > vibration > sound > hearing", "round": 1, "holds": 7, "told": "A reed vibrates, creates sound waves, and those waves reach the ear."}
+{"kind": "whole", "chain": "rhythm > dance > joy > happiness", "round": 1, "holds": 3, "told": "Rhythm invites dance, which may bring joy, though joy and happiness are not identical."}
+{"kind": "whole", "chain": "string > vibration > wave", "round": 1, "holds": 7, "told": "A vibrating string transfers energy to the surrounding medium as a wave."}
+{"kind": "whole", "chain": "concert hall > reverberation > resonance", "round": 1, "holds": 4, "told": "A hall produces reverberation, and some frequencies may resonate within the enclosed space."}
+{"kind": "whole", "chain": "piano > vibration > wave", "round": 1, "holds": 7, "told": "Hammers strike piano strings, setting them in motion and generating sound waves."}
+{"kind": "whole", "chain": "reverberation > resonance > amplification > loud", "round": 1, "holds": 2, "told": "Reverberation does not necessarily cause resonance, and resonance alone does not guarantee amplification."}
+{"kind": "whole", "chain": "room > reverberation > resonance", "round": 1, "holds": 3, "told": "Sound bounces in a room, but resonance is a specific frequency match, not a logical result."}
+{"kind": "whole", "chain": "bow of violin > friction > vibration", "round": 1, "holds": 7, "told": "Friction from the bow creates vibrations that produce sound."}
+{"kind": "whole", "chain": "dissonance > conflict > climax > resolution", "round": 1, "holds": 6, "told": "Tension builds through discord to a peak, then settles into harmony."}
+{"kind": "whole", "chain": "drum > echo > repetition > habit", "round": 1, "holds": 2, "told": "An echo is a single reflection, not a repeated action leading to habit."}
+{"kind": "whole", "chain": "vibration > sound > hearing > communication", "round": 1, "holds": 4, "told": "Sound can be heard, but hearing does not guarantee meaningful communication."}
+{"kind": "whole", "chain": "violin > tear > salt > chemistry", "round": 1, "holds": 0, "told": "Tears are not made by violins, breaking the causal link immediately."}
+{"kind": "whole", "chain": "winter > hibernation > spring > tension", "round": 1, "holds": 1, "told": "Winter leads to hibernation, but spring does not logically cause tension."}
+{"kind": "whole", "chain": "friction > vibration > resonance", "round": 1, "holds": 7, "told": "Friction creates vibrations that can match a system's natural frequency."}
+{"kind": "whole", "chain": "overtone > timbre > identity > self", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "bell > ring > marriage > family", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "wave > surf > balance > success", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "bow of violin > vibration > resonance", "round": 1, "holds": 6, "told": "Drawing a bow across violin strings creates vibrations that cause the instrument to resonate."}
+{"kind": "whole", "chain": "drum > sound > echo", "round": 1, "holds": 6, "told": "Hitting a drum creates sound waves that can reflect off surfaces and create echoes."}
+{"kind": "whole", "chain": "flute > music > rhythm", "round": 1, "holds": 0, "told": "-"}
+{"kind": "whole", "chain": "resonance > amplification > loud > attention", "round": 1, "holds": 6, "told": "Resonance amplifies sound to make it louder, which can attract attention."}
+{"kind": "whole", "chain": "breath > sound > echo", "round": 1, "holds": 6, "told": "Exhaling creates sound waves that can reflect off surfaces to produce an echo."}
+{"kind": "whole", "chain": "breath > vibration > wave", "round": 1, "holds": 7, "told": "Breathing creates vibrations that travel through the air as sound waves."}
+{"kind": "whole", "chain": "echo > repetition > boredom > daydream", "round": 1, "holds": 4, "told": "Repetitive sounds might cause boredom, which could lead a mind to wander into daydreams."}
+{"kind": "whole", "chain": "flute > air > breath > vibration", "round": 1, "holds": 0, "told": "The logical order is broken because air is the medium moved by breath, not a precursor to it."}
+{"kind": "whole", "chain": "concert hall > reverberation > resonance > amplification", "round": 1, "holds": 0, "told": "The chain fails because reverberation and resonance are natural decay processes, not sources of signal amplification."}
+{"kind": "fresh", "chain": "bow of violin > vibration > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "winter > hibernation > survive > tomorrow", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "string > vibration > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "string > vibration > wave > surf", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "choir > lift > height > dizziness", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "organ > standing wave > overtone", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "organ > standing wave > overtone > timbre", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "piano > vibration > wave", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "choir > lift > rescue > gratitude", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "violin > music > rhythm", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "hammer > vibration > wave", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "winter > hibernation > spring > leap", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "echo > repetition > boredom > daydream", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "flute > air > breath", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "flute > standing wave > overtone > timbre", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "piano > vibration > sound > echo", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "singer > praise > pride > parade", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "flute > music > rhythm", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "winter > hibernation > spring > tension", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "tuning > accuracy > trust > cooperation", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "breath > sound > hearing > communication", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "drum > beat > dance > exercise", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "dissonance > conflict > tension", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "string > vibration > wave", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "reed of instrument > vibration > resonance", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "journey > adventure > story > empathy", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "room > reverberation > resonance > amplification", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "hammer > vibration > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "violin > tear > blur > abstraction", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "string > music > rhythm", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "piano > vibration > sound > hearing", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "reed of instrument > vibration > wave", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "violin > tear > salt > chemistry", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "drum > sound > echo", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "silence > quiet > peace > harmony", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "flute > air > sound > echo", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "drum > heartbeat > rhythm", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "vibration > resonance > amplification > loud", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "bell > sound > echo", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "bell > ring > finger > press", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "flute > air > breath > vibration", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "bow of violin > music > rhythm", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "trill > excitement > hurry > accident", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "friction > vibration > wave", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "reed of instrument > vibration > resonance > amplification", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "overtone > timbre > identity > self", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "room > reverberation > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "violin > vibration > resonance", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "vibration > sound > hearing > communication", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "rhythm > dance > joy > happiness", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "room > resonance > amplification > loud", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "lullaby > sleep > dream > imagination", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "string > vibration > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "vibration > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "friction > vibration > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "bow of violin > vibration > wave > surf", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "concert hall > reverberation > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "reed of instrument > vibration > wave > surf", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "improvisation > risk > chance > probability", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "violin > vibration > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "bow of violin > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "violin > vibration > wave", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "bell > ring > marriage > family", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "organ > standing wave > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "hammer > vibration > wave > surf", "round": 1, "fresh": 4}
+{"kind": "fresh", "chain": "bow of violin > vibration > wave", "round": 1, "fresh": 5}
+{"kind": "fresh", "chain": "trill > flutter > anxiety > tension", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "bow of violin > vibration > sound > hearing", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "piano > melody > rhythm", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "friction > vibration > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "concert hall > reverberation > resonance > amplification", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "friction > spark > fire > ember", "round": 1, "fresh": 4}
+{"kind": "fresh", "chain": "song > voice > echo", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "piano > vibration > resonance", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "silence > quiet > focus > result", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "string > vibration > sound > hearing", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "reed of instrument > vibration > sound > hearing", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "song > voice > echo > repetition", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "breath > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "bow of violin > friction > vibration", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "breath > vibration > wave > surf", "round": 1, "fresh": 4}
+{"kind": "fresh", "chain": "reed of instrument > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "dissonance > conflict > climax > resolution", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "flute > standing wave > overtone", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "crescendo > climax > resolution > decision", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "resonance > amplification > loud > attention", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "resonance > collapse > silence", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "wave > surf > balance > success", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "silence > peace > truce > breath", "round": 1, "fresh": 3}
+{"kind": "fresh", "chain": "hammer > vibration > sound > echo", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "journey > return > revenge > cycle", "round": 1, "fresh": 4}
+{"kind": "fresh", "chain": "flute > standing wave > resonance", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "hammer > vibration > sound > hearing", "round": 1, "fresh": 0}
+{"kind": "fresh", "chain": "reed of instrument > music > rhythm", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "reverberation > resonance > amplification > loud", "round": 1, "fresh": 1}
+{"kind": "fresh", "chain": "breath > vibration > wave", "round": 1, "fresh": 2}
+{"kind": "fresh", "chain": "piano > vibration > wave > surf", "round": 1, "fresh": 5}
+{"kind": "fresh", "chain": "drum > echo > repetition > habit", "round": 1, "fresh": 3}

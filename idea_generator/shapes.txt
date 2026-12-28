@@ -1,0 +1,17 @@
+# Which concepts are offered as shapes for the picture "morph" (matrix.py, drawable), where the names of avara's signs do not tell it rightly.
+# Found by looking at the shapes, not only at their names: a suit is a spade of the playing cards, a lighthouse looks like a gear, a bridge is a square.
+## use
+slide, rainbow, lemon, olive, palette, chime, test tube, computer, keyboard, screen, printer, folder, video game, joystick, envelope, radio, satellite, television, newspaper
+loudspeaker, microphone, speech, book, scroll, notebook, pencil, school, map, globe, bookmark, tongue, nose, fly, paw, brain, pouch, bandage, crutch, wheelchair, syringe, pill, stethoscope, hospital
+ambulance, eyeglasses, toothbrush, soap, baby, coffin, birthday cake, family, kiss, handshake, clown, dancer, worker, spy, police officer, police, banknote, receipt, shopping, credit card, prince
+princess, carousel, roller coaster, circus tent, pitchfork, battery, electric plug, magnet, camera, recycling, hearing, peace, wood, wedding, building
+## do not use
+arm, arrow, ash, back, bag, ball, band, bar, bead, blade, blank, board, bolt, bow tie, box, breath, buffalo, bud, bull, call, cannon, cap, card, carpentry, carriage, cartridge, caution, celebration
+ceremony, chariot, chart, chess, circulation, collision, cork, crescendo, crocus, curl, damp, dash, decrescendo, delivery, departure, desk, dish, disc, diving, dot, drink, electronics, engine, error, escape
+face, field, film, finger, fingernail, floor, game, garden, general, gift, glissando, grace, guard, guide, hair, head, hockey, image, level, magic, mandarin, mark, mask, measure, model, monster, motor
+nail, nut, ore, outline, pad, paddle, pan, party, path, pedal, philosopher, picture, pin, pine, plane, plate, pocket, pod, point, pole, pot, powder, prayer, projection, pump, quilt, rail, record, return
+rice, room, root, running, saucer, scepter, score, script, sewing, shade, shaft, shift, shuffle, sign, slice, slot, spirit, sport, spot, staff, steam, stem, stick, stone, stop, straw, streamer, stress, suit
+symbol, table, text, thunder, tie, tone, tower, traffic, trap, tremolo, tube, uncertainty, uniform, vegetable, vehicle, vibration, victory, vinegar, wall, wax, worship, wreath, zipper, hiking, honey, wedge
+sand, sweat, tear, wind, wine, tea, milk, drumstick, spade, nesting, puzzle, fork, piano, veil, snow, join, overlap, union, label, ledger, note, pick, slope, fuse, seat
+amulet, angel, bee, beehive, belt, bullet, brick, bridge, cancer, carpet, castle, cherry, cinema, circle, comb, cube, dagger, dragon, fence, fireworks, goal, grater, heart, ice, jupiter, lid, lighthouse, lily
+milky way, seal, monorail, meat, neptune, net, ogre, pawn, petri dish, pluto, post office, propeller, saturn, shrine, sickle, sparkler, teardrop, thumb, thunderstorm, tiara, triangle, uranus, x-ray

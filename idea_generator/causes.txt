@@ -1,0 +1,340 @@
+# Causal knowledge, by hand. One line per concept:  concept -> target, target, ...
+#
+# Each target can carry a relation and a strength (1..7). The relation defaults to "causes".
+#   helps:    causes (brings about)   enables (makes possible/likely)   speeds (faster/more)   catalyzes (prompts, unspent)
+#   hinders:  blocks (stops)          hinders (makes harder)            slows (more slowly)
+# Examples:
+#   fire -> smoke: 7                  causes, strength 7
+#   fire -> smoke: causes 7           same thing, written out
+#   rain -> grow: speeds 4            rain makes growth faster
+#   drought -> grow: blocks 6         drought stops growth
+#   friction -> movement: slows 5     friction makes movement slower
+#   wildfire -> regrowth: catalyzes 5 fire prompts regrowth, and is spent doing it
+#
+# Only direct relations go here; a cause of a cause is chained by causality.py (only `causes` chains).
+# Only targets that are concepts in concepts.txt. First pass: deepen it, and correct what reads wrong.
+
+## fire, heat, and what burns
+fire -> smoke: 7, ash: 7, burn: 8, ember: 6, heat: 7, light: 6, flame: 6, scorch: 5, soot: 5, blaze: 4
+fire -> grow: blocks 3
+fire -> vision: hinders 3
+flame -> heat: 7, light: 6, burn: 6, smoke: 4, ember: 3
+ember -> glow: 6, heat: 5, ash: 4, smoke: 2
+smoke -> haze: 6, soot: 4, ash: 3, conceal: 3, vision: hinders 4
+candle -> light: 7, flame: 6, melt: 5, wax: 4
+match -> fire: 7, flame: 6, burn: 4, smoke: 3
+lighter -> fire: 7, flame: 6
+torch -> light: 7, fire: 5, smoke: 3
+lantern -> light: 7, glow: 4
+volcano -> eruption: 8, lava: 8, ash: 7, magma: 6, smoke: 5
+lava -> melt: 7, burn: 6, rock: 4
+burn -> pain: 6, scar: 5, ash: 4
+explode -> explosion: 8, shock wave: 6, destroy: 6
+fireworks -> light: 6, explosion: 5, color: 4, celebration: 3
+gunpowder -> explosion: 7, fire: 5, smoke: 4
+fuse -> fire: 5, burn: 4
+catalyst -> reaction: speeds 6
+heat -> reaction: speeds 5
+
+## water and weather
+rain -> flood: 6, puddle: 6, raindrop: 6, wet: 6, erosion: 4, storm: 3, grow: speeds 4
+rain -> drought: hinders 3
+storm -> thunder: 7, lightning: 7, rain: 7, wind: 6, flood: 5, fear: 4, ruin: 4, travel: hinders 4
+lightning -> light: 7, thunder: 7, burn: 5, fear: 5, fire: 4
+thunder -> fear: 5, echo: 4
+wind -> breeze: 6, scatter: 5, wave: 4, erosion: 3
+flood -> destroy: 6, mud: 5, travel: hinders 5
+drought -> famine: 6, wither: 6, dry: 7, death: 4, grow: blocks 6, harvest: blocks 5
+snow -> freeze: 5, cold: 6, snowflake: 6, snowdrift: 5, travel: hinders 3
+ice -> freeze: 6, cold: 7, melt: 4, fracture: 3, travel: hinders 4, movement: slows 3
+frost -> freeze: 6, cold: 5, crystal: 3, grow: blocks 4
+fog -> conceal: 6, haze: 6, mystery: 3, vision: hinders 5, travel: hinders 3
+cloud -> rain: 5, shadow: 3
+freeze -> solid: 6, ice: 7, split: 4
+melt -> liquid: 7, water: 5, thaw: 6, dissolve: 4
+evaporate -> vapor: 7
+condense -> water: 6, drop: 4, dew: 5
+tide -> moon: 4, ocean: 4
+whirlpool -> swirl: 7, pull: 4, drowning: 3
+
+## growth and plants
+seed -> plant: 8, sprout: 7, root: 6, germination: 6, hope: catalyzes 2
+plant -> oxygen: 6, leaf: 5, flower: 3, photosynthesis: 5, grow: causes 6
+grow -> bloom: 3
+flower -> bloom: 7, seed: 5, pollen: 5, color: 4, beauty: 3
+fruit -> seed: 7, ripen: 5, sweet: 4, fall: 3
+root -> grow: 5
+tree -> shadow: 5, oxygen: 4, fruit: 3, leaf: 5, wood: 5
+harvest -> gather: 6, food: 5
+photosynthesis -> oxygen: 7, food: 6, grow: speeds 4
+decay -> rot: 7, soil: 4, death: 4
+germination -> sprout: 7, grow: 5
+pollination -> fruit: 5, seed: 4, flower: 3
+sun -> grow: speeds 4
+rain -> grow: speeds 4
+
+## animals and survival
+hunt -> prey: 7, death: 4, food: 5, survive: 5
+predator -> prey: 7, fear: 4
+prey -> fear: 5, hunt: 4
+camouflage -> hunt: hinders 3, survive: enables 3
+bite -> pain: 6, wound: 6, bleeding: 5, infection: 3
+venom -> poison: 7, pain: 5, death: 3, antidote: 2
+hibernation -> sleep: 6, survive: 5
+migration -> journey: 6, travel: 5, return: 4
+swarm -> gather: 5, movement: 4, attack: 3
+poison -> death: 7, illness: 6, antidote: 3, survive: blocks 4
+
+## food and eating
+eat -> fullness: 6, life: 3
+hunger -> eat: 7, appetite: 5, work: hinders 3
+cook -> food: 7, heat: 4, smell: 4, taste: 3, rot: blocks 4
+rot -> illness: 4, smell: 4, eat: blocks 3
+taste -> hunger: 3
+thirst -> drink: 7
+drink -> life: 3, liquid: 4
+fermentation -> taste: 4, rise: 3, change: 5
+food -> survive: enables 5
+water -> survive: enables 6
+
+## body and health
+illness -> fever: 6, pain: 5, weak: 5, rest: 3, work: hinders 5
+fever -> heat: 6, illness: 4, sweat: 3
+wound -> bleeding: 7, pain: 6, infection: 5, scar: 4, heal: hinders 3
+infection -> illness: 7, fever: 5, pain: 4, heal: hinders 4
+medicine -> illness: blocks 6, recovery: speeds 5, heal: catalyzes 3
+heal -> recovery: 7, health: 6
+sleep -> dream: 6, rest: 7, heal: catalyzes 4, recovery: 3
+exercise -> health: 6, sweat: 4, illness: blocks 3
+fracture -> pain: 7, heal: 3, limp: 4
+death -> grief: 7, absence: 6, end: 6
+birth -> life: 8, begin: 6
+bleeding -> pain: 5, death: 2
+rest -> heal: enables 4
+rest -> work: hinders 2
+
+## mind and feelings
+grief -> sadness: 7, tear: 5, memory: 4, work: hinders 4
+joy -> happiness: 8, smile: 5, laugh: 4
+fear -> panic: 6, anxiety: 6, escape: 4, work: hinders 3
+anger -> rage: 7, conflict: 5
+love -> care: 6, joy: 4
+hope -> perseverance: catalyzes 3, despair: blocks 4
+despair -> hope: blocks 5
+curiosity -> question: 6, exploration: 5, learn: 5, discovery: 3, learning: speeds 5
+surprise -> attention: 4
+boredom -> curiosity: catalyzes 3, invention: catalyzes 2
+memory -> recall: 7, past: 6, nostalgia: 4
+dream -> imagination: 5, sleep: 4
+betrayal -> trust: blocks 5, sadness: 5, anger: 4
+guilt -> trust: hinders 3
+doubt -> trust: hinders 3, decision: hinders 2
+trust -> cooperation: enables 5
+cooperation -> work: speeds 3
+
+## social actions and society
+war -> death: 7, destroy: 6, refugee: 5, fear: 5, peace treaty: 4, trade: blocks 5, school: hinders 4
+peace -> calm: 6, safety: 4, truce: 4, trade: speeds 5, trust: enables 4
+victory -> celebration: 4
+defeat -> surrender: 6, sadness: 4
+trade -> exchange: 7, wealth: 4, profit: 4, cooperation: enables 4
+money -> wealth: 6, trade: 5, power: 3, trade: enables 5
+poverty -> lack: 6, illness: 3, health: hinders 5, school: blocks 5
+law -> crime: blocks 4, order: 6, justice: 5, rule: 6
+crime -> punishment: 6, fear: 4, investigation: 4, trust: hinders 4
+promise -> trust: catalyzes 4
+lie -> deception: 7, guilt: 3, trust: blocks 5
+school -> knowledge: 7, learning: 6, skill: 4, learning: enables 5
+teach -> learn: 6, knowledge: 5, understanding: 4, learning: speeds 5
+learn -> understanding: 6, skill: 5, knowledge: 6
+invention -> change: 4, progress: 4, discovery: 3, work: speeds 4
+build -> shelter: 6
+destroy -> ruin: 7, collapse: 5, end: 4
+repair -> heal: 4
+
+## technology and computing
+computer -> information: 6, work: speeds 4
+internet -> information: enables 5, connection: 5, communication: speeds 5
+electricity -> power: 6, light: 5, heat: 4, movement: 3, work: speeds 4
+battery -> power: 7, energy: 6
+machine -> work: speeds 5, power: 4
+robot -> automation: 5, work: 4
+screen -> light: 6, information: 4
+signal -> message: 6, communication: 4
+engine -> movement: 7, power: 6, travel: speeds 6
+wheel -> movement: 7, roll: 7, travel: speeds 5
+
+## time and clocks
+clock -> time: 7, rhythm: 5, order: 4, tick: 4
+time -> change: 6, age: 4, memory: 3, heal: speeds 2
+season -> change: 6, weather: 5, cycle: 5
+day -> light: 5, cycle: 3
+night -> darkness: 7, sleep: 5, quiet: 4
+age -> old age: 6, change: 5, wisdom: 3, movement: slows 3
+memory -> past: 6, nostalgia: 4, identity: 3
+hour -> minute: 3, time: 4
+year -> age: 3, cycle: 3
+
+## light and dark and color
+light -> vision: enables 6, reveal: 5, color: 4, life: 3
+darkness -> vision: blocks 6, conceal: 6, fear: 4, quiet: 3
+shadow -> light: 4
+sun -> light: 8, heat: 7, life: 5, day: 6
+moon -> light: 5, night: 6, tide: 4, cycle: 3
+star -> light: 6, night sky: 4
+rainbow -> color: 7, light: 4, beauty: 3
+glow -> light: 7, shine: 6
+shine -> light: 7, reflection: 4
+mirror -> reflection: 7, reveal: 3, doubt: 2
+
+## sound and music
+sound -> echo: 4
+music -> rhythm: 6, mood: 4, emotion: 5, dance: 3
+song -> memory: 3, emotion: 4, voice: 5
+silence -> quiet: 7, calm: 3, listen: enables 4
+static noise -> listen: hinders 3, communication: hinders 4
+bell -> sound: 7, ring: 7, alarm: 4, announcement: 3
+drum -> rhythm: 7, beat: 7, sound: 5
+
+## story and meaning
+conflict -> tension: 6, climax: 4, change: 4
+climax -> resolution: 6
+resolution -> end: 6, peace: 3, understanding: 3
+journey -> change: 5, discovery: 4, return: 4, adventure: 5
+question -> answer: 7, curiosity: 4, doubt: 3, discovery: catalyzes 4
+discovery -> knowledge: 7, change: 4, surprise: 3
+decision -> consequence: 7, responsibility: 4, path: 3
+sacrifice -> grief: 4, hero: 3
+training -> skill: 6, practice: 5
+failure -> learning: catalyzes 4, perseverance: catalyzes 3
+
+## hope and renewal
+renewal -> fresh start: 7, hope: 6, rebirth: 6, grow: 4
+spring season -> grow: catalyzes 5, bloom: 5, renewal: 5
+dawn -> light: 7, beginning: 5, hope: 3
+seed -> hope: 3, grow: 6, future: 3
+rebirth -> renewal: 7, begin: 6, change: 4
+heal -> recovery: 7, health: 6, renewal: 4
+homecoming -> return: 8, reunion: 6, comfort: 4
+open door -> begin: 4, escape: enables 3
+hope -> work: enables 2
+
+## loneliness and loss
+loneliness -> sadness: 6, longing: 5
+absence -> longing: 6, memory: 4, sadness: 4
+grief -> sadness: 6, tear: 5
+memory -> nostalgia: 5, past: 6
+forgotten -> absence: 4
+ruin -> past: 4, decay: 4
+farewell -> sadness: 4, part ways: 4
+void -> silence: 3
+
+## natural processes and change
+erosion -> change: 6, canyon: 3
+erosion of coast -> change: 4
+sedimentation -> layer: 5, rock: 3
+crystallize -> crystal: 7, solid: 5, order: 3
+corrosion -> rust: 7, decay: 5
+rust -> decay: 6
+fermentation -> change: 5, rise: 3
+decomposition -> decay: 7, soil: 4, death: 3
+fossilization -> fossil: 7
+petrified wood -> fossil: 5, stone: 4
+mountain building -> earthquake: 3, change: 4
+earthquake -> collapse: 6, destroy: 5, tremble: 6
+tsunami -> flood: 7, destroy: 6, wave: 6
+avalanche -> destroy: 5, snow: 5, fall: 4, travel: blocks 4
+wildfire -> burn: 7, destroy: 5, smoke: 5, regrowth: catalyzes 5
+melting glacier -> water: 4, change: 3, rise: 3
+seasons -> change: 6, cycle: 5, weather: 4
+water cycle -> rain: 4, vapor: 3, change: 3
+inertia -> change: slows 4, movement: slows 3
+friction -> movement: slows 5
+
+## chemistry and matter
+burn -> oxidation: 5, heat: 6, light: 4
+rust -> oxidation: 7, corrosion: 6
+dissolve -> solution: 7, merge: 4
+reaction -> change: 6
+explode -> explosion: 8, shock wave: 6, destroy: 6
+
+## buildings and home
+build -> shelter: 6
+shelter -> safety: 6, protect: 5
+home -> comfort: 6, family: 4, safety: 4
+fireplace -> heat: 6
+lock -> escape: blocks 4, conceal: 3, protect: 3
+window -> light: 5, open: 3
+mirror -> reflection: 7
+wall -> travel: blocks 3, movement: slows 3
+door -> escape: enables 3
+dam -> flood: blocks 3
+
+## movement and force
+push -> movement: 5
+pull -> movement: 4
+fall -> drop: 7
+gravity -> fall: 7, weight: 6
+roll -> movement: 6, turn: 5
+float -> rise: 3, drift: 5
+throw -> movement: 4
+catch -> hold: 4
+weight -> speed: slows 3
+friction -> movement: slows 5
+inertia -> change: slows 4
+
+## numbers and abstraction
+number -> quantity: 5
+addition -> sum: 7
+divide -> split: 6, fraction: 5
+measurement -> quantity: 5, comparison: 3
+pattern -> order: 6, repetition: 5
+repeat -> rhythm: 4, pattern: 5
+
+## hindering, slowing, and enabling — the negative and soft layer
+pain -> movement: slows 4, work: hinders 4
+doubt -> work: hinders 2
+darkness -> work: hinders 2
+habit -> change: slows 4
+tradition -> change: slows 3
+fertilizer -> grow: speeds 5
+practice -> skill: speeds 5
+tool -> work: speeds 4
+technology -> work: speeds 4
+pressure -> reaction: speeds 3
+language -> communication: enables 6
+health -> work: enables 4
+knowledge -> decision: enables 3
+shelter -> survive: enables 4
+food -> work: enables 3
+
+## acoustics: how instruments and rooms make sound
+vibration -> sound: 7, resonance: 5, hum: 5, buzz: 5, wave: 4, shiver: 3
+resonance -> amplification: 7, loud: 5, timbre: 5, hum: 4, shiver: 3, collapse: 2
+amplification -> loud: 7, power: 3, awe: 3
+feedback -> amplification: 5, scream: 3
+standing wave -> resonance: 5, overtone: 5, pattern: 4
+overtone -> timbre: 7, harmony: 4, color: 2
+timbre -> recall: 3, emotion: 4
+trill -> excitement: 5, flutter: 3, birdsong: 2
+reed of instrument -> vibration: 7, buzz: 5, sound: 5
+bow of violin -> friction: 7, vibration: 6, sound: 5
+rosin -> friction: 6
+friction -> vibration: 4, squeak: 4
+string -> vibration: 5
+sympathetic string -> resonance: 6, overtone: 4, harmony: 3
+soundboard -> amplification: 6, resonance: 5
+embouchure -> timbre: 5, pitch: 4
+mouthpiece -> vibration: 4
+breath -> vibration: 3
+hammer -> vibration: 3
+piano -> vibration: 4
+violin -> vibration: 4
+flute -> standing wave: 4
+organ -> standing wave: 4
+room -> echo: 4, resonance: 4, reverberation: 5, shelter: 5, conversation: 3
+concert hall -> reverberation: 6, resonance: 4, listen: 5, awe: 3
+cathedral -> reverberation: 6, awe: 6, silence: 3
+acoustics -> reverberation: 5, resonance: 4
+reverberation -> memory: 2, space: 3, awe: 3
+bridge -> resonance: 2

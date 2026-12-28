@@ -1,0 +1,221 @@
+"""Associative thinking over the matrix of concepts.
+
+  python3 idea_generator/associate.py clock grief          what the two make one think of, and scenes for avara
+  python3 idea_generator/associate.py --wild 1 bureaucracy  from 0 (obvious) to 1 (far-fetched); --seed N for another train of thought
+
+The weights are signed 4-bit integers, the activations 32-bit floats. One thought is a few rounds of:
+  diffuse    x <- leak * start + (1 - leak) * S x, a leaky integrator over the graph: S is the matrix, normalized by the degrees
+  whiten     each activation is divided by what the concept gets from everywhere, regularized: clichés lose, particulars gain
+  noise      pink over the graph: the same power in each octave of diffusion steps, so that whole regions light up, not only single words;
+             it multiplies the activations: added, it would light up concepts that have nothing to do with the start
+  sharpen    signed power: the strong get stronger, the weak go out
+Each round begins at the start plus --wild times what the last one ended with: at 0 every round begins anew, at 1 the thought wanders on.
+"""
+import argparse
+import json
+import math
+import os
+
+import numpy as np
+import scipy.sparse as sp
+
+import matrix
+from rng_path import Rng
+
+LEAK = .3
+ROUNDS = 4
+FIELDS = 64                  # noises that measure how much of the pink noise each concept gets
+RIDGE = .15                  # regularization of the whitening, relative to the mean of the common activation
+WHITE = .25, .5              # the power of the whitening: at wild = 0, and what wild = 1 adds; 1 would be all, and favor odd corners
+SHARP = 1.4
+NOISE = 1.0                  # standard deviation of the logarithm of the activation, at wild = 1
+# avara's own words for how one shape becomes the next, how it moves, and what it is made of; by the concepts that call for them
+WAYS = dict(wind="wind scatter dandelion", pile="sand accumulate heap", flow="flow liquid river", whirl="whirl vortex spin", contour="contour line drawing",
+            burst="explode burst fireworks", rain="rain drop fall", swallow="black hole swallow vanish")
+MOTIONS = dict(breathe="breathe breath sleep", turn="turn rotate orbit", sway="sway tree wind", twist="twist helix spiral", wave="wave ocean ripple", pulse="pulse heartbeat beat",
+               swim="swim fish underwater", tilt="tilt balance seesaw", stretch="stretch elastic expand", still="stillness stone silence")
+MATTERS = dict(dust="dust sand ash", stars="star night sky sparkle", threads="thread weave yarn", bricks="brick wall building", rings="ring circle ripple", needles="needle spike pine",
+               streaks="rain speed comet", shards="glass broken crystal", crosses="cross stitch grid", pearls="pearl bubble dew")
+
+
+def normal(rng, count):
+    """Box-Muller"""
+    u = np.array([rng.uniform() for _ in range(2 * ((count + 1) // 2))]).reshape(2, -1)
+    r, a = np.sqrt(-2 * np.log(1 - u[0])), 2 * np.pi * u[1]
+    return np.concatenate([r * np.cos(a), r * np.sin(a)])[:count].astype(np.float32)
+
+
+def unit(x):
+    return x / (np.linalg.norm(x, axis=0, keepdims=True) + 1e-9)
+
+
+class Mind:
+    def __init__(self, names=None, weights=None, leak=LEAK):
+        self.names, self.families, _ = matrix.read_concepts()
+        if weights is None:
+            with open(matrix.path("associations.bin"), "rb") as f:
+                data = f.read()
+            if not data.endswith(matrix.fingerprint(self.names)):       # (the links are numbers of concepts: the order counts, too)
+                raise SystemExit("associations.bin was not made from this concepts.txt: run python3 idea_generator/matrix.py")
+            weights, _ = matrix.unpack(data)
+        if weights.shape[0] != len(self.names):
+            raise SystemExit("the matrix has another number of concepts")
+        self.weights, self.leak = weights, leak          # 4-bit integers; only the scales below are floats
+        self.find = matrix.Finder(self.names)
+        both = (weights.astype(np.int16) + weights.T.astype(np.int16)).tocsr()
+        scale = 1 / np.sqrt(np.asarray(abs(both).sum(1)).ravel() + 1.0)
+        self.S = (sp.diags(scale) @ both.astype(np.float32) @ sp.diags(scale)).tocsr().astype(np.float32)    # no eigenvalue beyond 1
+        start = np.ones(len(self.names), np.float32)
+        self.rare = np.sqrt(scale).astype(np.float32)                       # a hub is near everything, and says nothing; all of the degree divided out would favor odd corners
+        common = self.diffuse(start, S=abs(self.S))      # what each concept gets when all are active
+        self.common = common / common.mean() + RIDGE
+        self.spread = None                                # of the pink noise, for each concept
+
+    def diffuse(self, start, steps=12, S=None):
+        x, S = start, self.S if S is None else S
+        for _ in range(steps):
+            x = self.leak * start + (1 - self.leak) * (S @ x)
+        return x
+
+    def whiten(self, x, amount=1.0):
+        white = self.common ** -np.float32(amount)
+        return x * (white[:, None] if x.ndim > 1 else white)
+
+    def octaves(self, x, count=5):
+        """The same power in each octave of diffusion steps; x: one white noise, or one in each column"""
+        out = np.zeros_like(x)
+        for k in range(count):
+            out += unit(x)
+            for _ in range(1 << k):
+                x = self.S @ x
+        return unit(out)
+
+    def pink(self, rng):
+        """With the same variance for every concept: diffusion gathers the noise at the hubs, and think() would light them up whatever the start is"""
+        size = len(self.names)
+        if self.spread is None:                          # measured once, on FIELDS noises of its own; regularized
+            power = (self.octaves(normal(Rng(1), size * FIELDS).reshape(size, FIELDS)) ** 2).mean(1)
+            self.spread = np.sqrt(power + .1 * power.mean()).astype(np.float32)
+        return unit(self.octaves(normal(rng, size)) / self.spread)
+
+    def think(self, seeds, rng, wild=.5):
+        start = np.zeros(len(self.names), np.float32)
+        start[seeds] = 1 / math.sqrt(len(seeds))
+        x = start
+        for _ in range(ROUNDS):
+            x = self.whiten(self.diffuse(start + wild * x), WHITE[0] + WHITE[1] * wild)
+            x = unit(x * np.exp(np.float32(wild * NOISE * math.sqrt(len(x))) * self.pink(rng)))
+            x = unit(np.sign(x) * np.abs(x) ** SHARP)
+        return x
+
+    def surprises(self, seeds, x, count=8, only=None):
+        """The strongest that are not linked to the seeds already, and not all from one corner"""
+        near = set(seeds)
+        for s in seeds:
+            near |= set(self.weights[s].indices) | set(self.weights[:, s].nonzero()[0])
+        words = {w for s in seeds for w in self.names[s].split()}
+        out, crowd = [], {}
+        for i in np.argsort(-x):
+            f = min(self.families[self.names[i]])
+            if i in near or words & set(self.names[i].split()) or only is not None and self.names[i] not in only:
+                continue
+            if x[i] <= 0 or crowd.get(f, 0) >= 2 or self.families[self.names[i]] & set().union(*(self.families[self.names[s]] for s in seeds)):
+                continue
+            crowd[f] = crowd.get(f, 0) + 1
+            out.append(int(i))
+            if len(out) == count:
+                break
+        return out
+
+    def link(self, a, b):
+        """How strongly a leads to b over other concepts, two steps far"""
+        return float((self.S[a] @ self.S[:, b]).sum() + self.S[a, b])
+
+    def bridge(self, a, b, count=3):
+        """What two concepts have in common: where the diffusions from both meet, less what is common to all"""
+        start = np.zeros((len(self.names), 2), np.float32)
+        start[a, 0] = start[b, 1] = 1
+        x = np.maximum(0, self.whiten(self.diffuse(start), .5))
+        x[[a, b]] = 0
+        x *= self.rare[:, None]
+        both = np.sqrt(x[:, 0] * x[:, 1])
+        return [int(i) for i in np.argsort(-both)[:count] if both[i] > 0]
+
+    def stand_in(self, seeds, can, *others):
+        """A seed that can be drawn; else the nearest concept that can: bureaucracy is drawn as a labyrinth"""
+        for s in seeds:
+            if self.names[s] in can and s not in others:
+                return s
+        start = np.zeros(len(self.names), np.float32)
+        start[seeds] = 1
+        x = self.diffuse(start) * self.rare
+        return next(int(i) for i in np.argsort(-x) if self.names[i] in can and i not in others)
+
+    def pick(self, table, x):
+        def score(words):
+            some = [self.find(w) for w in words.split()]
+            some = [i for i in some if i is not None]
+            return sum(float(x[i]) for i in some) / max(1, len(some))
+        return max(table, key=lambda k: score(table[k]))
+
+    def scene(self, *shapes):
+        """A scene for avara's picture "morph": each shape becomes the next"""
+        start = np.zeros(len(self.names), np.float32)
+        start[list(shapes)] = 1
+        x = self.whiten(self.diffuse(start), .5)
+        return dict(picture="morph", **{"with": dict(shapes=[self.names[i] for i in shapes], way=self.pick(WAYS, x), motion=self.pick(MOTIONS, x), matter=self.pick(MATTERS, x))})
+
+
+def scene_of(mind, seeds, middle, can):
+    """One start becomes what it brings to mind. With two starts that lies between them: robot, scarecrow, garden"""
+    first = mind.stand_in(seeds[:1] if len(seeds) == 2 else seeds, can, middle)
+    return mind.scene(first, middle, *([mind.stand_in(seeds[1:], can, middle, first)] if len(seeds) == 2 else []))
+
+
+def seeds_in(mind, text):
+    """The concepts that a text speaks of; the longest names first"""
+    words, out = [w.strip(",.;:'") for w in text.lower().split()], []
+    most = max(len(name.split()) for name in mind.names)
+    n = 0
+    while n < len(words):
+        for size in range(most, 0, -1):
+            i = mind.find(" ".join(words[n:n + size])) if n + size <= len(words) and (size > 1 or len(words[n]) > 3) else None
+            if i is not None:
+                out.append(i)
+                n += size
+                break
+        else:
+            parts = words[n].split("-")                      # ("x-ray" is a concept; "mushroom-knight" is none, but two)
+            words[n:n + 1] = parts if len(parts) > 1 else []
+    return list(dict.fromkeys(out))
+
+
+def read_drawable():
+    return set(open(matrix.path("drawable.txt"), encoding="utf-8").read().split("\n"))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("concepts", nargs="+")
+    p.add_argument("--wild", type=float, default=.5)
+    p.add_argument("--seed", type=int, default=1)
+    o = p.parse_args()
+    if not 0 <= o.wild <= 1:
+        p.error("--wild is from 0 to 1")
+    mind = Mind()
+    seeds = [mind.find(c) for c in o.concepts]
+    if None in seeds:
+        raise SystemExit("not a concept: " + ", ".join(c for c, s in zip(o.concepts, seeds) if s is None))
+    rng = Rng(o.seed)
+    x = mind.think(seeds, rng, o.wild)
+    print("thinks of:")
+    for i in mind.surprises(seeds, x, 10):
+        print(f"  {mind.names[i]:24} by way of {', '.join(mind.names[k] for k in mind.bridge(seeds[0], i))}")
+    print("scenes for avara (story.json):")
+    can = read_drawable()
+    for i in mind.surprises(seeds, x, 3, can):
+        print("  " + json.dumps(scene_of(mind, seeds, i, can)))
+
+
+if __name__ == "__main__":
+    main()

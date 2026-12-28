@@ -1,0 +1,297 @@
+# Links by hand. "a - b": opposites (a negative weight). "a = b": the picture of one can stand for the other.
+order - chaos
+light - darkness
+day - night
+birth - death
+grow - shrink
+expand - contract
+open - close
+build - destroy
+smooth - rough
+soft - hard
+sharp - blunt
+wet - dry
+hot - cold
+fire - water
+fire - ice
+heavy - light weight
+transparent - opaque
+hollow - solid
+loud - quiet
+sound - silence
+fast - slow
+speed - stillness
+joy - sadness
+love - hatred
+hope - despair
+calm - panic
+courage - fear
+trust - suspicion
+war - peace
+freedom - prison
+truth - lie
+near - far
+inside - outside
+above - below
+tiny - huge
+narrow - wide
+deep - shallow
+past - future
+youth - old age
+beginning - ending
+memory - forgetting
+appear - vanish
+reveal - conceal
+gather - scatter
+merge - split
+melt - freeze
+rise - fall
+accelerate - slow down
+heaven - hell
+summer - winter
+flood - drought
+wealth - poverty
+abundance - scarcity
+victory - defeat
+friend - enemy
+hero - villain
+simple - complex
+natural - artificial
+old - new
+alive - dead
+symmetry - asymmetry
+unity - diversity
+certainty - doubt
+success - failure
+laugh - cry
+visible - hidden
+clean - dirty
+full - empty
+crowd - solitary tree
+random walk - straight
+permanent - temporary
+predator - prey
+sunrise - sunset
+attack - defense
+arrival - departure
+consonance - dissonance
+crescendo - decrescendo
+staccato - legato
+neuron = tree
+neural network = city at night
+brain = walnut
+brain = coral reef
+lightning = river
+lightning = root
+river = vein
+river = snake
+lung = tree
+mycelium = internet
+mycelium = subway
+galaxy = whirlpool
+galaxy = hurricane
+galaxy = snail shell
+atom = solar system
+eye = nebula
+iris of eye = volcano crater
+fingerprint = tree ring
+tree ring = vinyl record
+tree ring = ripple
+fingerprint = contour
+memory = library
+memory = fog
+memory = palimpsest
+forgetting = erosion
+forgetting = dandelion
+time = river
+time = sand
+hourglass = double pendulum
+clock = heart organ
+clockwork = solar system
+clock = sunflower
+gear = sunflower
+gear = daisy
+heartbeat = drum
+heartbeat = pulsar
+breath = tide
+sleep = deep sea
+dream = underwater
+dream = labyrinth
+idea = light bulb
+idea = seed
+idea = spark
+creativity = fireworks
+curiosity = open door
+doubt = fork in the road
+decision = crossroads
+bureaucracy = labyrinth
+city = circuit board
+city = anthill
+city = coral reef
+skyscraper = crystal
+crowd = school of fish
+crowd = sandpile
+murmuration = smoke
+rumor = wildfire
+rumor = ripple
+epidemic = wildfire
+epidemic = falling dominoes
+money = water
+economy = bloodstream
+stock market = roller coaster
+inflation = balloon
+debt = snowball effect
+bubble of prices = soap bubble
+bankruptcy = house of cards
+empire = iceberg
+empire = sandcastle
+revolution = volcano
+law = spider web
+justice = balance scale
+censorship = eraser
+propaganda = puppet
+peace = lotus
+war = chess
+language = bridge
+translation = bridge
+conversation = weaving
+alphabet = dna
+book = bird
+page = wing
+music = architecture
+fugue = tessellation
+melody = mountain
+chord = rainbow
+symphony = forest
+choir = murmuration
+echo = concentric rings
+silence = snow
+umbrella = jellyfish
+umbrella = mushroom
+parachute = jellyfish
+parachute = dandelion
+helicopter = maple
+helicopter = dragonfly
+submarine = whale
+airship = whale
+bulldozer = beetle
+crane = heron
+robot arm = elephant
+telescope = snail
+bridge = harp
+suspension bridge = spider web
+cathedral = forest
+flying buttress = rib cage
+dome = eggshell
+geodesic dome = virus
+stained glass = butterfly
+chandelier = jellyfish
+lighthouse = pulsar
+lighthouse = candle
+castle = chess
+ship = cradle
+sail = wing
+ark = seed
+spacecraft = dandelion
+astronaut = embryo
+black hole = drain
+big bang = dandelion
+constellation = network
+satellite = moth
+planet = marble toy
+crater = raindrop
+comet = tadpole
+snowflake = crystal lattice
+snowflake = lace
+frost = fern
+desert = ocean
+dune = wave
+avalanche = domino effect
+glacier = river
+tornado = spinning top
+volcano = fountain
+cloud = sheep
+rain = pluck string
+aurora = curtain
+flame = tulip
+fire = dancer
+firefly = star
+city at night = firefly
+candle = life
+smoke = ghost
+ash = snow
+phoenix = sprout from ash
+metamorphosis = origami
+cocoon = sleeping bag
+butterfly = book
+spider = weaver
+bee = pixel
+honeycomb = apartment
+turtle = island
+elephant = mountain
+peacock = eye
+hedgehog = sunflower
+octopus = root
+nautilus = spiral staircase
+snail = spiral staircase
+dna = spiral staircase
+dna = ladder
+evolution = tree
+family tree = river
+childhood = kite
+old age = tree ring
+death = open door
+birth = sunrise
+love = magnet
+friendship = weave
+jealousy = ivy
+anger = volcano
+grief = rain
+loneliness = lighthouse
+hope = candle in the dark
+fear = long shadow
+secret = matryoshka doll
+lie = spider web
+truth = mirror
+identity = mask
+self = hall of mirrors
+mind = maze
+thought = bird
+attention = spotlight
+distraction = moth
+habit = river
+addiction = whirlpool
+freedom = kite
+prison = birdcage
+fate = marionette
+fate = train
+chance = dice
+risk = tightrope
+balance = tightrope
+progress = stairs
+patience = stalactite
+haste = sparkler
+infinity = mobius strip
+infinity = hall of mirrors
+recursion = matryoshka doll
+algorithm = recipe
+code = weaving
+loom = punched card
+data = rain
+pixel = mosaic
+encryption = lock
+virus software = weed
+internet = nervous system
+artificial intelligence = golem
+machine learning = child
+compression = fold
+error = crack pattern
+feedback loop = ouroboros
+entropy = melting glacier
+resonance = bell
+quantum = dice
+superposition = double exposure
+entanglement = twin
+gravity = funnel
+magnetic field = hair
+chaos = butterfly
