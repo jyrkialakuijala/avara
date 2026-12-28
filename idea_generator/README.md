@@ -19,9 +19,19 @@ About 5600 concepts (`concepts.txt`) and a sparse matrix of the connections betw
 kind (looks, moves, sounds, causes, feels, like, opposite, or kin: the same family) and takes 20 bits in all; with at most 100 links for each concept the file
 stays below 1.5 MB. The activations are 32-bit floats.
 
-A thought (`associate.py`) is a few rounds of diffusion through the matrix (a leaky integrator), regularized whitening (each activation is
-divided by what the concept gets from everywhere), pink noise over the graph (the same variance for every concept) that multiplies the activations, and sharpening by a signed power. `--wild` sets
-how much of whitening and noise there is, and how much each round builds on the one before: 0 is obvious, 1 far-fetched.
+A thought (`associate.py`) is the sum of the start x and of all the stages on three ways through the matrix:
+I(x) + II(x) + IIF(x) + IIFF(x) + IIFFF(x) + IIFFFF(x) + IF(x) + IFF(x) + IFFF(x) + F(x) + FF(x) + FFF(x) + x, where F is a product with the matrix and I with
+its transpose. Links count in both directions, so here the two differ only by their noise: with the directions kept apart fewer hidden links were found again. After each
+product come regularized whitening (each activation is divided by what the concept gets from everywhere), pink noise over the graph (the same variance for every
+concept) that multiplies the activations, and normalization. `--wild` sets how much of whitening and noise there is: 0 is obvious, 1 far-fetched.
+
+The products are in Rust (`sparse_rust`, called from `sparse.py`), with AVX-512 where the processor has it: 16 rows at once for one vector, up to 64 vectors at once without
+gathers. Without the library scipy does the same, more slowly.
+
+```bash
+cargo build --release --manifest-path idea_generator/sparse_rust/Cargo.toml
+cargo test --release --manifest-path idea_generator/sparse_rust/Cargo.toml
+```
 
 | Links from | File |
 |---|---|

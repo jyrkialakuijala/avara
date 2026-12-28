@@ -1,0 +1,14 @@
+[package]
+name = "sparse_rust"
+version = "0.1.0"
+edition = "2021"
+description = "The matrix operations of the idea generator, with AVX-512 where the processor has it"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

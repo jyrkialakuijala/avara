@@ -7,6 +7,7 @@ import ideas
 import ask
 import associate
 import matrix
+import sparse
 import numpy as np
 import scipy.sparse as sp
 import scipy.sparse.linalg as spl
@@ -51,6 +52,37 @@ class Associations(unittest.TestCase):
         n = len(self.mind.names)
         full = {(a, b): (7, 1) for a in range(n) for b in range(matrix.LINKS_MOST + 5)}
         self.assertLess(len(matrix.pack(n, full)), 2e6)
+
+    def test_rust_is_scipy(self):
+        """The same thoughts with and without the library, with and without AVX-512"""
+        if not sparse.LIB:
+            self.skipTest("sparse_rust is not built")
+        fast, r = self.mind.matrix, Rng(4)
+        slow = sparse.Matrix(fast.weights, fast.left, fast.right, library=False)
+        part = [sparse.Matrix(fast.weights[:, :77], fast.left, fast.right[:77], library) for library in (True, False)]    # not square
+        n, library = len(self.mind.names), sparse.LIB
+        try:
+            for avx512 in (True, False):
+                fast.avx512(avx512)
+                for shape in ((n,), (n, 1), (n, 3), (n, 70)):
+                    x = sparse.normal(r, int(np.prod(shape))).reshape(shape)
+                    for a, b in ((fast @ x, slow @ x), (fast.diffuse(x, .3, 5), slow.diffuse(x, .3, 5)), (fast.octaves(x, 4), slow.octaves(x, 4)),
+                                 (fast.T @ x, slow @ x), (part[0] @ x[:77], part[1] @ x[:77]), (part[0].T @ x, part[1].T @ x)):
+                        self.assertEqual((a.shape, a.dtype), (b.shape, b.dtype))
+                        np.testing.assert_allclose(a, b, atol=3e-6 * abs(b).max())
+            fast.avx512(True)
+            with self.assertRaises(ValueError):
+                fast @ np.ones(n - 1, np.float32)
+            for count in (1, 2, 7, 1000):
+                a, b = Rng(5), Rng(5)
+                x = sparse.normal(a, count)
+                sparse.LIB = None
+                np.testing.assert_allclose(x, sparse.normal(b, count), rtol=1e-6)
+                sparse.LIB = library
+                self.assertEqual(a.s, b.s)
+        finally:
+            sparse.LIB = library
+            fast.avx512(True)
 
     def test_activations(self):
         x = self.mind.think([self.mind.find("clock")], Rng(1), 1.0)

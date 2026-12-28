@@ -3,13 +3,16 @@
   python3 idea_generator/associate.py clock grief          what the two make one think of, and scenes for avara
   python3 idea_generator/associate.py --wild 1 bureaucracy  from 0 (obvious) to 1 (far-fetched); --seed N for another train of thought
 
-The weights are signed 4-bit integers, the activations 32-bit floats. One thought is a few rounds of:
-  diffuse    x <- leak * start + (1 - leak) * S x, a leaky integrator over the graph: S is the matrix, normalized by the degrees
+The weights are signed 4-bit integers, the activations 32-bit floats. One thought is the sum of the start x and of what it becomes on the way:
+  I(x) + II(x) + IIF(x) + IIFF(x) + IIFFF(x) + IIFFFF(x) + IF(x) + IFF(x) + IFFF(x) + F(x) + FF(x) + FFF(x) + x
+read from the left: IIF is twice backward, then forward. F is a product with the matrix, normalized by the degrees, and I with its transpose.
+Links count in both directions here, so that the matrix is its own transpose and I and F differ only by their noise: with the directions kept
+apart, fewer hidden links were found again. After each product:
   whiten     each activation is divided by what the concept gets from everywhere, regularized: clichés lose, particulars gain
   noise      pink over the graph: the same power in each octave of diffusion steps, so that whole regions light up, not only single words;
              it multiplies the activations: added, it would light up concepts that have nothing to do with the start
-  sharpen    signed power: the strong get stronger, the weak go out
-Each round begins at the start plus --wild times what the last one ended with: at 0 every round begins anew, at 1 the thought wanders on.
+  normalize  to the length 1, so that each stage counts the same in the sum
+--wild sets how much of whitening and noise there is. The products are in Rust (sparse.py).
 """
 import argparse
 import json
@@ -20,15 +23,18 @@ import numpy as np
 import scipy.sparse as sp
 
 import matrix
+import sparse
 from rng_path import Rng
+from sparse import normal, unit
 
 LEAK = .3
-ROUNDS = 4
+STEPS = 12                   # of the diffusion
+OCTAVES = 5                  # of the pink noise
+STAGES = "I II IIF IIFF IIFFF IIFFFF IF IFF IFFF F FF FFF".split()       # each is one product more than the stage without its last letter
 FIELDS = 64                  # noises that measure how much of the pink noise each concept gets
 RIDGE = .15                  # regularization of the whitening, relative to the mean of the common activation
-WHITE = .25, .5              # the power of the whitening: at wild = 0, and what wild = 1 adds; 1 would be all, and favor odd corners
-SHARP = 1.4
-NOISE = 1.0                  # standard deviation of the logarithm of the activation, at wild = 1
+WHITE = .35, .7              # the power of the whitening at each stage: at wild = 0, and what wild = 1 adds; more would favor odd corners
+NOISE = 1.0                  # standard deviation of the logarithm of the activation at each stage, at wild = 1; .75 of it at .5
 # avara's own words for how one shape becomes the next, how it moves, and what it is made of; by the concepts that call for them
 WAYS = dict(wind="wind scatter dandelion", pile="sand accumulate heap", flow="flow liquid river", whirl="whirl vortex spin", contour="contour line drawing",
             burst="explode burst fireworks", rain="rain drop fall", swallow="black hole swallow vanish")
@@ -36,17 +42,6 @@ MOTIONS = dict(breathe="breathe breath sleep", turn="turn rotate orbit", sway="s
                swim="swim fish underwater", tilt="tilt balance seesaw", stretch="stretch elastic expand", still="stillness stone silence")
 MATTERS = dict(dust="dust sand ash", stars="star night sky sparkle", threads="thread weave yarn", bricks="brick wall building", rings="ring circle ripple", needles="needle spike pine",
                streaks="rain speed comet", shards="glass broken crystal", crosses="cross stitch grid", pearls="pearl bubble dew")
-
-
-def normal(rng, count):
-    """Box-Muller"""
-    u = np.array([rng.uniform() for _ in range(2 * ((count + 1) // 2))]).reshape(2, -1)
-    r, a = np.sqrt(-2 * np.log(1 - u[0])), 2 * np.pi * u[1]
-    return np.concatenate([r * np.cos(a), r * np.sin(a)])[:count].astype(np.float32)
-
-
-def unit(x):
-    return x / (np.linalg.norm(x, axis=0, keepdims=True) + 1e-9)
 
 
 class Mind:
@@ -65,48 +60,40 @@ class Mind:
         both = (weights.astype(np.int16) + weights.T.astype(np.int16)).tocsr()
         scale = 1 / np.sqrt(np.asarray(abs(both).sum(1)).ravel() + 1.0)
         self.S = (sp.diags(scale) @ both.astype(np.float32) @ sp.diags(scale)).tocsr().astype(np.float32)    # no eigenvalue beyond 1
-        start = np.ones(len(self.names), np.float32)
+        self.matrix = sparse.Matrix(both, scale, scale)  # the same, for the products
         self.rare = np.sqrt(scale).astype(np.float32)                       # a hub is near everything, and says nothing; all of the degree divided out would favor odd corners
-        common = self.diffuse(start, S=abs(self.S))      # what each concept gets when all are active
+        common = sparse.Matrix(abs(both), scale, scale).diffuse(np.ones(len(self.names), np.float32), leak, STEPS)      # what each concept gets when all are active
         self.common = common / common.mean() + RIDGE
         self.spread = None                                # of the pink noise, for each concept
 
-    def diffuse(self, start, steps=12, S=None):
-        x, S = start, self.S if S is None else S
-        for _ in range(steps):
-            x = self.leak * start + (1 - self.leak) * (S @ x)
-        return x
+    def diffuse(self, start):
+        """x <- leak * start + (1 - leak) * S x, a leaky integrator over the graph"""
+        return self.matrix.diffuse(start, self.leak, STEPS)
 
     def whiten(self, x, amount=1.0):
         white = self.common ** -np.float32(amount)
         return x * (white[:, None] if x.ndim > 1 else white)
 
-    def octaves(self, x, count=5):
-        """The same power in each octave of diffusion steps; x: one white noise, or one in each column"""
-        out = np.zeros_like(x)
-        for k in range(count):
-            out += unit(x)
-            for _ in range(1 << k):
-                x = self.S @ x
-        return unit(out)
-
-    def pink(self, rng):
-        """With the same variance for every concept: diffusion gathers the noise at the hubs, and think() would light them up whatever the start is"""
+    def pink(self, rng, count=1):
+        """`count` noises, one in each column. With the same variance for every concept: diffusion gathers the noise at the hubs, and think()
+        would light them up whatever the start is"""
         size = len(self.names)
         if self.spread is None:                          # measured once, on FIELDS noises of its own; regularized
-            power = (self.octaves(normal(Rng(1), size * FIELDS).reshape(size, FIELDS)) ** 2).mean(1)
+            power = (self.matrix.octaves(normal(Rng(1), size * FIELDS).reshape(size, FIELDS), OCTAVES) ** 2).mean(1)
             self.spread = np.sqrt(power + .1 * power.mean()).astype(np.float32)
-        return unit(self.octaves(normal(rng, size)) / self.spread)
+        white = np.stack([normal(rng, size) for _ in range(count)], axis=1)
+        return unit(self.matrix.octaves(white, OCTAVES) / self.spread[:, None])
 
     def think(self, seeds, rng, wild=.5):
         start = np.zeros(len(self.names), np.float32)
         start[seeds] = 1 / math.sqrt(len(seeds))
-        x = start
-        for _ in range(ROUNDS):
-            x = self.whiten(self.diffuse(start + wild * x), WHITE[0] + WHITE[1] * wild)
-            x = unit(x * np.exp(np.float32(wild * NOISE * math.sqrt(len(x))) * self.pink(rng)))
-            x = unit(np.sign(x) * np.abs(x) ** SHARP)
-        return x
+        amount = WHITE[0] + WHITE[1] * wild
+        noise = np.exp(np.float32(wild * (2 - wild) * NOISE * math.sqrt(len(start))) * self.pink(rng, len(STAGES)))
+        at, total = {"": start}, unit(self.whiten(start, amount))
+        for k, stage in enumerate(STAGES):
+            at[stage] = unit(self.whiten(self.matrix @ at[stage[:-1]], amount) * noise[:, k])
+            total = total + at[stage]
+        return unit(total)
 
     def surprises(self, seeds, x, count=8, only=None):
         """The strongest that are not linked to the seeds already, and not all from one corner"""
