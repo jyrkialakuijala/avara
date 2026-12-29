@@ -15,7 +15,9 @@ import numpy as np
 
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 import origami
+import people
 from emojis import show, sign
+from performers import body
 from rng import Rng
 from stage import View, pink, step
 from tales import curve, tube
@@ -24,7 +26,7 @@ from work import Work, put
 TAU = 2 * math.pi
 # fold: (the real thing: a sign of the font, or None if it is drawn here; where it lives; what it stands for)
 MEANS = {
-    "sailboat": ("⛵", "water", "setting out, a journey, trade, trust in the wind"), "boat": ("🚢", "water", "a voyage, trade, many in one boat"),
+    "sailboat": ("⛵", "water", "setting out, a journey, trade, trust in the wind"), "boat": (None, "water", "a voyage, trade, many in one boat"),
     "swan": ("🦢", "water", "grace, faithfulness, what became beautiful late"), "duck": ("🦆", "water", "calm above, busy below"), "goose": ("🪿", "ground", "watchfulness"),
     "fish": ("🐟", "deep", "food, life in the water, one of many"), "tropical fish": ("🐠", "deep", "variety, a reef"), "whale": ("🐳", "deep", "something very large, the ocean, protection of nature"),
     "shark": ("🦈", "deep", "danger, competition"), "seal": ("🦭", "ground", "play, the arctic"),
@@ -46,6 +48,54 @@ MEANS = {
     "picture frame": ("🖼", "alone", "memory, art"), "notebook": ("📓", "alone", "learning, notes, a plan"), "ice cream": ("🍦", "alone", "summer, a treat"),
     "pizza slice": ("🍕", "alone", "sharing, a share of the whole"), "bucket": ("🪣", "alone", "work, cleaning, a store that fills or leaks"),
 }
+
+
+STROKE = 3.2                         # s, from one pull of the oars to the next
+
+
+def rowing_boat(v, x, y, size, turn, t, who):
+    """A wooden boat, rowed to the right: two pull in the same rhythm and look back, as rowers do, and somebody at the stern looks ahead. y: the middle of a square of this size, whose
+    lower edge is the keel, which is under water; who: three people"""
+    z = size / 142
+    to = lambda q: put(q, x, y, turn, z)
+    f = t / STROKE % 1
+    pull = step(f, .08, .46) if f < .5 else 1 - step(f, .55, 1.0)        # 0: arms stretched, the blade ahead; 1: the hands at the body
+    lift = 0.0 if .06 < f < .48 else min(1.0, 14 * min(abs(f - .06), abs(f - .48), abs(f - 1.06)))
+    wood, dark, pale = v.pal.mix((.56, .36, .20), "main", .10), (.27, .16, .09), (.86, .68, .44)
+    rail = lambda q: 33 - 11 * abs(q) ** 2.6                             # y of the upper edge, from the stern (-1) to the bow (1)
+    top = [(68 * q + (5 * q ** 3 if q > 0 else 0), rail(q)) for q in np.linspace(-1, 1, 33)]
+    keel = [(64 - 6 * (1 - math.cos(g)) - 116 * (g / math.pi), 40 + 30 * math.sin(g) ** .55) for g in np.linspace(0, math.pi, 49)]
+    water = lambda a: 57 + 1.3 * math.sin(.11 * a + 1.9 * t) + .7 * math.sin(.23 * a - 1.3 * t)
+    keel = [(a, min(b, water(a))) for a, b in keel]
+    v.path(to([(a, b) for a, b in top] + [(a * .94, b + 9) for a, b in top[::-1]]), 0, "main", 1, closed=True, fill=v.pal.mix(wood, (0, 0, 0), .55))      # its inside
+    coats = v.pal.mix("main", "text", .10), v.pal.mix("accent", "background", .12), v.pal.mix("light", "steel", .45)
+    oars = []
+    for k, hx in enumerate((-13.0, 27.0)):
+        lean = -.34 + .56 * pull
+        hip = to([(hx, 35)])[0]
+        shoulder = (hx + 17.5 * math.sin(lean), 35 - 17.5 * math.cos(lean))
+        hand = (shoulder[0] - 20 + 15 * pull, shoulder[1] + 9 - 2.5 * lift)
+        hold = to([hand, (hand[0] + 1.5, hand[1] + .8)])
+        body(v, hip, 66 * z, coats[k], who[k], [hold[1], hold[0]], to([(hx - 25, 46), (hx - 23, 46)]), lean=lean + turn, face=-1.0, turn=.35, knees=(1, 1), elbows=((.6, .8), (.6, .8)))
+        pin = (hx - 12, rail((hx - 12) / 68) - 1)
+        blade = (pin[0] - 1.9 * (hand[0] - pin[0]) - 5, 61 - 15 * lift)
+        oars.append((hand, pin, blade))
+    sits = to([(-49, 31)])[0]
+    body(v, sits, 64 * z, coats[2], who[2], to([(-38, 24), (-36, 25)]), to([(-31, 46), (-29, 46)]), lean=.05 + turn + .03 * math.sin(TAU * f), face=1.0, turn=.4, knees=(-1, -1))
+    v.path(to(top + keel), 1.0 * z, dark, 1, closed=True, fill=wood)
+    for q, a in ((.30, .55), (.58, .5), (.82, .4)):                      # the planks
+        v.path(to([(a_ * (1 - .10 * q), min(water(a_), b + (66 - b) * q * (1 - .55 * abs(a_ / 70) ** 3))) for a_, b in top[1:-1]]), .9 * z, dark, a)
+    v.path(to([(a, b + 1) for a, b in top]), 3.2 * z, pale, 1, cap=True)
+    v.path(to([(a, water(a) + .6) for a in np.linspace(-80, 74, 50)]), 1.5 * z, v.pal.mix((.62, .80, .90), "main", .2), .75, cap=True)      # where the water touches it, and its wake
+    for hand, pin, blade in oars:
+        v.path(to([hand, pin, blade]), 2.1 * z, v.pal.mix(pale, dark, .18), 1, cap=True)
+        way = math.hypot(blade[0] - pin[0], blade[1] - pin[1])
+        ux, uy = (blade[0] - pin[0]) / way, (blade[1] - pin[1]) / way
+        v.path(to([(blade[0] - 3 * ux, blade[1] - 3 * uy), (blade[0] + 9 * ux, blade[1] + 9 * uy)]), 5.2 * z, pale, 1, cap=True)
+        v.dot(*to([pin])[0], 1.8 * z, dark, 1)
+        if lift < .3:                                                    # the water around the blade
+            for r in (5, 9):
+                v.path(to([(blade[0] + 2 + r * math.cos(g), 63 + .28 * r * math.sin(g)) for g in np.linspace(0, TAU, 21)]), .8 * z, "light", .55 * (1 - lift / .3) * (1 - r / 14))
 
 
 def filled(draw, n=64):
@@ -73,7 +123,7 @@ def plain():
 @functools.lru_cache(None)
 def mirrored(fold):
     """Does the real thing look the other way than the paper?"""
-    if MEANS[fold][0] is None:
+    if MEANS[fold][0] is None:                                           # (these are drawn so that they look where the paper did)
         return False
     pal = plain()
     m = origami.model(fold)
@@ -140,7 +190,8 @@ class Symbol(Work):
         """-> x, y, size, turn"""
         home, swing = MEANS[self.thing][1], step(t, 0, 5)
         if home == "water":
-            return 7 * pink(.25 * t, 3), -6 + 3.2 * math.sin(1.25 * t), 142, .045 * math.sin(1.25 * t + .8)
+            low, rock = (4, .5) if self.thing == "boat" else (-6, 1)     # (the boat lies in the water, and is long)
+            return 7 * pink(.25 * t, 3), low + 3.2 * rock * math.sin(1.25 * t), 142, .045 * rock * math.sin(1.25 * t + .8)
         if home == "deep":
             return 20 * swing * math.sin(.33 * t), 7 * math.sin(.9 * t), 136, .05 * math.sin(.9 * t + 1)
         if home == "sky":
@@ -157,6 +208,8 @@ class Symbol(Work):
 
     def foot(self):
         """The lower edge of the thing, in parts of its longer side"""
+        if self.thing == "boat":
+            return .42
         s = sign(MEANS[self.thing][0]) if MEANS[self.thing][0] else None
         return s.get_height() / max(s.get_width(), s.get_height()) / 2 if s else .3
 
@@ -169,7 +222,9 @@ class Symbol(Work):
                 v.words(0, 134, self.word, 17, "text", step(t, 3.4, 4.4), bold=True, align=.5, most=330, halo=True)
         if self.part == "rest":
             return
-        if code is None:
+        if self.thing == "boat":
+            rowing_boat(v, x, y, size, turn, t, [people.families(9, self.seed, self.audience)[k].member(0, "adult") for k in (1, 4, 6)])
+        elif code is None:
             crane(v, x, y, size, .42 * t)
         elif mirrored(self.thing):
             c = v.c
