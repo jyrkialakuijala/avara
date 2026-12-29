@@ -15,6 +15,7 @@ import math
 import cairo
 import numpy as np
 
+import nightsky
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 from modern import arc, box
 from performers import body, fire, flicker, joint, window
@@ -178,8 +179,7 @@ class Tale(Gesture):
     WHATS = ["book", "dragon", "pegasus", "knights", "royal", "dwarf", "orc"]
 
     def night(self, v, t, ground, tone=.16, moon=(-120, -92)):
-        for k in range(70):
-            v.dot(-184 + 368 * self.chance[2 * k], -146 + 200 * self.chance[2 * k + 1], .4 + .6 * self.chance[k + 300], "text", .35 + .3 * math.sin(1.3 * t + k))
+        nightsky.draw(v, self.chance[0], t, ground - 14, ink=True)
         if moon:
             v.glow(*moon, 62, .35, "text")
             v.dot(*moon, 15, v.pal.mix("accent", "text", .7), .95)
@@ -468,8 +468,7 @@ class Tale(Gesture):
         for x in (-132, -44, 44, 132):                                   # windows to the night
             q = [(x - 22, 40), (x - 22, -60)] + arc(x, -60, 22, math.pi, TAU, 1.1) + [(x + 22, -60), (x + 22, 40)]
             v.path(q, 2.4, "accent", .8, closed=True, fill=v.pal.mix("background", (0, 0, 0), .35))
-            for k in range(7):
-                v.dot(x - 17 + 34 * self.chance[int(x) % 50 + k], -74 + 106 * self.chance[60 + int(x) % 50 + k], .8, "text", .5 + .3 * math.sin(2 * t + k))
+            nightsky.draw(v, self.chance[0], t, 60, ink=True, where=lambda p, q, x=x: abs(p - x) < 20 and q < 38 and (q > -60 or math.hypot(p - x, q + 60) < 20))
             v.path([(x, -84), (x, 40)], 1.2, "accent", .6)
             v.path([(x - 22, -20), (x + 22, -20)], 1.2, "accent", .6)
         for x in (-88, 0, 88):

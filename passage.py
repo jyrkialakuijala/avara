@@ -12,6 +12,7 @@ import math
 import cairo
 import numpy as np
 
+import nightsky
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 from modern import arc, box
 from performers import body
@@ -88,7 +89,7 @@ class Passage(Remains):
         b = v.pal.mix(v.pal.mix(day, (.98, .78, .74), min(1, 1.6 * one)), (1.0, .82, .58), max(0, 2 * one - 1))
         soft = 14 + 176 * gone
         self.fade(v, [(-190, -150), (190, -150), (190, floor), (-190, floor)], (-soft, 0), (soft, 0), [(0, a, 1), (.5, mid(a, b, .5), 1), (1, b, 1)])
-        v.dots([(-186 + 172 * self.chance[k], -146 + 170 * self.chance[k + 60]) for k in range(44)], .8, "text", .75 * (1 - .8 * one))
+        nightsky.draw(v, self.chance[0], t, floor - 24, 1 - .9 * one, among=(-1.0, -.1), where=lambda x, y: x < -14)
         v.dot(-128, -100, 11, (.93, .93, .88), 1 - .6 * one)
         v.dot(-123, -103, 9.5, v.pal.mix(a, "text", .04), 1 - .6 * one)
         v.glow(126, -98, 88, .85, "light")
@@ -296,7 +297,7 @@ class Passage(Remains):
         sky = v.pal.mix((.13, .17, .30), "background", .30)
         glow = v.pal.mix((.86, .50, .36), "accent", .15)
         self.fade(v, [(-190, -150), (190, -150), (190, 70), (-190, 70)], (0, -150), (0, 52), [(0, sky, 1), (.7, v.pal.mix(sky, glow, .35), 1), (1, v.pal.mix(sky, glow, .70), 1)])
-        v.dots([(-130 + 260 * self.chance[k], -140 + 120 * self.chance[k + 90]) for k in range(36)], .7, "text", .6)
+        nightsky.draw(v, self.chance[0], t, 52, .9, dusk=True, fade=110, most=4.6)
         lands = []
         for k in range(4):                                                             # hills, one behind the other
             lands.append(lambda x, k=k: 48 + 21 * k - (11 - 1.5 * k) * math.sin(.016 * x + 1.9 * k + .7) - 4 * math.sin(.043 * x + 2.2 * k))

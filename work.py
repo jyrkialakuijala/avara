@@ -28,6 +28,7 @@ import math
 import cairo
 import numpy as np
 
+import nightsky
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 import people
 from modern import arc, box, person
@@ -407,9 +408,7 @@ class Work(Picture):
         g.add_color_stop_rgba(1, *below, v.a)
         c.set_source(g)
         c.paint()
-        for j in range(170):                                             # the stars come out
-            x, y = -R + 2 * R * self.chance[2 * j], -R + 2 * R * self.chance[2 * j + 1]
-            v.dot(x, y, .4 + .7 * self.chance[400 + j] ** 3, (1, 1, 1), (1 - air) ** 3 * (.3 + .7 * self.chance[600 + j]))
+        nightsky.draw(v, self.chance[0], t, 62, (1 - air) ** 3, fade=4)      # the stars come out
         # the Earth
         focal = 165.0
         line = [(x, 62 + horizon(h, x, focal)) for x in np.linspace(-R - 4, R + 4, 41)]

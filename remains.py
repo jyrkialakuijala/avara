@@ -14,6 +14,7 @@ import math
 import cairo
 import numpy as np
 
+import nightsky
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 from modern import arc, box
 from performers import view
@@ -266,7 +267,7 @@ class Remains(Room):
         night = v.pal.mix((.05, .08, .16), "background", .45)
         dawn = step(p, .80, 1.0)
         self.fade(v, [(-190, -150), (190, -150), (190, sea), (-190, sea)], (0, -150), (0, sea), [(0, night, 1), (1, v.pal.mix(v.pal.mix(night, (.24, .32, .46), .5), (1.0, .62, .42), .45 * dawn), 1)])
-        v.dots([(-188 + 376 * self.chance[k], -148 + 140 * self.chance[k + 200]) for k in range(80)], .7, "text", .55 * (1 - .7 * dawn))
+        nightsky.draw(v, self.chance[0], t, sea, 1 - .7 * dawn)
         self.fade(v, [(-190, sea), (190, sea), (190, 150), (-190, 150)], (0, sea), (0, 150), [(0, v.pal.mix(night, (.22, .32, .44), .45), 1), (1, v.pal.mix(night, (0, 0, 0), .35), 1)])
         X, top, turn = -104.0, -84.0, TAU * t / 5.2 + .6
         side, front = math.cos(turn), math.sin(turn)                                                         # where the beam points: to the side, and to us

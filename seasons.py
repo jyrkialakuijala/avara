@@ -10,6 +10,7 @@ import math
 import numpy as np
 
 import balls
+import nightsky
 from pictures import Picture
 from stage import pink, step, window
 
@@ -146,6 +147,9 @@ class Season(Picture):
             balls.lay(v, *self.land(v.pal, t, y, height, side, water, per, v.room, v.bare), a, room=v.room)
         sx, sy = 185 * side / math.degrees(WIDE) / 1.234, -150 * (FLOOR + height / math.degrees(WIDE))
         up = step(height, -1.2, .6)
+        dark = step(-height, 1.0, 8.0)                       # stars at the ends of the night; above the mountains, and not where the picture fades out
+        inside = lambda x, y: y < -150 * (FLOOR + .26) and (abs(x / v.room[0]) ** 4 + abs(y / v.room[1]) ** 4) ** .25 < (.88 if v.bare < .5 else 1)
+        nightsky.draw(v, self.r[0], t, -150 * FLOOR, .9 * a * dark, 2 * math.degrees(WIDE), dusk=True, where=inside)
         if sy > -135:
             v.glow(sx, sy, 60, .40 * a * up, "accent")
         if water:
@@ -177,7 +181,7 @@ class Season(Picture):
         away = np.hypot((x - sx) * 185, (y - sy) * 150)
         disk = np.clip((7.0 - away) * per + .5, 0, 1) * (y > FLOOR)
         c = c * (1 - disk)[..., None] + (sun / max(1e-6, sun.max()) * 6 * step(height, -1.2, .8) + c * step(-height, .8, 1.2)) * disk[..., None]
-        dark = step(-height, 1.0, 8.0)                       # stars at the ends of the night
+        dark = step(-height, 1.0, 8.0)
         if dark > 0:
             c = c + np.array([.010, .016, .034]) * dark
         around = air[8:].mean((0, 1))
@@ -217,11 +221,6 @@ class Season(Picture):
             grass = grass + (np.array([.80, .85, .92]) * (.95 + .05 * blade)[..., None] - grass) * np.clip(winter * 1.05 - .25 * (blade > .985), 0, 1)[..., None]
             c = np.where(on[..., None], grass * day * 1.05, c)
         c = seen(c, height)
-        if dark > 0:
-            i, j = np.floor(x * 92), np.floor(y * 75)
-            k = ((i * 92821 + j * 68917) % 5987).astype(int)
-            s = (np.array(self.r)[k] > .985) & (y > FLOOR + .25)
-            c = c + (s * dark * .55 * np.exp(-((x * 92 - i - .5) ** 2 + (y * 75 - j - .5) ** 2) * 14))[..., None]
         own = np.array(pal.color("main"), F)
         bright = c.mean(-1, keepdims=True)
         c = c * (1 - OWN) + OWN * bright * own / max(.15, own.mean())

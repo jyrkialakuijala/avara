@@ -14,6 +14,7 @@ import zipfile
 import cairo
 import numpy as np
 
+import nightsky
 from pictures import Picture
 from stage import pink, step, window
 
@@ -113,15 +114,20 @@ def star_color(bv, pal):
     """What a star of this color index looks like; on paper: ink of the film's colors"""
     if not pal.dark:
         return pal.mix("main", "text", .45) if bv < .5 else pal.mix("accent", "text", .3)
+    return star_tone(bv)
+
+
+def star_tone(bv):
+    """The color of a star by its color index B - V: blue, white, yellow, orange"""
     x = np.interp(bv, [-.4, 0, .4, .6, .8, 1.2, 1.6, 2.2], range(8))
     table = [(.61, .71, 1), (.77, .84, 1), (.96, .97, 1), (1, .96, .90), (1, .92, .80), (1, .82, .62), (1, .73, .46), (1, .60, .30)]
     a, b = table[int(x)], table[min(7, int(x) + 1)]
     return tuple(p + (q - p) * (x - int(x)) for p, q in zip(a, b))
 
 
-def draw_stars(v, look, up, field, years=0.0, t=0.0, radius=175.0, strength=1.0, hide=0.0, most=99):
+def draw_stars(v, look, up, field, years=0.0, t=0.0, radius=175.0, strength=1.0, hide=0.0, most=99, day=None):
     """The stars in a round window. look: where the middle is; field: its width in degrees. Smaller fields show fainter stars, down to all of them.
-    Returns the function from directions to places in the picture"""
+    day: days after J2000, for the planets of that day. Returns the function from directions to places in the picture"""
     s = stars()
     side = np.cross(look, up)
     side /= np.linalg.norm(side)
@@ -151,6 +157,14 @@ def draw_stars(v, look, up, field, years=0.0, t=0.0, radius=175.0, strength=1.0,
         b, c, e = (int(k) // 100, int(k) // 10 % 10, int(k) % 10) if k >= 0 else (-((-int(k) + 99) // 100), int(k) % 100 // 10, int(k) % 10)
         a = strength * (1, .6, .25)[e] * min(1, .62 + .13 * b + .3)
         v.dots(xy[on].tolist(), min(5, math.exp(.22 * b)), star_color((-.15, .12, .37, .62, .9, 1.2, 1.6)[c], v.pal), a)
+    for name, (q, mag) in (nightsky.planets(day) if day is not None else {}).items():
+        (x, y), d = at(q)
+        r = math.hypot(x, y)
+        if d > .3 and hide < r < radius * .97:
+            big = min(5, .42 * 10 ** (.125 * max(0, limit - mag)))
+            tone = nightsky.TONES[name] if v.pal.dark else v.pal.mix("accent", "text", .3)
+            nightsky.halo(v, x, y, 5 * big, tone, .7 * strength)
+            v.dot(x, y, big, tone, .95 * strength)
     return at
 
 
@@ -166,10 +180,23 @@ class Sky(Tour):
     @classmethod
     def wrong(cls, given):
         out = super().wrong(given)
-        return out or [f"sky: there is no star or constellation '{n}'" for n in given.get("look", []) if where_in_the_sky(n) is None]
+        return out or [f"sky: there is no star or constellation '{n}'" for n in given.get("look", []) if where_in_the_sky(n) is None and n.strip().title() not in nightsky.TONES]
+
+    def make(self, r):
+        """A day from 2020 to 2049, for the planets; if it can be, one on which some are near the first place"""
+        days = [r.uniform(nightsky.FIRST, nightsky.LAST) for _ in range(40)]
+        self.day = days[0]
+        if self.look[0].strip().title() not in nightsky.TONES:
+            m, field, _ = where_in_the_sky(self.look[0])
+            self.day = max(days, key=lambda d: sum(float(q @ m) > math.cos(.36 * min(field, 180) * RAD) for q, _ in nightsky.planets(d).values()))
+
+    def where(self, n):
+        """As where_in_the_sky, and the planets of the day too"""
+        n = n.strip()
+        return (nightsky.planets(self.day)[n.title()][0], 30, None) if n.title() in nightsky.TONES else where_in_the_sky(n)
 
     def draw(self, v, t, u):
-        some = [where_in_the_sky(n) for n in self.look]
+        some = [self.where(n) for n in self.look]
         i, j, f = self.ridden(t, len(some))
         a, b = some[i], some[j]
         apart = math.degrees(math.acos(max(-1, min(1, float(a[0] @ b[0])))))
@@ -179,7 +206,7 @@ class Sky(Tour):
         field *= 1 - .08 * step(u, .1, 1)
         up = np.array([0, 0, 1.0]) if abs(look[2]) < .985 else np.array([math.cos(.02 * t), math.sin(.02 * t), 0.0])
         years = self.years * step(u, .25, .95)
-        at = draw_stars(v, look, up, field, years, t)
+        at = draw_stars(v, look, up, field, years, t, day=None if self.years else self.day)      # (where the planets were in another age is not known here)
         s, (cons, named) = stars(), sky_names()
         if self.lines:
             for c in {a[2], b[2]} - {None}:
@@ -202,13 +229,17 @@ class Sky(Tour):
         p = s["place"][:260] + s["moves"][:260] * years
         p = p / np.linalg.norm(p, axis=1, keepdims=True)
         xy, d = at(p)
-        shown = 0
+        shown, wander = 0, [] if self.years else [at(q)[0] for q, _ in nightsky.planets(self.day).values()]
         for k in np.nonzero((np.hypot(*xy.T) < 150) & (d > .3))[0][:9]:
             x, y = xy[k].tolist()
             v.spark(x, y, (.5 + .35 * math.sin(.9 * t + 2.1 * k) + .12 * pink(t, k)) * step(t, .3 + .3 * shown, 1.5 + .3 * shown), 1.0 - .035 * shown, "light" if s["bv"][k] < .5 else "accent")
-            if self.names and int(k) in named and shown < 4 and field < 75:
+            if self.names and int(k) in named and shown < 4 and field < 75 and not any(-15 < q[0] - x < 60 and abs(q[1] - y) < 20 for q in wander):
                 v.words(x + 7, y - 5, named[int(k)], 8, "silver", .8 * (1 - math.sin(math.pi * f)) * step(t, 1.5, 2.5), halo=True)
             shown += 1
+        for name, (q, _) in ({} if self.years or not self.names else nightsky.planets(self.day)).items():
+            (x, y), d = at(q)
+            if d > .3 and math.hypot(x, y) < 160 and field < 110:
+                v.words(x + 9, y - 6, name, 8, "silver", .9 * (1 - math.sin(math.pi * f)) * step(t, 1.5, 2.5), halo=True)
         if self.years:
             v.words(0, 164, f"in {round(years, -2):,.0f} years" if self.years > 0 else f"{-round(years, -2):,.0f} years ago", 10, "light", step(u, .22, .3), align=.5)
 
@@ -290,6 +321,9 @@ class Earth(Tour):
     ride = 3.6
     R = 118.0
 
+    def make(self, r):
+        self.year = 2020 + r.below(30)
+
     @classmethod
     def wrong(cls, given):
         out = super().wrong(given)
@@ -313,7 +347,7 @@ class Earth(Tour):
         g = (month - 3.7) * 30 - (lon + turn)
         c, s = math.cos(g * RAD), math.sin(g * RAD)
         turned = lambda q: np.array([c * q[0] - s * q[1], s * q[0] + c * q[1], q[2]])
-        draw_stars(v, turned(-e), turned(up), 95, t=t, radius=186, strength=.7, hide=R * 1.01, most=5.6)
+        draw_stars(v, turned(-e), turned(up), 95, t=t, radius=186, strength=.7, hide=R * 1.01, most=5.6, day=nightsky.day_of(self.year, 1) + 30.44 * (month - .5))
         self.globe(v, R, e, side, up, sun, month, t)
 
         def at(q):

@@ -251,6 +251,25 @@ def slopes(solid, t, p, e=.0025):
     return unit(out)
 
 
+CELLS = 130
+
+
+@functools.lru_cache(1)
+def real_sky():
+    """The real stars down to magnitude 5.6 on a map of the sky with equal areas, as CELLS x CELLS cells: (place, brightness, color) of the brightest one in each"""
+    import world
+    s = world.stars()
+    n = int(np.searchsorted(s["mag"], 5.6))
+    p = s["place"][:n]
+    at = np.stack([np.arctan2(p[:, 1], p[:, 0]) / (2 * math.pi) + .5, p[:, 2] * .5 + .5], -1) * CELLS
+    cell = np.clip(np.floor(at).astype(int), 0, CELLS - 1)
+    where, bright, tones = np.zeros((CELLS ** 2, 2)), np.zeros(CELLS ** 2), np.ones((CELLS ** 2, 3), F)
+    for k in range(n - 1, -1, -1):                           # (the brightest ones last: they stay)
+        i = cell[k, 1] * CELLS + cell[k, 0]
+        where[i], bright[i], tones[i] = np.clip(at[k], cell[k] + .25, cell[k] + .75), min(2.6, .42 * 10 ** (.13 * (5.6 - s["mag"][k]))), world.star_tone(s["bv"][k])
+    return where, bright, tones
+
+
 class Field(Picture):
     """A world made of one formula: solids that melt together, fractals in space, clouds, ink, curved space, stained glass"""
     about = ("what: melting (rigid shapes flow into one: merging, cooperation, compromise), endless (a lattice without end: scale, repetition, data centers), tower (a twisted building: ambition, architecture), "
@@ -736,16 +755,20 @@ class Field(Picture):
             on = on[~gone & ~away]
         ways = unit(v)                                       # the sky behind: stars and a veil, bent
         sky = np.stack([np.arctan2(ways[:, 0], ways[:, 2]) / (2 * math.pi), ways[:, 1] * .5], -1)
-        cell = np.floor(sky * 130).astype(int)
-        own = self.own[(cell[:, 0] * 131 + cell[:, 1] * 71) % 400]
-        at = sky * 130 - cell - .5 - .3 * (np.stack([self.own[(cell[:, 0] * 17 + cell[:, 1] * 91) % 400], self.own[(cell[:, 0] * 53 + cell[:, 1] * 29) % 400]], -1) * 2 - 1)
-        star = np.exp(-(at ** 2).sum(1) * 45) * (own > .86) * (.5 + 3 * (own - .86) / .14 * .5)
+        cell = np.clip(np.floor((sky + .5) * CELLS).astype(int), 0, CELLS - 1)
+        where, bright, tones = real_sky()
+        cell = cell[:, 1] * CELLS + cell[:, 0]
+        at = (sky + .5) * CELLS - where[cell]
+        star = np.exp(-(at ** 2).sum(1) * 45 / np.maximum(1, bright[cell])) * bright[cell]
+        starry = tones[cell] if pal.dark else blue
         veil = np.clip(.10 * noise(sky[:, 0], sky[:, 1], 2) + .05, 0, .3)
         free = (fate == 0) * through
         black = (fate == 1) * through
-        cover = np.clip(1 - through + free * np.clip(star + veil, 0, 1) + black, 0, 1)
+        star = np.clip(star, 0, 1)
+        veil = np.minimum(veil, 1 - star)
+        cover = np.clip(1 - through + free * (star + veil) + black, 0, 1)
         dark, = self.tones(pal, (0, 0, 0) if pal.dark else pal.mix("text", (0, 0, 0), .5))
-        whole = color + blue * (free * np.clip(star + veil, 0, 1))[:, None] + dark * black[:, None]
+        whole = color + starry * (free * star)[:, None] + blue * (free * veil)[:, None] + dark * black[:, None]
         return (whole / np.maximum(cover, 1e-4)[:, None]).reshape(*x.shape, 3), cover.reshape(x.shape)
 
     # ---- life

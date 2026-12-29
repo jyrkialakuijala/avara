@@ -13,6 +13,7 @@ import math
 import cairo
 import numpy as np
 
+import nightsky
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 import balls
 from archipelago import step_, surface, wrapped
@@ -82,7 +83,7 @@ class Shore(Picture):
         self.seed = r.below(4)
         self.power = [r.uniform(.75, 1.05) for _ in range(400)]
         self.phase = [(r.uniform(0, 6.28), r.uniform(0, 6.28)) for _ in range(400)]
-        self.stars = [(r.uniform(-1, 1), r.uniform(0, 1), r.uniform(0, 1)) for _ in range(260)]
+        self.evening = r.uniform()
 
     def run(self, n):
         """How far wave n runs up the sand, in m; the third one of the scene goes far enough to take the footprints"""
@@ -240,10 +241,7 @@ class Shore(Picture):
             balls.lay(v, *self.raster(v, now, p, per), a, room=v.room)
         night = step(p, .34, .48) * (1 - step(p, .68, .80))
         horizon = -LENS * math.tan(PITCH)
-        for k, (x, y, q) in enumerate(self.stars):
-            y = -150 + (horizon + 146) * y
-            if night > 0 and y < horizon - 4 and abs(x * v.room[0]) < v.room[0]:
-                v.dot(x * v.room[0], y, .35 + .8 * q * q, (1, 1, 1), a * night * (.6 + .3 * math.sin(1.3 * t + k)))
+        nightsky.draw(v, self.evening, t, horizon, a * night, dusk=True, where=lambda x, y: v.bare > .5 or (abs(x / v.room[0]) ** 4 + abs(y / v.room[1]) ** 4) ** .25 < .9)
         n = now / PERIOD + .55
         k = int(n)                                                       # the front runs up: a light goes along with its edge
         f = n - k

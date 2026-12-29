@@ -13,6 +13,7 @@ import math
 import cairo
 import numpy as np
 
+import nightsky
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 from modern import arc, box
 from performers import Performer, body, flicker, window
@@ -121,8 +122,7 @@ class Absorbed(Gesture):
         for k in range(24):
             f = k / 23
             v.rects([(-186, -150 + 11 * k, 372, 11.6)], v.pal.mix(top, low, f ** 1.6), 1)
-        for k in range(60):
-            v.dot(-184 + 368 * self.chance[2 * k], -146 + 170 * self.chance[2 * k + 1], .5 + .6 * self.chance[k + 300], (1, 1, 1), night * (.5 + .3 * math.sin(1.3 * t + k)))
+        nightsky.draw(v, self.chance[0], t, 60, night)
         for s, tone, r in ((sun, (1, .90, .62), 13), (moon, (.95, .94, .88), 11)):
             if -.08 < s < 1.08:
                 x, y = -168 + 336 * s, 74 - 186 * math.sin(math.pi * s)

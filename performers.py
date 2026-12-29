@@ -25,6 +25,7 @@ import math
 import cairo
 import numpy as np
 
+import nightsky
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 from modern import arc, box, person
 from rng import Rng
@@ -359,9 +360,7 @@ class Gathering(Gesture):
 
     def see_fire_dance(self, v, t):
         ground, beat = 66.0, t / self.BEAT
-        for k in range(110):
-            x, y = -186 + 372 * self.chance[2 * k], -148 + 150 * self.chance[2 * k + 1]
-            v.dot(x, y, .4 + .7 * self.chance[k + 300] ** 2, "text", (.35 + .3 * math.sin(1.4 * t + k)) * step(-y, -10, 60))
+        nightsky.draw(v, self.chance[0], t, 24, fade=60, ink=True)
         trees = [(-186, 24)] + [(x, 24 - (16 + 22 * self.chance[600 + i // 2]) * (i % 2)) for i, x in enumerate(np.linspace(-186, 186, 45))] + [(186, 24)]
         v.path(trees + [(186, 60), (-186, 60)], 0, "main", 1, closed=True, fill=v.pal.mix("background", "main", .16))
         v.path(arc(0, ground + 8, 184, q=.36, n=60), 0, "steel", 1, closed=True, fill=v.pal.mix("background", (.36, .23, .14), .55))
@@ -585,9 +584,7 @@ class Gathering(Gesture):
     def see_soup(self, v, t):
         """Two on a log and a kettle over the fire: one gives, one stirs, and then they eat what has become of it"""
         p, T, floor, kx = self.p, self.seconds, 104.0, 78.0
-        for k in range(120):
-            x, y = -186 + 372 * self.chance[2 * k], -146 + 170 * self.chance[2 * k + 1]
-            v.dot(x, y, .4 + .7 * self.chance[k + 300] ** 2, "text", (.35 + .3 * math.sin(1.4 * t + k)) * step(-y, -30, 50))
+        nightsky.draw(v, self.chance[0], t, 58, fade=70, ink=True)
         v.glow(-118, -98, 44, .35)
         v.dot(-118, -98, 13, v.pal.mix("text", "accent", .15), .95)
         for far, base, high, tone in ((0, 34, 16, .14), (7, 58, 30, .08)):    # woods
