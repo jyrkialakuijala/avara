@@ -4,11 +4,15 @@
 The writer command gets the task as its last argument and prints JSON; e.g. --writer 'claude -p'. Mistakes that story.py finds go back to it.
 """
 import argparse
+import collections
+import functools
 import json
+import math
 import os
 import re
 import shlex
 import subprocess
+import sys
 import zlib
 
 import color_world
@@ -17,8 +21,9 @@ import looks
 import people
 import pictures
 import story as stories
+import symbols
+from rng import Rng
 
-import sys
 IG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "idea_generator")
 if IG not in sys.path:
     sys.path.insert(0, IG)
@@ -30,7 +35,7 @@ one light inside the next one. A calm narrator speaks over it, with ambient musi
 Turn the SOURCE into a story as JSON. Be flexible: it is a narration to listen to, not a list that is read aloud. Rules:
 - About {words} words in "say" altogether, in {scenes} scenes or so. Short spoken sentences. No headings, bullets, symbols or abbreviations that cannot be spoken.
 - Only facts from the source; add no numbers, names or claims. Use the exact technical terms of the source, and make each understandable by its context.
-- One idea in each scene. Every idea gets the picture that shows it best. Do not use a picture twice (those with "what": not the same "what" twice), except "morph": use it for about half of the scenes, each time with other shapes. "bars" and "events" only with data from the source.
+- One idea in each scene. Every idea gets the picture that shows it best. Do not use a picture twice (those with "what": not the same "what" twice), except "morph": use it for at most a third of the scenes, each time with other shapes. "bars" and "events" only with data from the source.
 - "[beat]" is a short pause: 1 or 2 in a scene, never more than 3, only where the listener needs a moment. Sentences follow each other without it. An empty line (\\n\\n) a longer one. Exactly one "[climax]" in the whole film, in the last scene, between two sentences: there the
   narrator is silent for 5 s and the music culminates. The last scene is "constellation", with the subjects of the film as its items.
 - "caption": a big text (at most 16 characters) and 1 or 2 small lines (at most 34 characters each) that go on from it. No caption for constellation.
@@ -42,8 +47,10 @@ Turn the SOURCE into a story as JSON. Be flexible: it is a narration to listen t
 - THE ELEMENTS TAKE TURNS. Where a strong picture begins or changes, the narrator says little or nothing: a [beat] or an empty line before and after it. Where an idea is difficult, the words lead, and
   the energy of the music is low. Never describe in words what the picture shows already. At least one scene in four is short, with at most 20 words.
 - Think of the visual analogy first, then take the picture for it: change as one continuous deformation (morph), a long time as one year (year), size as a zoom (scales), a mechanism as a drawing that starts
-  to move (blueprint), a town as a circuit (map), a network under the ground (network), memory as grains that are blown away (morph with "way": "wind"), decline and return as seasons (garden), nations
+  to move (blueprint), a town as a circuit (map), a network under the ground (network), a thing that is lost as grains that are blown away (morph with "way": "wind"), decline and return as seasons (garden), nations
   that catch up (bubbles). An analogy must be true to the source in the point that matters.
+- THE SHAPES OF A MORPH ARE THINGS THAT ONE CAN DRAW AND NAME AT SIGHT: hourglass, snail, rocket, owl, candle, road, key, bread. Never a word such as memory, purpose, silence, water or connection:
+  nobody could read its picture. If there is no such thing for the scene, take another picture than morph.
 - A FEELING NEEDS A THING, not a diagram: somebody who is missed is an empty chair ("room"), a broken self-image a mirror ("relic"), exhaustion a well that runs dry ("dryland"), a purpose that is gone a boat on
   a dry lake ("dryland"), a moment that is kept an ant in amber ("relic"), what remains a fossil ("relic"), forgiveness a bowl mended with gold ("room"), effort without an end stairs that come back to their beginning
   ("room"), a home that was left a town in a suitcase ("remains"), starting again a stump that grows ("remains"), a dream kept small a ship in a bottle ("remains"), trust under strain the last strand of a rope
@@ -73,7 +80,7 @@ MOOD: {mood}
 
 SOURCE
 {source}
-{causal}
+{causal}{brings}
 Answer with the JSON object only."""
 EXAMPLE = {"title": "Bread", "closing": "Flour, water, time.", "voice": "af_heart", "speed": .92, "soloist": 2, "scenes": [
     {"picture": "globe", "say": "Almost everywhere on Earth, somebody is baking. [beat] It begins with very little.", "caption": ["Bread", "begins with very little"], "tension": .1, "energy": .3, "brightness": .4},
@@ -187,13 +194,86 @@ def causal_block(source):
         return ""
 
 
-def write(source, folder, mood, scheme, why, minutes, writer, who, series=None, show=True, audience=None):
+def morphs(story):
+    return [(n, s) for n, s in enumerate(story["scenes"], 1) if isinstance(s, dict) and s.get("picture") == "morph" and isinstance((s.get("with") or {}).get("shapes"), list)]
+
+
+def near(word, count=3):
+    """The things nearest to a word, by the associations of idea_generator, that people will know when they see them"""
+    mind, things = associative()
+    seeds = seeds_of(mind, word) if mind else []
+    if not seeds:
+        return []
+    import numpy as np
+    start = np.zeros(len(mind.names), np.float32)
+    start[seeds] = 1
+    x = mind.diffuse(start) * mind.rare
+    return [mind.names[i] for i in np.argsort(-x) if x[i] > 0 and mind.names[i] in things][:count]
+
+
+def dust(story):
+    """What is wrong with the morphs of a new story. (Not in story.py: the older stories stay as they are)"""
+    some, most = morphs(story), math.ceil(len(story["scenes"]) / 3)
+    out = [f"{len(some)} of {len(story['scenes'])} scenes are morph, at most {most} may be: give the others a picture that shows a thing or a place"] if len(some) > most else []
+    for n, s in some:
+        for word in s["with"]["shapes"]:
+            if isinstance(word, str) and not symbols.readable(word):
+                other = near(word)
+                out.append(f"scene {n}: morph: nobody could read a picture of '{word}'; take a thing that one can draw" + (f", near to it are {', '.join(other)}" if other else "") + ", or another picture than morph")
+    return out
+
+
+def drawn_things(story):
+    """Leaves out each shape that cannot be read; if none is left in the scene, the nearest thing takes its place"""
+    for _, s in morphs(story):
+        some = [k for k in s["with"]["shapes"] if isinstance(k, str)]
+        s["with"]["shapes"] = [k for k in some if symbols.readable(k)] or list(dict.fromkeys(q for k in some for q in near(k, 1))) or some
+
+
+@functools.cache
+def associative():
+    """-> the associations of idea_generator, and the things in it that can be drawn; or None, if it is not there"""
+    try:
+        import associate
+        mind = associate.Mind()
+        return mind, {k for k in associate.read_drawable() if k in mind.names and symbols.readable(k)}
+    except (ImportError, OSError) as e:
+        print(f"without associations: {e}", flush=True)
+        return None, set()
+
+
+def seeds_of(mind, text, most=6):
+    """The concepts that a text speaks of, the most frequent and the rarest first"""
+    import associate
+    low = f" {re.sub(r'[^a-z ]+', ' ', text.lower())} "
+    some = associate.seeds_in(mind, text)
+    return sorted(some, key=lambda i: -low.count(f" {mind.names[i]} ") * float(mind.rare[i]))[:most]
+
+
+def associations(text):
+    """What the words of the text bring to mind, for the writer: ideas that a language model would not have. Empty without idea_generator"""
+    mind, _ = associative()
+    seeds = seeds_of(mind, text) if mind else []
+    if not seeds:
+        return ""
+    own, count = {w for s in seeds for w in mind.names[s].split()}, collections.Counter()
+    for seed in range(6):                                            # six trains of thought; what comes back in several counts more
+        x = mind.think(seeds, Rng(seed + 1), .5)
+        count.update([mind.names[i] for i in x.argsort()[::-1][:60] if not own & set(mind.names[i].split())][:30])
+    some = [k for k, _ in count.most_common(24)]
+    return f"""
+WHAT IT BRINGS TO MIND (by a net of associations that does not know the story): {', '.join(some)}.
+Most of it will not fit. If one or two of these are true to the matter and not the first thing that everybody would think of, let them choose a picture or an analogy. Never list them, and do not mention this.
+"""
+
+
+def write(source, folder, mood, scheme, why, minutes, writer, who, series=None, show=True, audience=None, think=None):
     """scheme: the colors, or None: the writer chooses them by the subject; show: with the whole example"""
     example = {**EXAMPLE, "character": "light", "font": "Cabin"}
     if not scheme:
         example.update(colors={"background": "FBF3E4", "main": "B8772E", "accent": "2F6F8F"}, colors_why="Flour and crust, and the blue paper of the flour bag.")
     task = TASK.format(words=round(minutes * 115), scenes=max(4, round(minutes * 3.2)), pictures=pictures.catalogue(), mood=mood, source=source, color_task=looks.task() + ("" if scheme else "\n" + color_world.task(who)),
-                       example=json.dumps(example, ensure_ascii=False), whole=whole(source) if show else "", causal=causal_block(source)) + given_photos(folder)
+                       example=json.dumps(example, ensure_ascii=False), whole=whole(source) if show else "", causal=causal_block(source), brings=associations(think or source)) + given_photos(folder)
     prompt = task
     for attempt in range(1, 5):
         print(f"story: attempt {attempt}, by '{writer}'", flush=True)
@@ -208,7 +288,10 @@ def write(source, folder, mood, scheme, why, minutes, writer, who, series=None, 
                 story["colors"] = looks.CHARACTERS[kind]["example"]  # (a small model may never get them right)
                 story["colors_why"] = f"the example for the character '{kind}': the writer's own colors did not fit"
         if story is not None:
+            if attempt > 2:
+                drawn_things(story)                                  # (a small model may never find a thing for each: then the nearest one is taken)
             bad = stories.wrong(story)
+            bad += [x for x in dust(story) if attempt < 3 or "morph, at most" not in x] if not bad else []
             bad += [f"'{k}' is missing" for k in ("character", "font") if not story.get(k)]
             if not bad and story["font"] not in looks.CHARACTERS[story["character"]]["fonts"]:
                 bad.append(f"font: for the character '{story['character']}' one of {', '.join(looks.CHARACTERS[story['character']]['fonts'])}")
@@ -250,6 +333,7 @@ def main():
     p.add_argument("--audience", help="whose people are drawn: world, a country such as Switzerland, or several with + between; without it: the country that the film is about, or else the world")
     p.add_argument("--minutes", type=float, default=3)
     p.add_argument("--writer", default=LOCAL)
+    p.add_argument("--think", help="words from which the associations start; without it: the source")
     p.add_argument("--no-example", action="store_true", help="without the whole example in the task (to compare)")
     o = p.parse_args()
     if o.audience:
@@ -263,7 +347,7 @@ def main():
         scheme = colors.scheme(scheme)
     if scheme and colors.wrong(scheme):
         print("WARNING: " + "; ".join(colors.wrong(scheme)))
-    s = write(open(o.source, encoding="utf-8").read(), o.folder, o.mood, scheme, why, o.minutes, o.writer, who, o.series, not o.no_example, o.audience)
+    s = write(open(o.source, encoding="utf-8").read(), o.folder, o.mood, scheme, why, o.minutes, o.writer, who, o.series, not o.no_example, o.audience, o.think)
     print(f"colors: {json.dumps(s['colors'])}, {s['colors_why']}\nletters: {s['font']}, character: {s['character']}")
     print(f"{o.folder}/story.json: '{s['title']}', {len(s['scenes'])} scenes, {sum(len(x['say'].split()) for x in s['scenes'])} words")
 
@@ -274,6 +358,19 @@ def test():
     for text in (j, "Here {it} is:\n```json\n" + j + "\n```\nI used {braces}, and {\"a\": 1}.", "<think>{no}</think>" + j):
         assert parse(text) == (good, []), text
     assert parse("none")[0] is None and parse(j[:-3])[0] is None and "not valid" in parse("so: " + j.replace('"say": "x"', '"say" "x"'))[1][0]
+    scene = lambda *shapes: {"picture": "morph", "with": {"shapes": list(shapes)}, "say": "x"}
+    other = {"picture": "globe", "say": "x"}
+    assert all(symbols.readable(k) for k in ("hourglass", "clock", "owl", "boat", "bread", "key")) and not any(symbols.readable(k) for k in ("dementia", "purpose", "water", "field", "memory"))
+    assert dust({"scenes": [scene("owl", "clock"), other, other]}) == [] and len(dust({"scenes": [scene("owl", "dementia"), scene("key"), other]})) == 2
+    fixed = {"scenes": [scene("water", "clock", "qqq")]}
+    drawn_things(fixed)
+    assert fixed["scenes"][0]["with"]["shapes"] == ["clock"], fixed
+    fixed = {"scenes": [scene("time")]}
+    drawn_things(fixed)
+    assert all(map(symbols.readable, fixed["scenes"][0]["with"]["shapes"])), fixed
+    associative(), causal_block("A clockmaker with memory loss.")
+    import causality                                                  # (both parts of idea_generator are found, whichever comes first)
+    assert "\n" in associations("A clockmaker with dementia repairs clocks.") and associations("qqq zzz") == ""
     print("write_story all right")
 
 

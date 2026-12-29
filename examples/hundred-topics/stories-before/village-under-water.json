@@ -1,0 +1,157 @@
+{
+ "title": "The village under the water",
+ "closing": "The roofs went under. The people went on.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "forest",
+     "village"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "Imagine a valley. [beat] First a forest, and then a village, and lights in its windows. People, and a story to tell by the fire. [beat] Nobody thinks of the water.",
+   "caption": [
+    "The valley",
+    "a forest",
+    "and a village"
+   ],
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The dam",
+   "camera": "in",
+   "picture": "blueprint",
+   "with": {
+    "what": "arch",
+    "name": "the dam",
+    "note": "the weight that holds it"
+   },
+   "say": "Up the hill they build a dam. [beat] It is only stone, heaped up. But the weight of the stone is enough to hold a river. [beat] And what holds a river decides where the water goes, and when, and how much.",
+   "caption": [
+    "The dam",
+    "stone heaped up",
+    "holds a river"
+   ],
+   "exit": "fade",
+   "tension": 0.25,
+   "energy": 0.32,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The dam",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "village",
+     "water"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "A village of lights. [beat] The water does not go around the village. It does not hurry, and it does not ask. It comes in at the low door, and then at the high one. [beat] Then only water, where the lights were.",
+   "caption": [
+    "The water",
+    "does not go around",
+    "the village"
+   ],
+   "tension": 0.5,
+   "energy": 0.42,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The leaving",
+   "camera": "in",
+   "picture": "archipelago",
+   "place": "solo",
+   "say": "Then they row over their own roofs. [beat] Nobody speaks. The boat goes where the street was.",
+   "tension": 0.35,
+   "energy": 0.34,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The leaving",
+   "picture": "remains",
+   "with": {
+    "what": "suitcase"
+   },
+   "say": "They carry what they can. [beat] A chair, a pot, a blanket, a lamp.\n\nThe rest stays, and goes under.",
+   "caption": [
+    "Carried away",
+    "what they can carry,",
+    "and what stays"
+   ],
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "What remains",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "water",
+     "stone"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "The water is still now. [beat] Under it, the village turns to stone, and keeps its shape. [beat] Perhaps one day the water goes down, and the stone is found again, and remembered by people who were never born.",
+   "caption": [
+    "Under water",
+    "the village turns",
+    "to stone"
+   ],
+   "tension": 0.25,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the village",
+     "the dam",
+     "the water",
+     "the roofs",
+     "the boat",
+     "the people"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "A village, a dam, water, roofs, a boat, people. [climax] Look at them together. [beat] The water took the village. The people carried it with them, and went on telling it, by whatever fire they had.",
+   "tension": 0.3,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story"
+}

@@ -1,123 +1,107 @@
 {
- "title": "Forty years",
- "closing": "The address was gone. The letter stayed.",
+ "title": "Where the door stood",
+ "closing": "The address was gone. The letter was not.",
  "voice": "bm_george",
  "speed": 0.9,
  "soloist": 1,
- "character": "light",
- "font": "Cabin",
- "colors": {
-  "background": "F5F8FC",
-  "text": "1B1C22",
-  "silver": "5E5148",
-  "steel": "B08D70",
-  "field": "DDE6F2",
-  "main": "3F7BDB",
-  "light": "1F4FA8",
-  "accent": "B84E08"
- },
- "colors_why": "the creator's own palette for the character 'light'",
  "scenes": [
   {
-   "picture": "morph",
+   "picture": "symbol",
+   "place": "solo",
    "with": {
-    "shapes": [
-     "letter",
-     "road"
-    ],
-    "way": "",
-    "motion": "",
-    "matter": ""
+    "thing": "envelope",
+    "word": "the address"
    },
-   "say": "This is imagined. [beat] A postman, and a letter. The address still stood when he took it, so the letter had a road to follow. [beat] He put it in his bag, and walked. It was an ordinary letter, on an ordinary day. He did not know that the road would be so long.",
-   "caption": [
-    "A letter",
-    "an ordinary day"
-   ],
+   "say": "This did not happen. [beat] A letter, and an address that stood. He knew the way, and he walked it.",
    "tension": 0.1,
    "energy": 0.25,
-   "brightness": 0.3
-  },
-  {
-   "chapter": "Forty years",
-   "picture": "morph",
-   "with": {
-    "shapes": [
-     "house",
-     "field"
-    ],
-    "way": "",
-    "motion": "",
-    "matter": ""
-   },
-   "say": "Forty years passed. [beat] Houses went, and fields took their place. The address no longer existed. Nobody there was waiting for the letter. [beat] The road still went there, because roads do not check. But the letter stayed in his hand, and he kept walking.",
-   "caption": [
-    "Forty years",
-    "the address no longer existed"
-   ],
-   "tension": 0.2,
-   "energy": 0.35,
-   "brightness": 0.32
-  },
-  {
-   "chapter": "Forty years",
-   "picture": "dryland",
-   "with": {
-    "what": "lake"
-   },
-   "place": "solo",
-   "say": "He went back to look for the house. [beat] Nothing stood there. [beat] So he turned, and walked home with it.",
-   "tension": 0.35,
-   "energy": 0.3,
    "brightness": 0.35
   },
   {
-   "chapter": "The carrying",
-   "camera": "in",
-   "picture": "morph",
+   "chapter": "The road",
+   "picture": "garden",
    "with": {
-    "shapes": [
-     "hand",
-     "light"
-    ],
-    "way": "",
-    "motion": "",
-    "matter": ""
+    "plants": [
+     "tree",
+     "grass",
+     "flower"
+    ]
    },
-   "say": "The years went on. [beat] The letter stayed in his hand. Every day the same road, and the same light at the end of it. [beat] He grew old, and the letter grew old too. He never opened it, and he never learned what it said. But he knew the road by heart.",
-   "caption": [
-    "The carrying",
-    "the letter stayed in his hand"
+   "weather": [
+    "wind",
+    "rain",
+    "winter",
+    "spring"
    ],
-   "tension": 0.4,
-   "energy": 0.45,
-   "brightness": 0.45
+   "say": "Wind, and rain. Then winter, and spring, and again wind. [beat] He walked the same road for forty years. The street changed its houses, its paint, its people. Some of them nodded to him. The house at the end stayed, and he kept walking to it.",
+   "caption": [
+    "Forty years",
+    "the same road,",
+    "the street changed"
+   ],
+   "tension": 0.2,
+   "energy": 0.35,
+   "brightness": 0.42
   },
   {
-   "chapter": "The carrying",
-   "picture": "relic",
+   "chapter": "The road",
+   "picture": "remains",
    "with": {
-    "what": "amber"
+    "what": "house"
    },
-   "say": "He was old. [beat] The letter was old too. [beat] He kept it to the end. Not delivered. Only kept.",
+   "say": "Then the street was cleared away. The house came down, and the address with it. [beat] The town had other streets now. He could not read the place any more, and there was no door to knock at. [beat] The letter was still in his bag.",
    "caption": [
-    "Kept",
-    "not delivered, only kept"
+    "Gone",
+    "the house came down,",
+    "and the address with it"
+   ],
+   "tension": 0.4,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The empty place",
+   "camera": "in",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "the road",
+     "the empty place",
+     "the road back"
+    ]
+   },
+   "say": "He could not give it away, and he could not throw it away. [beat] So the walk went on: the road, the empty place, the road back. Year after year the letter rode in his bag, dry and whole. [beat] And he grew old, and the paper stayed young.",
+   "caption": [
+    "The walk",
+    "there, and back,",
+    "the letter in his bag"
    ],
    "tension": 0.45,
-   "energy": 0.42,
-   "brightness": 0.5
+   "energy": 0.32,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The empty place",
+   "picture": "dryland",
+   "place": "solo",
+   "with": {
+    "what": "desert"
+   },
+   "say": "In the end he set it down on the stone where the door had stood. [beat] The wind did the rest.",
+   "tension": 0.5,
+   "energy": 0.38,
+   "brightness": 0.45
   },
   {
    "picture": "constellation",
    "with": {
     "items": [
-     "postman",
-     "letter",
-     "address",
-     "road",
-     "field",
-     "forty years"
+     "the postman",
+     "the letter",
+     "the road",
+     "the house",
+     "the address",
+     "the forty years"
     ],
     "groups": [
      2,
@@ -125,11 +109,25 @@
      2
     ]
    },
-   "say": "A letter. [beat] An address that no longer exists. [climax] And a road that a man walked for forty years. [beat] He kept them all. The letter, the road, and the man. [beat] That is the whole story, and it is enough.",
-   "tension": 0.55,
-   "energy": 0.6,
+   "say": "A postman. A letter. A road. Forty years. [beat] The house was gone, and the address with it.\n\n[climax] And still the letter was a letter, waiting for a door that no longer stood. [beat] He walked on, and the road walked with him.",
+   "tension": 0.62,
+   "energy": 0.62,
    "brightness": 0.65
   }
  ],
- "mood": "that of the story"
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 8565
 }

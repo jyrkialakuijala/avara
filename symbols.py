@@ -688,6 +688,18 @@ def ideas_in(text):
     return [k for k in sorted(score, key=lambda k: -score[k]) if score[k]]
 
 
+def readable(text):
+    """Will people see what the text names? Not for an idea (water may come as an anchor), nor for a word without a drawing, for which find() takes any form"""
+    plain = text.lower().strip()
+    key = plain.replace(" ", "_")
+    if key in DRAWN or key in forms.FORMS or key in forms.SKY:
+        return True
+    if plain in IDEAS:
+        return False
+    labels = [signs()[x[1]][1].lower() for x in named(plain) if set(CHARGED.findall(signs()[x[1]][1].upper())) <= set(CHARGED.findall(plain.upper()))]
+    return bool(labels) and (plain in labels or all(k.endswith(plain) for k in labels))      # (a motor boat is a boat; field hockey is no field)
+
+
 def find(text, r, used=()):
     """What stands for a text: a form or drawn symbol of that name, a sign of that name, or one of its idea"""
     plain = text.lower().strip()

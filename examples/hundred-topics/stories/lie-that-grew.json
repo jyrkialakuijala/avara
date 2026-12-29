@@ -1,0 +1,126 @@
+{
+ "title": "The Cup",
+ "closing": "A small lie, and a whole life standing on it.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "honor",
+   "with": {
+    "what": "pedestal",
+    "thing": "cup"
+   },
+   "place": "solo",
+   "say": "This is not true. [beat] A school prize, a small cup, given to the wrong child. [beat] He said nothing.",
+   "tension": 0.1,
+   "energy": 0.15,
+   "brightness": 0.2
+  },
+  {
+   "chapter": "The story",
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "say": "At home, the story was told. [beat] His mother told it, and his father believed it, and the cup went on the shelf, where everyone could see it. [beat] Nobody asked how he had won. It was a good story, and it was told again to strangers who clapped him on the back.",
+   "caption": [
+    "The story",
+    "told at home",
+    "and never questioned"
+   ],
+   "tension": 0.15,
+   "energy": 0.25,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The story",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "house",
+     "tree"
+    ]
+   },
+   "say": "The cup was small. [beat] A house was built on it. [beat] And in the house, a tree grew. [beat] A whole life.",
+   "caption": [
+    "The house",
+    "built on a small cup",
+    "and a life in it"
+   ],
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The story",
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "say": "He was known as the boy who had won. [beat] Years later, he told it again. [beat] And again, each time a little more true, until he could not remember where the truth had been. He believed it now, and so did everyone.",
+   "caption": [
+    "Again",
+    "and again",
+    "until it was true"
+   ],
+   "tension": 0.3,
+   "energy": 0.4,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The ground",
+   "camera": "in",
+   "picture": "relic",
+   "with": {
+    "what": "fossil"
+   },
+   "exit": "fade",
+   "say": "The years covered it, layer by layer, the way rain covers a footprint. [beat] What was left was the ground.\n\nIt held the house and the life, and it did not move. Nobody could find the cup again, and nobody needed to. The cup was gone, and the ground was not.",
+   "caption": [
+    "The ground",
+    "what the years left",
+    "and what held it"
+   ],
+   "tension": 0.35,
+   "energy": 0.45,
+   "brightness": 0.4
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the cup",
+     "the lie",
+     "the years",
+     "the life",
+     "the ground"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "Step back, and look at them together. [beat] A cup. A lie. A whole life. [climax] They are not separate. [beat] One small lie became the ground, and the whole life stood on it from the first day to the last.\n\nAnd it held, and nothing else moved it.",
+   "tension": 0.45,
+   "energy": 0.49,
+   "brightness": 0.5
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 7415
+}

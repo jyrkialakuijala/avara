@@ -1,0 +1,149 @@
+{
+ "title": "The house neither wants",
+ "closing": "The house stayed. The silence did not.",
+ "voice": "af_heart",
+ "speed": 0.88,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "house",
+    "word": "the house"
+   },
+   "say": "Two sisters. One house. Neither of them wants it. [beat] Each of them is sure that the other should keep it, and neither will say so first. [beat] So the house stands between them, and neither of them goes inside.",
+   "caption": [
+    "Two sisters",
+    "One house",
+    "neither of them wants it"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The house",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "connection",
+     "disappearance"
+    ]
+   },
+   "say": "Then they stopped speaking. [beat] What had been a connection between them became a disappearance.",
+   "caption": [
+    "Silence",
+    "What was a connection",
+    "became a disappearance"
+   ],
+   "tension": 0.3,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The house",
+   "picture": "remains",
+   "with": {
+    "what": "house"
+   },
+   "place": "solo",
+   "say": "Nobody wanted it. [beat] So the garden took it back, and the house learned to stand alone.",
+   "exit": "fade",
+   "tension": 0.22,
+   "energy": 0.18,
+   "brightness": 0.26
+  },
+  {
+   "chapter": "The return",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "time",
+     "hourglass"
+    ]
+   },
+   "say": "Years went by. [beat] Time ran like sand in an hourglass, and the house did not change, and neither did they.\n\nThen one of them came back, with a key she had kept all that time and never used.",
+   "caption": [
+    "The key",
+    "She kept it",
+    "and never used it"
+   ],
+   "tension": 0.36,
+   "energy": 0.34,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The return",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "She sat at the table where they had last argued. [beat] The other chair stayed empty. She waited the way you wait when you are not sure you will be forgiven. [beat] The afternoon went, and she stayed.",
+   "caption": [
+    "Waiting",
+    "The chair she left",
+    "for her sister"
+   ],
+   "exit": "fade",
+   "tension": 0.4,
+   "energy": 0.38,
+   "brightness": 0.38
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "water",
+     "handshake"
+    ]
+   },
+   "say": "The other came in. [beat] One of them put the kettle on. Water, and then, across the table, a handshake. [beat] Neither of them spoke of the house, and neither of them needed to.",
+   "caption": [
+    "Water",
+    "And then, across the table",
+    "a handshake"
+   ],
+   "tension": 0.3,
+   "energy": 0.46,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the house",
+     "the key",
+     "the silence",
+     "the garden",
+     "the chair",
+     "the tea"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "A house. A key. A silence. [beat] A garden, an empty chair, and tea poured for two. [climax] Neither of them wanted the house. Both of them came back anyway. [beat] And the house is still standing, and still nobody's, and that is the one thing they agree on.",
+   "tension": 0.45,
+   "energy": 0.62,
+   "brightness": 0.68
+  }
+ ],
+ "mood": "that of the story"
+}

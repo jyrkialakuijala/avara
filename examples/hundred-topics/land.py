@@ -107,7 +107,7 @@ def film(topic):
     with tempfile.TemporaryDirectory() as f:
         with open(os.path.join(f, "source.txt"), "w", encoding="utf-8") as g:
             g.write(SOURCE.format(about=about))
-        done = subprocess.run([sys.executable, os.path.join(AVARA, "write_story.py"), os.path.join(f, "source.txt"), f, "--minutes", "2", "--mood", "that of the story"],
+        done = subprocess.run([sys.executable, os.path.join(AVARA, "write_story.py"), os.path.join(f, "source.txt"), f, "--minutes", "2", "--mood", "that of the story", "--think", topic[-1]],
                               capture_output=True, text=True, stdin=subprocess.DEVNULL, cwd=AVARA)
         path = os.path.join(f, "story.json")
         story = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None

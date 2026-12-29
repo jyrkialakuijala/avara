@@ -1,7 +1,7 @@
 {
- "title": "The village under the water",
- "closing": "The roofs went under. The people went on.",
- "voice": "bm_george",
+ "title": "The flooded village",
+ "closing": "A village, a dam, and water that stays.",
+ "voice": "af_heart",
  "speed": 0.9,
  "soloist": 1,
  "character": "fine",
@@ -19,139 +19,118 @@
  "colors_why": "the creator's own palette for the character 'fine'",
  "scenes": [
   {
-   "picture": "morph",
+   "picture": "gathering",
    "with": {
-    "shapes": [
-     "forest",
-     "village"
-    ],
-    "way": "",
-    "motion": "",
-    "matter": ""
+    "what": "fireplace"
    },
-   "say": "Imagine a valley. [beat] First a forest, and then a village, and lights in its windows. People, and a story to tell by the fire. [beat] Nobody thinks of the water.",
+   "say": "In a valley there was a village. In the evening the people sat together by the fire. They spoke of the fields and the weather, and of the road that led out of the valley. [beat] The fire made the world small, and the small world was enough.",
    "caption": [
-    "The valley",
-    "a forest",
-    "and a village"
+    "The village",
+    "in the valley",
+    "before the water"
    ],
    "tension": 0.15,
-   "energy": 0.3,
-   "brightness": 0.5
+   "energy": 0.28,
+   "brightness": 0.45
   },
   {
-   "chapter": "The dam",
-   "camera": "in",
-   "picture": "blueprint",
+   "chapter": "The water",
+   "picture": "flow",
    "with": {
-    "what": "arch",
-    "name": "the dam",
-    "note": "the weight that holds it"
+    "sources": [
+     "the hills"
+    ],
+    "targets": [
+     "the valley",
+     "the village"
+    ]
    },
-   "say": "Up the hill they build a dam. [beat] It is only stone, heaped up. But the weight of the stone is enough to hold a river. [beat] And what holds a river decides where the water goes, and when, and how much.",
+   "exit": "fade",
+   "say": "A word came down the valley: a dam would be built above them. Some did not believe it. The water would be gathered and kept, and the valley would become its bowl. [beat] And the village would stand inside it, and not know it yet.",
    "caption": [
     "The dam",
-    "stone heaped up",
-    "holds a river"
+    "water gathered and kept",
+    "the valley becomes its bowl"
    ],
-   "exit": "fade",
-   "tension": 0.25,
-   "energy": 0.32,
-   "brightness": 0.42
+   "tension": 0.32,
+   "energy": 0.34,
+   "brightness": 0.35
   },
   {
-   "chapter": "The dam",
+   "chapter": "The water",
    "picture": "morph",
    "with": {
     "shapes": [
-     "village",
-     "water"
+     "house",
+     "boat"
     ],
     "way": "",
     "motion": "",
     "matter": ""
    },
-   "say": "A village of lights. [beat] The water does not go around the village. It does not hurry, and it does not ask. It comes in at the low door, and then at the high one. [beat] Then only water, where the lights were.",
+   "say": "Then the water came, and it did not hurry. It took the paths first, then the doors, then the lamps along the street. Nobody ran. [beat] Every house became a boat, and its roof was the last dry place.",
    "caption": [
-    "The water",
-    "does not go around",
-    "the village"
+    "Boats",
+    "every house became a boat",
+    "the roof, the last dry place"
    ],
-   "tension": 0.5,
+   "tension": 0.45,
    "energy": 0.42,
    "brightness": 0.3
   },
   {
-   "chapter": "The leaving",
+   "chapter": "The roofs",
    "camera": "in",
-   "picture": "archipelago",
+   "picture": "symbol",
    "place": "solo",
-   "say": "Then they row over their own roofs. [beat] Nobody speaks. The boat goes where the street was.",
-   "tension": 0.35,
-   "energy": 0.34,
-   "brightness": 0.55
-  },
-  {
-   "chapter": "The leaving",
-   "picture": "remains",
    "with": {
-    "what": "suitcase"
+    "thing": "boat",
+    "word": "the roofs"
    },
-   "say": "They carry what they can. [beat] A chair, a pot, a blanket, a lamp.\n\nThe rest stays, and goes under.",
-   "caption": [
-    "Carried away",
-    "what they can carry,",
-    "and what stays"
-   ],
    "exit": "fade",
+   "say": "They rowed over their own roofs. Nobody spoke. [beat] The water was where the streets had been.",
    "tension": 0.3,
-   "energy": 0.3,
-   "brightness": 0.4
+   "energy": 0.22,
+   "brightness": 0.5
   },
   {
-   "chapter": "What remains",
-   "camera": "in",
-   "picture": "morph",
+   "picture": "relic",
    "with": {
-    "shapes": [
-     "water",
-     "stone"
-    ],
-    "way": "",
-    "motion": "",
-    "matter": ""
+    "what": "amber"
    },
-   "say": "The water is still now. [beat] Under it, the village turns to stone, and keeps its shape. [beat] Perhaps one day the water goes down, and the stone is found again, and remembered by people who were never born.",
+   "say": "Then the water stood still.\n\nThe village lay under it, and kept its shape. The lamps went out one by one, and the water kept them. [beat] Nothing moved.",
    "caption": [
-    "Under water",
-    "the village turns",
-    "to stone"
+    "Still",
+    "the village kept its shape",
+    "and the water kept the lamps"
    ],
    "tension": 0.25,
    "energy": 0.26,
-   "brightness": 0.3
+   "brightness": 0.25
   },
   {
    "picture": "constellation",
    "with": {
     "items": [
      "the village",
+     "the fire",
      "the dam",
      "the water",
      "the roofs",
-     "the boat",
-     "the people"
+     "the boats"
     ],
     "groups": [
-     3,
-     3
+     2,
+     2,
+     2
     ]
    },
-   "say": "A village, a dam, water, roofs, a boat, people. [climax] Look at them together. [beat] The water took the village. The people carried it with them, and went on telling it, by whatever fire they had.",
-   "tension": 0.3,
+   "say": "A village, a dam, and water that stays. [climax] And people rowing over their own roofs. It is a small story, and it keeps. [beat] Look at them together, and the light goes from one to the next, and on.",
+   "tension": 0.5,
    "energy": 0.48,
-   "brightness": 0.62
+   "brightness": 0.55
   }
  ],
- "mood": "that of the story"
+ "mood": "that of the story",
+ "seed": 2193
 }

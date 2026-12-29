@@ -1,0 +1,145 @@
+{
+ "title": "The first winter",
+ "closing": "Nothing was thrown away.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "one table"
+    ],
+    "targets": [
+     "one house",
+     "the other house"
+    ]
+   },
+   "say": "After the divorce came the winter. [beat] And after the winter came the counting. The table, the lamp, the coat, the books. [beat] Every thing got a place, and every place got a new name. One house took the lamp. The other took the coat. And the winter went to both.",
+   "caption": [
+    "Divided",
+    "the table, the lamp, the coat",
+    "the books"
+   ],
+   "exit": "fade",
+   "tension": 0.15,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The winter",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "They had agreed about the table, the lamp and the coat. [beat] They had not agreed about the chair.",
+   "tension": 0.2,
+   "energy": 0.18,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The winter",
+   "picture": "polarity",
+   "with": {
+    "left": "one house",
+    "right": "the other house",
+    "shapes": [
+     "",
+     ""
+    ],
+    "lead": [
+     0,
+     0
+    ]
+   },
+   "say": "The winter was the same in both houses. [beat] The same cold at the same window, at the same hour. [beat] It asked neither of them whose it was.",
+   "caption": [
+    "Winter",
+    "the same in",
+    "both houses"
+   ],
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.32,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The winter",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "One afternoon was kept by both. [beat] Neither could put it down, and neither could use it. It stayed where the light had fallen, while the winter went around it, and nothing in it moved.",
+   "caption": [
+    "Kept",
+    "one afternoon,",
+    "kept by both"
+   ],
+   "exit": "fade",
+   "tension": 0.4,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "grass"
+    ]
+   },
+   "weather": [
+    "winter",
+    "spring"
+   ],
+   "say": "The winter went on being winter. [beat] It was long, and it was cold, and it was the same in both houses.\n\nThen spring came late. The ground gave, and something green came up. Nobody had planted it.",
+   "caption": [
+    "Spring",
+    "it came late,",
+    "and nobody planted it"
+   ],
+   "tension": 0.35,
+   "energy": 0.4,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the chair",
+     "the lamp",
+     "the coat",
+     "the books",
+     "the winter",
+     "the green"
+    ],
+    "groups": [
+     4,
+     2
+    ]
+   },
+   "say": "Nothing was thrown away. [beat] Each thing kept its part of that winter. The chair, the lamp, the coat, the books. [climax] And the winter kept them all.\n\nWhen the snow went, the things were still in their places. [beat] So were they.",
+   "tension": 0.45,
+   "energy": 0.48,
+   "brightness": 0.65
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 5138
+}

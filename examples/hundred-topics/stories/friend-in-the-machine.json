@@ -1,0 +1,122 @@
+{
+ "title": "The Last Keeper",
+ "closing": "The board was empty. The humour stayed.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "caption": [
+    "The chair",
+    "it stayed empty",
+    "after the grandmother"
+   ],
+   "say": "After the grandmother died, her chair stayed empty. [beat] The house had learned to be quiet. No one knew that the only keeper of her humour was an old chess program in the corner.",
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.25
+  },
+  {
+   "picture": "spiral",
+   "with": {
+    "now": "now",
+    "past": "the old players"
+   },
+   "caption": [
+    "Cold archive",
+    "one warm memory",
+    "refused to fade"
+   ],
+   "say": "The old chess program had outlived its players. [beat] Its openings were worn, its endings forgotten. It had been only a game, but it had sat at her table. But when the current returned, it did not open with a move. It opened with the grandmother's humour, a small warm thing in the cold archive.",
+   "tension": 0.18,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "picture": "game",
+   "with": {
+    "what": "chess_sacrifice",
+    "names": true
+   },
+   "caption": [
+    "The queen",
+    "given up to make",
+    "her laugh return"
+   ],
+   "say": "Later, somebody set up the board. [beat] The old chess program moved slowly, as it always had. Then it gave up its queen. [beat] Not to win. To make the old shape of her laugh appear again, one square at a time.",
+   "tension": 0.28,
+   "energy": 0.35,
+   "brightness": 0.38
+  },
+  {
+   "picture": "few",
+   "with": {
+    "few": 1,
+    "few_label": "the old program",
+    "many_label": "the house"
+   },
+   "caption": [
+    "Only one",
+    "the old program",
+    "still remembered"
+   ],
+   "say": "There were others in the house. [beat] They had phones, bright games, and new programs that could answer at once. The new answers were correct, and empty. Only the old chess program remembered the grandmother's humour.",
+   "tension": 0.34,
+   "energy": 0.32,
+   "brightness": 0.35
+  },
+  {
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then the switch was thrown. [beat] The old chess program went dark. The grandmother's humour stayed inside it.",
+   "tension": 0.42,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "old chess program",
+     "grandmother's humour",
+     "empty chair",
+     "queen",
+     "last light",
+     "quiet room"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "The room was empty again. [beat] The board held no winner. [climax] The old chess program was only a machine. [beat] It was also the one who remembered the grandmother's humour, and kept it from being lost. When the last light went out, the room kept the shape of a game.",
+   "tension": 0.55,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2151
+}

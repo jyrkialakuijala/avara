@@ -1,11 +1,8 @@
 {
  "title": "The clockmaker",
- "closing": "He still repairs the clocks.",
- "voice": "bm_george",
- "speed": 0.9,
- "soloist": 1,
+ "closing": "The ticks go on after him.",
  "character": "serious",
- "font": "Inter",
+ "font": "Roboto Slab",
  "colors": {
   "background": "0B0E15",
   "text": "FFFFFF",
@@ -17,116 +14,119 @@
   "accent": "FF9D3D"
  },
  "colors_why": "the creator's own palette for the character 'serious'",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
  "scenes": [
   {
    "picture": "blueprint",
    "with": {
     "what": "clock",
-    "name": "clock",
-    "note": "he repairs"
+    "name": "the shop clock",
+    "note": "pendulum and wheels"
    },
-   "say": "An imaginary clockmaker repairs clocks. [beat] His room is dark, and it is full of them, on walls and on shelves. His hands know the wheels and the spring. [beat] He repairs them slowly, and when a clock begins again, he listens.",
+   "say": "In a narrow shop behind the street, an old clockmaker opens a clock and lets it run. [beat] Every wheel has a place. Every place has a purpose. [beat] He has never once wondered why a clock strikes, or why it should stop.",
    "caption": [
-    "Clockmaker",
-    "he repairs clocks"
+    "The shop",
+    "a clock taken apart",
+    "and set running again"
    ],
-   "tension": 0.12,
-   "energy": 0.28,
-   "brightness": 0.3
-  },
-  {
-   "chapter": "Dementia",
-   "picture": "morph",
-   "with": {
-    "shapes": [
-     "dementia",
-     "memory",
-     "clock"
-    ],
-    "way": "wind"
-   },
-   "say": "Then dementia comes. [beat] It does not break the gears. It thins the knowing. [beat] Memory leaves like grains in the wind. He still sees the clock, but it no longer holds its place in his mind. He knows the clock is his, and its reason is far away.",
-   "caption": [
-    "Dementia",
-    "memory leaves like grains"
-   ],
-   "tension": 0.25,
-   "energy": 0.32,
-   "brightness": 0.25
-  },
-  {
-   "chapter": "Dementia",
-   "picture": "dryland",
-   "place": "solo",
-   "with": {
-    "what": "lake"
-   },
-   "say": "The clocks keep their time. [beat] Their purpose is gone. [beat] He finds no answer.",
-   "tension": 0.35,
-   "energy": 0.22,
-   "brightness": 0.18
-  },
-  {
-   "chapter": "Purpose",
-   "camera": "in",
-   "picture": "morph",
-   "with": {
-    "shapes": [
-     "remember",
-     "clock",
-     "purpose"
-    ]
-   },
-   "say": "He tries to remember what each clock is for. [beat] He opens a clock and looks at the wheels. The drawing inside is clear, but the purpose is not drawn there. [beat] It has left with the memory, and the answer does not come.",
-   "caption": [
-    "Purpose",
-    "not drawn inside"
-   ],
-   "tension": 0.45,
-   "energy": 0.35,
-   "brightness": 0.28
-  },
-  {
-   "chapter": "Purpose",
-   "picture": "morph",
-   "with": {
-    "shapes": [
-     "repairs",
-     "rhythm",
-     "clock"
-    ]
-   },
-   "say": "Then he repairs them anyway. [beat] Not because he knows what they are for, but because the rhythm is still there. The tick is small, and he works until the hands move again. [beat] Then he listens, as if the clock were answering. He is alone, but the clocks are with him.",
-   "caption": [
-    "Repairs",
-    "the rhythm remains"
-   ],
-   "tension": 0.5,
-   "energy": 0.45,
+   "tension": 0.14,
+   "energy": 0.3,
    "brightness": 0.35
+  },
+  {
+   "chapter": "The shop",
+   "camera": "in",
+   "picture": "comb",
+   "with": {
+    "what": "rods"
+   },
+   "say": "Behind him hang the clocks of the whole town, brought in when they stop. [beat] He does not read their dials. He knows each one by its tick, and he gives each one back its second, and its strike, and its hour.",
+   "caption": [
+    "The wall",
+    "he knows each clock",
+    "by its tick"
+   ],
+   "exit": "fade",
+   "tension": 0.2,
+   "energy": 0.36,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Forgetting",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "place": "solo",
+   "say": "Then the names go first. [beat] He holds a clock. He no longer knows what it is for.",
+   "tension": 0.45,
+   "energy": 0.2,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "Forgetting",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "wind",
+     "listen",
+     "set",
+     "wait"
+    ]
+   },
+   "say": "He goes on working all the same, from morning until the light goes. [beat] Wind, listen, set the pendulum swinging, wait. He cannot say what a struck hour is for anymore. [beat] But his hands still know the way, and the shop is full of ticks.",
+   "caption": [
+    "The work",
+    "wind, listen, set,",
+    "and wait"
+   ],
+   "tension": 0.32,
+   "energy": 0.4,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "After",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "The shop is quiet now, and the street is quieter. [beat] Somebody else winds the clocks, and the town keeps its hours. [beat] Nobody asks who used to wind them.",
+   "caption": [
+    "The chair",
+    "the town keeps",
+    "its hours without him"
+   ],
+   "exit": "fade",
+   "tension": 0.28,
+   "energy": 0.24,
+   "brightness": 0.3
   },
   {
    "picture": "constellation",
    "with": {
     "items": [
-     "clockmaker",
-     "dementia",
-     "clocks",
-     "purpose",
-     "repair",
-     "time"
+     "the clockmaker",
+     "the clocks",
+     "their purpose",
+     "the hours",
+     "the shop",
+     "the chair"
     ],
     "groups": [
-     2,
-     2,
-     2
+     3,
+     3
     ]
    },
-   "say": "A clockmaker. Dementia. Clocks. [beat] Their purpose was gone, and he knew it. [climax] He still repaired them. [beat] What remained was the repair, and the time that went on without him. The clocks kept their purpose hidden.",
-   "tension": 0.6,
-   "energy": 0.58,
-   "brightness": 0.45
+   "say": "A clockmaker with dementia repairs clocks whose purpose he no longer knows. [beat] He does not need to know. The clock only has to run, and the hour only has to come. [climax] The ticks go on after him, over the roofs, hour after hour, and nobody has to know why. [beat]\n\nSomebody still winds them.",
+   "tension": 0.4,
+   "energy": 0.5,
+   "brightness": 0.55
   }
  ],
- "mood": "that of the story"
+ "mood": "that of the story",
+ "seed": 816
 }

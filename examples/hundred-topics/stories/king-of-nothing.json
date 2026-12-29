@@ -1,0 +1,134 @@
+{
+ "title": "An imagined ruler",
+ "closing": "The rule went on.",
+ "character": "serious",
+ "font": "PT Serif",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "crown",
+    "word": "the ruler"
+   },
+   "place": "solo",
+   "say": "This is an imagined town. [beat] It had a ruler, and a chair. [beat] He ruled it well, and he loved it.",
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The leaving",
+   "camera": "in",
+   "picture": "remains",
+   "with": {
+    "what": "suitcase"
+   },
+   "exit": "fade",
+   "say": "Then, quietly, the town began to empty. [beat] Nobody argued. Nobody shouted. [beat] They packed in the night, and moved away, and took their town with them. The ruler saw the doors open, and said nothing.",
+   "caption": [
+    "Gone",
+    "they took their town with them"
+   ],
+   "tension": 0.2,
+   "energy": 0.34,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The ruling on",
+   "camera": "in",
+   "picture": "blueprint",
+   "with": {
+    "what": "clock",
+    "name": "the town clock",
+    "note": "still going"
+   },
+   "say": "The ruler stayed. [beat] He woke in the morning, and gave his orders, and walked his rounds, and came home at his usual hour. [beat] The town went on turning, like a clock with nobody inside it. He kept his hours, and the hours kept him. He did not ask where everybody had gone.",
+   "caption": [
+    "The clock",
+    "with nobody inside it"
+   ],
+   "tension": 0.3,
+   "energy": 0.42,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The ruling on",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "grass",
+     "fern"
+    ]
+   },
+   "place": "background",
+   "points": [
+    "rain",
+    "winter",
+    "spring"
+   ],
+   "weather": [
+    "rain",
+    "winter",
+    "spring"
+   ],
+   "say": "Then the years.\n\nRain came, winter came, and spring came again. [beat] The grass grew over the squares, and the squares grew soft. [beat] He read out his notices, and signed his papers, and waited for an answer. The town answered him by being quiet, and he took that for obedience.",
+   "caption": [
+    "Ruling on",
+    "the town answers by being quiet"
+   ],
+   "tension": 0.4,
+   "energy": 0.38,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The ruling on",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "In the end, he went the road they had gone. [beat] The chair stayed. [beat] And the years went over it.",
+   "tension": 0.45,
+   "energy": 0.26,
+   "brightness": 0.22
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the ruler",
+     "the town",
+     "the people who left",
+     "the clock",
+     "the chair"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "He was only a ruler. [beat] And they were only a town. [climax] But the clock still turns, and the chair still keeps its place. [beat] He ruled on, over nothing, and he was content. [beat] No one was left to tell him otherwise.",
+   "tension": 0.55,
+   "energy": 0.55,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 5701
+}

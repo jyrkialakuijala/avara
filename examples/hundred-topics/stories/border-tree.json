@@ -1,0 +1,136 @@
+{
+ "title": "The tree on the line",
+ "closing": "One tree, and one shade.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "grass"
+    ]
+   },
+   "weather": [
+    "spring",
+    "sun",
+    "calm"
+   ],
+   "place": "solo",
+   "say": "Spring. The sun is warm, and all is calm. [beat] Imagine a tree growing on the line between two countries.",
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The half",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the tree"
+    ],
+    "targets": [
+     "your country",
+     "my country"
+    ]
+   },
+   "say": "The fruit is sweet, and everybody wants it. [beat] So the tree is divided. Each country takes the half that hangs over its own ground, and builds a fence through the branches to keep the rest out.\n\nWhat grows on the line belongs to nobody, and to both. [beat] The fence is careful, and the tree is patient.",
+   "caption": [
+    "The line",
+    "two countries,",
+    "one tree between them"
+   ],
+   "tension": 0.28,
+   "energy": 0.38,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The half",
+   "picture": "season",
+   "with": {
+    "what": "autumn"
+   },
+   "exit": "fade",
+   "say": "Then autumn. [beat] The fruit ripens on both sides of the line, and falls where it falls. On one side a man comes with a basket, and carries his half home. On the other side, nobody comes at all. [beat] The fruit that hangs over the fence lies in the long grass, and rots where it lies, and the grass grows over it.",
+   "caption": [
+    "Autumn",
+    "one basket, and",
+    "one empty side"
+   ],
+   "tension": 0.45,
+   "energy": 0.32,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "One tree",
+   "camera": "in",
+   "picture": "network",
+   "with": {
+    "trace": true,
+    "label": "the roots"
+   },
+   "say": "Under the ground, nothing is divided. [beat] The roots go on under the fence, into two countries at once, and they drink. The tree does not know that it has a border. [beat] It knows water, and light, and growing. That is all it was ever asked to know.",
+   "caption": [
+    "Under",
+    "the same water",
+    "on both sides"
+   ],
+   "tension": 0.35,
+   "energy": 0.45,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "One tree",
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "One morning two neighbours come to the fence. [beat] They knock.",
+   "tension": 0.22,
+   "energy": 0.28,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the line",
+     "the tree",
+     "half",
+     "the fruit",
+     "the roots",
+     "the shade",
+     "two neighbours"
+    ],
+    "groups": [
+     3,
+     2,
+     2
+    ]
+   },
+   "say": "Half a tree, and half a fruit. [beat] But the roots went on under the line, and nobody saw it. [climax] One tree. One shade. And nobody left to say which half is which.",
+   "tension": 0.55,
+   "energy": 0.62,
+   "brightness": 0.75
+  }
+ ],
+ "character": "serious",
+ "font": "PT Serif",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "mood": "that of the story",
+ "seed": 673
+}

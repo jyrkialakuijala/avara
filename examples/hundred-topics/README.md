@@ -34,7 +34,7 @@ Number of films of a hundred, for the main families of images:
 
 ## What the story writer makes of it
 
-A trial with the first four topics (`stories/`), written by the same local model. Its task names most of these pictures as examples, so this shows whether it uses them well, not whether it would find them.
+A trial with the first four topics (`stories-before/`), written by the same local model. Its task names most of these pictures as examples, so this shows whether it uses them well, not whether it would find them.
 
 - All four stories were valid at the first attempt, and each has one or two of the metaphors, as the task asks.
 - They fit: the abandoned house and the empty chair for two sisters who do not speak, the suitcase for a village that is flooded.
