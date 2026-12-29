@@ -1,9 +1,15 @@
 # word|priority 1..9|device, feasibility|what happens in the music
+# A catalogue of ideas: no program plays it yet. rank_words.py checks it and makes MusicWords.md and music_words.tsv of its 1000 best and most different words.
+# Device:      R rhythm  P pitch  H harmony  T timbre  D dynamics  X texture  S space  F motif  Z silence  U tuning      (DEVICE in rank_words.py)
+# Feasibility: g now, by cues of the guidance language   m a motif: chosen notes, chords or players   e the engine itself would have to change      (MEANS)
+# So Fm is a motif of chosen notes, Xg a texture that the guidance can make now, Ue another tuning, which the engine cannot do yet.
+# "## " begins a family. "-like" intervals (third-like) are the nearest ones in the scale of the scene. The music answers in the pause after the words, not under them.
+# Only soft held sounds that last longer than the pause (ocean, tide, climate) may go on under the next words: a compressor keyed by the voice makes the room.
 ## repetition
 repeat|9|Fm|the last figure of 3 to 5 notes returns once, unchanged, in the pause after the word
 again|8|Fm|only the head of the motif returns, softer
 echo|8|Sm|the last note returns three times, each 6 dB softer and with more room
-loop|7|Fm|a 4-note figure becomes an ostinato for the rest of the sentence
+loop|7|Fm|a 4-note figure becomes an ostinato through the pause
 cycle|8|Hm|a chord progression comes back to its first chord exactly as the thought closes
 pattern|7|Fm|a short rhythm is stated twice, then goes on under other notes
 copy|7|Fm|a second player repeats the figure in the same register, exactly
@@ -49,7 +55,7 @@ percent|2|Xg|that share of the players goes on
 average|3|Pm|the outer voices move to the middle register
 multiply|6|Xm|each stroke sets off two more, for three rounds
 exponential|7|Re|the onsets come at intervals that halve until they fuse
-count|4|Rm|a single even pulse, one stroke for each item named
+count|4|Rm|after the words an even pulse, one stroke for each item that was named
 infinite|6|Pe|a Shepard glide that rises without arriving
 ## growth
 grow|9|Dg|a crescendo of 6 dB in 4 s, with more upper partials
@@ -517,7 +523,7 @@ unique|4|Tm|an instrument that is heard only here
 perfect|5|Ue|a pure interval without beating
 ideal|3|Ue|the tuning moves onto exact harmonics
 elegant|2|Pm|a line with small steps and one leap
-poetry|3|Rm|the pulse follows the rhythm of the words
+poetry|3|Rm|the pulse repeats the rhythm of the last words
 art|3|Tm|a short solo with full expression
 vision|3|Hm|a hint of the final chord
 ## certainty and doubt
@@ -528,8 +534,8 @@ true|7|Ue|the chord locks into pure tuning
 false|6|Pe|the motif with one interval out of tune
 lie|4|Pe|the motif is right but the bass contradicts it
 maybe|3|Hm|a suspended chord
-probable|5|Xe|notes are chosen at random, one more often than others
-random|6|Xe|notes with pink-noise pitch and time
+probable|5|Xm|notes are chosen at random, one more often than others
+random|6|Xm|notes with pink-noise pitch and time
 guess|5|Pm|three different notes are tried in succession
 prove|5|Hm|a sequence of cadences, each stronger
 believe|3|Hm|a hymn-like progression
@@ -565,7 +571,7 @@ organize|3|Xm|single entries become a chorale
 plan|4|Fm|the outline of the later melody in long notes
 design|3|Fm|a motif is put together from its intervals
 architecture|4|Hm|chords stacked from the bass up in even intervals
-layer|7|Xm|one register enters for each layer that is named
+layer|7|Xm|after the words one register enters for each layer that was named
 step by step|6|Pm|a scale with one note for each step
 list|3|Rm|one soft stroke for each item
 category|2|Tm|each group gets its own instrument
@@ -838,8 +844,8 @@ computer|5|Tg|the electronic side comes in
 algorithm|5|Fe|a rule changes the motif audibly, step by step
 program|3|Rm|a strict sequence of electronic notes
 code|4|Rm|short and long notes in groups
-digital|4|Te|the pitch moves in steps, not in glides
-binary|4|Rm|only two pitches
+digital|4|Pm|the pitch moves in steps, not in glides
+binary|4|Pm|only two pitches
 bit|4|Tm|one very short click-like note
 robot|4|Tg|rigid rhythm, synthetic tone
 artificial|4|Tg|an orchestral chord becomes synthetic

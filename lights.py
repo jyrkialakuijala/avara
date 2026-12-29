@@ -70,6 +70,7 @@ def record(film):
     def note(c, pal, x, y, r, a, color="accent"):
         x, y = c.user_to_device(x, y)                                # the surface has one pixel for each place
         i, j = int(np.floor(y)), int(np.floor(x))
+        a *= 1 - film.fades(n / FPS)[0]                              # (what is covered is not heard)
         if a > .004 and 0 <= i < ROWS and 0 <= j < COLS:
             if color not in got:
                 got[color] = np.zeros((count, ROWS, COLS), "float32")
@@ -81,7 +82,7 @@ def record(film):
             films.surface(film, n / FPS, ROWS, still=n / FPS, named=False)
     finally:
         stage.glow, films.Film.specks = real, dust
-    film.places = places
+    film.where_lit = places
     return got
 
 
@@ -127,7 +128,7 @@ def flashes(film, some, how, names):
             continue
         x, y, way = side, 1 - height, []
         for n in range(round(t * FPS), round(t * FPS) + 14):
-            near = [(np.hypot((px - x) * 16, (py - y) * 9) - .02 * w, px, py) for px, py, w in film.places.get((names[color], n), []) if np.hypot((px - x) * 16, (py - y) * 9) < 1.2]
+            near = [(np.hypot((px - x) * 16, (py - y) * 9) - .02 * w, px, py) for px, py, w in film.where_lit.get((names[color], n), []) if np.hypot((px - x) * 16, (py - y) * 9) < 1.2]
             if near:
                 _, x, y = min(near)
             way.append([round(x, 4), round(y, 4)])

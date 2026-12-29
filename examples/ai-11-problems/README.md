@@ -1,13 +1,14 @@
 # An example: from a text to a film
 
 What came out of [`samples/ai-11-problems.txt`](../../samples/ai-11-problems.txt), a dense list of eleven problems, on the way to a film of 4 minutes. If you write stories for
-avara, whether you are a person or an AI, this is what to aim for.
+avara, whether you are a person or an AI, this is what to aim for, in its
+craft. It is older than some of the rules in `write_story.py`: it has no `morph`, and no scene of at most 20 words, where one in four should be so short. Where they differ, the rules count.
 
 | Step | File | Made by |
 |---|---|---|
 | The text | [`samples/ai-11-problems.txt`](../../samples/ai-11-problems.txt) | anybody |
 | **The story** | [`ai-11-problems-story.json`](ai-11-problems-story.json) | **an AI (Claude)**, in the place of `write_story.py`'s model |
-| When each word and scene comes | [`ai-11-problems-timeline.json`](ai-11-problems-timeline.json), [`ai-11-problems-narration.srt`](ai-11-problems-narration.srt) | `narrate.py`, from the spoken voice |
+| When each scene and spoken passage comes; the subtitles inside of a passage are estimated by their length | [`ai-11-problems-timeline.json`](ai-11-problems-timeline.json), [`ai-11-problems-narration.srt`](ai-11-problems-narration.srt) | `narrate.py`, from the spoken voice |
 | What is seen | [`ai-11-problems-scenes.jpg`](ai-11-problems-scenes.jpg), one moment of each scene | `film.py` |
 
 Only the story is for the AI to write. Everything after it is computed from the story: `make_video.sh` does that.

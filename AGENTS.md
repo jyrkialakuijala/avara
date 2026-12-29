@@ -7,6 +7,14 @@ You are making a film for somebody. `docs/Guide.md` says how the tools work; thi
 If you write `story.json` yourself, read `examples/ai-11-problems/README.md` first: a text, the story made of it, how the scenes look, and what to learn from
 it and what not. Check yours with `python3 story.py films/NAME`.
 
+Before you choose the pictures, look at `library/README.md`: scenes that worked, what each can say, and what we learned while drawing them. `python3 library.py find "words"` searches it.
+Begin from an entry and change it; do not take the same ones for every film. When you have made a scene that is worth keeping, add it (`python3 library.py add`).
+
+## The people
+
+Those who are drawn stand for the population of the world, by its numbers. Never pick skin or hair by hand. If the user names an audience, pass it on (`--audience Switzerland`). If the film is about
+life in one country, set `"audience"` in the story; avara also notices it by itself when the country is in the title or is named again and again.
+
 ## The look: colors and letters
 
 Decide it before the story is written, in this order. Stop at the first one that answers.
@@ -47,5 +55,8 @@ This is the usual case, and it is automatic. If you write the story yourself, se
 - main must be easy to see on the background, and accent clearly another hue. `colors.wrong()` and `looks.unfit()` check it.
 - **The colors also choose the instruments**, because the lights are played: an orange accent is a marimba, yellow a harp, green a flute, blue a celesta,
   violet a music box, red pizzicato, white a glockenspiel. A grave film with a white accent will glitter. Look at both.
+
+- **The number of things in a picture chooses how many play**: a crowded picture has the ensemble, short and small things sound grainy, and one large
+  thing alone is a solo. For an intimate sentence take a picture with little in it.
 
 Look at the result before the long render: `python3 film.py films/NAME --sheet`.

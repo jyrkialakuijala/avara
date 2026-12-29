@@ -42,9 +42,21 @@ def layout(story, duration_of=lambda s: len(s.split()) / WORDS_PER_SECOND):
             d = duration_of(text)
             spoken.append(dict(start=at, end=at + d, text=text, scene=n))
             at += d
-        if peak is None and s["say"].rstrip().endswith("[climax]"):
+        if peak is None and "[climax]" in s["say"]:          # no words after it, perhaps a [beat]
             peak = at + BEFORE
             at = peak + AFTER
         t = at + TAIL
         scenes.append(dict(start=begin, end=t))
     return dict(scenes=scenes, pieces=spoken, peak=peak, total=t + CLOSING)
+
+
+def test():
+    for say in ("Now. [climax]", "Now. [climax] [beat]", "Now. [climax]\n\n[beat]", "Now. [climax] Then."):
+        t = layout(dict(scenes=[dict(say="One two."), dict(say=say)]))
+        assert t["peak"] and t["scenes"][1]["start"] < t["peak"] < t["total"], say
+    assert layout(dict(scenes=[dict(say="One. [beat] Two.")]))["peak"] is None
+    print("timeline all right")
+
+
+if __name__ == "__main__":
+    test()

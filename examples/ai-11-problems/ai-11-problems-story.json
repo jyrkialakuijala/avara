@@ -211,7 +211,7 @@
    "say": "Good human data is finite. And when models learn from the output of models, again and again, each generation can become narrower than the last. [beat] This is model collapse. The rare things vanish first.",
    "caption": [
     "Collapse",
-    "every generation narrower",
+    "each generation can be narrower",
     "than the last"
    ],
    "tension": 0.5,

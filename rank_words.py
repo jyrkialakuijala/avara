@@ -50,6 +50,7 @@ def main():
         for r in rows:
             both = len(r["bag"] & best["bag"]) / max(1, len(r["bag"] | best["bag"]))
             r["near"] = max(r["near"], both)
+    print(f"{len(rows)} words are left out, beyond the first {COUNT}:", ", ".join(sorted(r["word"] for r in rows)))
     with open("music_words.tsv", "w", encoding="utf-8") as f:
         f.write("rank\tword\tpriority\tdevice\tmeans\tfamily\tmusic\n")
         for n, r in enumerate(order, 1):
@@ -67,6 +68,7 @@ Made by `rank_words.py` from `music_words.txt`: change that file, not this one. 
   `engine` ({count['engine']}): needs new sound synthesis, tuning or timing.
 
 Rules of use: the concept must be what the sentence is about; the word alone is not enough. The reflection sounds in the pause after the words, not under them.
+Only soft held sounds that last longer than the pause (ocean, tide, climate) may go on under the next words: a compressor keyed by the voice makes the room.
 The films are short (3 to 5 minutes), so there may be many. What comes back is made less intense each time (about 3 dB softer, fewer notes), not left out:
 then it is variety and does not tire. "-like" intervals (third-like, fifth-like) are the nearest ones in the scale of the scene.
 

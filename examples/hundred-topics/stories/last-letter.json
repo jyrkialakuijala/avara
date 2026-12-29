@@ -1,0 +1,135 @@
+{
+ "title": "Forty years",
+ "closing": "The address was gone. The letter stayed.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "light",
+ "font": "Cabin",
+ "colors": {
+  "background": "F5F8FC",
+  "text": "1B1C22",
+  "silver": "5E5148",
+  "steel": "B08D70",
+  "field": "DDE6F2",
+  "main": "3F7BDB",
+  "light": "1F4FA8",
+  "accent": "B84E08"
+ },
+ "colors_why": "the creator's own palette for the character 'light'",
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "letter",
+     "road"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "This is imagined. [beat] A postman, and a letter. The address still stood when he took it, so the letter had a road to follow. [beat] He put it in his bag, and walked. It was an ordinary letter, on an ordinary day. He did not know that the road would be so long.",
+   "caption": [
+    "A letter",
+    "an ordinary day"
+   ],
+   "tension": 0.1,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Forty years",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "house",
+     "field"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "Forty years passed. [beat] Houses went, and fields took their place. The address no longer existed. Nobody there was waiting for the letter. [beat] The road still went there, because roads do not check. But the letter stayed in his hand, and he kept walking.",
+   "caption": [
+    "Forty years",
+    "the address no longer existed"
+   ],
+   "tension": 0.2,
+   "energy": 0.35,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "Forty years",
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   },
+   "place": "solo",
+   "say": "He went back to look for the house. [beat] Nothing stood there. [beat] So he turned, and walked home with it.",
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The carrying",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "hand",
+     "light"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "The years went on. [beat] The letter stayed in his hand. Every day the same road, and the same light at the end of it. [beat] He grew old, and the letter grew old too. He never opened it, and he never learned what it said. But he knew the road by heart.",
+   "caption": [
+    "The carrying",
+    "the letter stayed in his hand"
+   ],
+   "tension": 0.4,
+   "energy": 0.45,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The carrying",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "He was old. [beat] The letter was old too. [beat] He kept it to the end. Not delivered. Only kept.",
+   "caption": [
+    "Kept",
+    "not delivered, only kept"
+   ],
+   "tension": 0.45,
+   "energy": 0.42,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "postman",
+     "letter",
+     "address",
+     "road",
+     "field",
+     "forty years"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "A letter. [beat] An address that no longer exists. [climax] And a road that a man walked for forty years. [beat] He kept them all. The letter, the road, and the man. [beat] That is the whole story, and it is enough.",
+   "tension": 0.55,
+   "energy": 0.6,
+   "brightness": 0.65
+  }
+ ],
+ "mood": "that of the story"
+}

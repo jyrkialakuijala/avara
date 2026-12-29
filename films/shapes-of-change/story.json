@@ -1,0 +1,133 @@
+{
+ "title": "Shapes of change",
+ "closing": "The dust stays. The shapes change.",
+ "mood": "wondering and clear, a rise towards the end",
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "voice": "bm_george",
+ "speed": 0.94,
+ "soloist": 1,
+ "seed": 11,
+ "pronounce": {},
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "galaxy",
+     "hourglass",
+     "owl"
+    ],
+    "way": "wind",
+    "matter": "stars",
+    "motion": "breathe"
+   },
+   "say": "Everything here is made of the same thousand grains of dust. [beat] For a moment they are an hourglass. [beat] Then a wind comes, and they are an owl.",
+   "tension": 0.15,
+   "energy": 0.35,
+   "brightness": 0.4,
+   "caption": [
+    "Dust",
+    "a thousand grains,",
+    "never lost"
+   ]
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "temple",
+     "sprout_of_ruins"
+    ],
+    "way": "pile",
+    "matter": "bricks",
+    "motion": "still"
+   },
+   "say": "Some change is a collapse. An old temple falls, stone by stone. [beat] And out of the ruins, a sprout. People call it creative destruction.",
+   "tension": 0.5,
+   "energy": 0.5,
+   "brightness": 0.4,
+   "caption": [
+    "Collapse",
+    "and what grows",
+    "out of it"
+   ]
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "doubling",
+     "exponential",
+     "rocket"
+    ],
+    "way": "burst",
+    "matter": "dust",
+    "motion": "breathe"
+   },
+   "say": "Some change is quiet at first. One becomes two, and two become four. [beat] Then the curve is exponential, and it leaves the page like a rocket.",
+   "tension": 0.45,
+   "energy": 0.65,
+   "brightness": 0.6,
+   "caption": [
+    "Doubling",
+    "slow, slow,",
+    "and then at once"
+   ]
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "friendly_robot",
+     "two_minds",
+     "guiding_star"
+    ],
+    "way": "flow",
+    "matter": "stars",
+    "motion": "breathe"
+   },
+   "say": "And some change is a meeting. A machine that listens. [beat] Two minds, one of nerves and one of circuits. Perhaps a smart friend, that goes a few steps ahead with a light.",
+   "tension": 0.3,
+   "energy": 0.45,
+   "brightness": 0.6,
+   "caption": [
+    "A friend",
+    "of another kind"
+   ],
+   "camera": "in"
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "decompress",
+     "sunflower",
+     "butterfly"
+    ],
+    "way": "whirl",
+    "matter": "dust",
+    "motion": "swim"
+   },
+   "say": "Even order can come out of noise. Neighbours trade a little, agree a little, and unpack what they have. [beat] Nobody leads. [climax] And still, there is a pattern. [beat] A flower. [beat] A butterfly.\n\nThe dust stays. Only the shapes change.",
+   "tension": 0.4,
+   "energy": 0.65,
+   "brightness": 0.75,
+   "caption": [
+    "Order",
+    "out of noise"
+   ]
+  }
+ ]
+}

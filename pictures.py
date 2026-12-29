@@ -7,6 +7,7 @@ where the picture before it has shrunk to one light. New pictures: a subclass of
 """
 import math
 
+from heard import Heard
 from stage import pink, step, window
 
 TAU = 2 * math.pi
@@ -28,6 +29,8 @@ class Picture:
     options = {}
     wide = False                     # True: in the middle of the screen, without a caption at the left
     anchor = (0, 0)
+    heard, begins = Heard(), 0.0      # what the film sounds like (heard.py), and when the scene begins, s: film.py sets them
+    fills, solo = False, 1.17        # does its world go on without an end? And how much larger is it when it is alone (places.py)
     least = {}                       # option: (least, greatest) length of a list
 
     def __init__(self, given, r):
@@ -69,6 +72,17 @@ class Picture:
         return out
 
     pairs = ()
+
+    part = "all"                     # or "rest" (all but the thing that the scene before was folded to, landing.py), or "thing" (only that)
+
+    @classmethod
+    def stands(cls, given):
+        """The folds of origami.py for which this picture contains the real thing"""
+        return set()
+
+    def thing_at(self, fold, t):
+        """Where it is, t s after the scene began: x, y, its longer side, and the height at which it stands or swims (None: it floats free)"""
+        return None
 
     def draw(self, v, t, u):
         raise NotImplementedError
@@ -342,6 +356,7 @@ class Few(Picture):
             v.glow(x, y, 20, on * (.45 + .1 * math.sin(2 * t + k)), "light")
         turn = [(-134 + 47 * math.sin(TAU * k / 60 * done), -47 * math.cos(TAU * k / 60 * done)) for k in range(61)]
         v.path(turn, 1.8, "accent", done)
+        v.tick(12 * done, *turn[-1], "wood")             # (as the hours of a dial)
         v.glow(-134, 0, 60, .35 * done)
         fill = step(u, .30, 1.15) * 1.0
         rest, wet, edge = [], [], []
@@ -605,6 +620,7 @@ class Generations(Picture):
                 if g <= last:
                     a = on * (1 if g + 1 <= last else .25 + .75 * (1 - min(1, max(0, seen - g - 1))))
                     v.spark(x * .97 ** g, hill(x * .97 ** g) - 3, a * (.75 + .25 * math.sin(3 * t + 9 * q)), .7)
+        v.tick(max(0.0, seen + .5), 0, 0, "level", height=max(0.0, seen) / count)
         v.words(0, 145, self.first, 10, "light", window(u, .03, .1, .92, .98), align=.5, most=300)
         v.words(184, 128 - 27 * (count - 1) - 9, self.later, 10, "accent", window(u, .62, .72, .92, .98), align=1, most=150)
 
@@ -639,6 +655,8 @@ class Square(Picture):
             v.glow(x, y, 13, .7 * (q - .85) * 4)
         side = size * n
         v.lines([((x0, y0 + 7), (x0 + side, y0 + 7))], 2.4, "accent")
+        v.tick(n, x0 + side, y0 - side, "marimba", height=at / 5)
+        v.tick(at, x0 + side, y0 - side, "level", height=at / 5)
         v.words(x0 + side / 2, y0 + 21, self.side, 10.5, "accent", step(u, .04, .1), align=.5)
         done = round(2 ** round(at) / 4)
         still = 1 - 2 * abs(at - round(at))
@@ -723,6 +741,7 @@ class Cycle(Picture):
         place = lambda a: (r * math.sin(TAU * a), -r * math.cos(TAU * a))
         v.path([place(k / 120) for k in range(121)], 1.6, "steel", .9)
         go = t * .11
+        v.tick(go * n, *place(go), "marimba", height=.35 + .3 * math.sin(TAU * go))
         for k, s in enumerate(self.stages):
             x, y = place(k / n)
             on = step(u, .03 + .25 * k / n, .10 + .25 * k / n)
@@ -750,6 +769,7 @@ class Layers(Picture):
         n = len(self.layers)
         gap = min(62, 210 / max(1, n - 1))
         flat = lambda x, z, y: (-40 + x + .55 * z, y - .32 * z)
+        v.tick(sum(step(u, .02 + .35 * k / n, .12 + .35 * k / n) for k in range(n)) + .4, -40, 0, "marimba", height=min(1, max(0, u / .45)))
         for k, s in enumerate(self.layers):
             on = step(u, .02 + .35 * k / n, .12 + .35 * k / n)
             y = 112 - gap * k - 30 * (1 - on)
@@ -866,7 +886,56 @@ class Flow(Picture):
                 v.words(x + (10 if side else -10), y + 4, s, 11, "text", step(u, .02, .1), align=1 - side, most=56)
 
 
+from drawings import Blueprint, Bubbles, Scales, Year  # noqa: E402,F401
+from emojis import Emoji  # noqa: E402,F401
+from crystals import Crystal, Machine  # noqa: E402,F401
+from cells import Cell  # noqa: E402,F401
+from collapse import Collapse  # noqa: E402,F401
+from comb import Comb  # noqa: E402,F401
+from fields import Field  # noqa: E402,F401
+from games import Game  # noqa: E402,F401
+from knots import Knot  # noqa: E402,F401
+from molecules import Dna, Molecule  # noqa: E402,F401
+from modern import Modern  # noqa: E402,F401
+from morph import Morph  # noqa: E402,F401  (these need Picture)
+from paper import Papercut  # noqa: E402,F401
+from performers import Gathering, Performer  # noqa: E402,F401
+from archipelago import Archipelago  # noqa: E402,F401
+from chance import Chance  # noqa: E402,F401
+from tales import Tale  # noqa: E402,F401
+from absorbed import Absorbed  # noqa: E402,F401
+from harvest import Harvest  # noqa: E402,F401
+from hummingbird import Hummingbird  # noqa: E402,F401
+from distributions import Distribution  # noqa: E402,F401
+from neural_net import NeuralNet  # noqa: E402,F401
+from shore import Shore  # noqa: E402,F401
+from drylands import Dryland  # noqa: E402,F401
+from relics import Relic  # noqa: E402,F401
+from rooms import Room  # noqa: E402,F401
+from remains import Remains  # noqa: E402,F401
+from passage import Passage  # noqa: E402,F401
+from trials import Coconut, Honor  # noqa: E402,F401
+from clocks import Clock  # noqa: E402,F401
+from conflict import Conflict  # noqa: E402,F401
+from justice import Justice  # noqa: E402,F401
+from insects import Insects  # noqa: E402,F401
+from foraging import Foraging  # noqa: E402,F401
+from rally import Rally  # noqa: E402,F401
+from dominoes import Dominoes  # noqa: E402,F401
+from puzzle import Puzzle  # noqa: E402,F401
+from origami import Origami  # noqa: E402,F401
+from symbolic import Symbol  # noqa: E402,F401
+from photos import Photo  # noqa: E402,F401
+from polarity import Polarity  # noqa: E402,F401
+from seasons import Season  # noqa: E402,F401
+from sounds import Sound  # noqa: E402,F401
+from weather import Garden  # noqa: E402,F401
+from work import Gesture, Work  # noqa: E402,F401
+from world import Earth, Flags, Map, Sky  # noqa: E402,F401
+
 PICTURES = {k.__name__.lower(): k for k in list(globals().values()) if isinstance(k, type) and issubclass(k, Picture) and k is not Picture}
+
+
 
 
 def catalogue():

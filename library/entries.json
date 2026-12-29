@@ -1,0 +1,5262 @@
+{
+ "galaxy-hourglass-owl": {
+  "says": "time that passes and becomes wisdom; one thing blown away and another formed from its dust",
+  "why": "",
+  "scene": {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "galaxy",
+     "hourglass",
+     "owl"
+    ],
+    "way": "wind",
+    "matter": "stars",
+    "motion": "breathe"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Everything here is made of the same thousand grains of dust. [beat] For a moment they are an hourglass. [beat] Then a wind comes, and they are an owl."
+ },
+ "temple-to-sprout": {
+  "says": "creative destruction: something old falls, and something new grows from its stones",
+  "why": "",
+  "scene": {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "temple",
+     "sprout_of_ruins"
+    ],
+    "way": "pile",
+    "matter": "bricks",
+    "motion": "still"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Some change is a collapse. An old temple falls, stone by stone. [beat] And out of the ruins, a sprout. People call it creative destruction."
+ },
+ "doubling-to-rocket": {
+  "says": "exponential change: slow, slow, and then all at once",
+  "why": "",
+  "scene": {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "doubling",
+     "exponential",
+     "rocket"
+    ],
+    "way": "burst",
+    "matter": "dust",
+    "motion": "breathe"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Some change is quiet at first. One becomes two, and two become four. [beat] Then the curve is exponential, and it leaves the page like a rocket."
+ },
+ "robot-two-minds-star": {
+  "says": "AI as a smart friend: a machine, a conversation, a star to go by",
+  "why": "",
+  "scene": {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "friendly_robot",
+     "two_minds",
+     "guiding_star"
+    ],
+    "way": "flow",
+    "matter": "stars",
+    "motion": "breathe"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "And some change is a meeting. A machine that listens. [beat] Two minds, one of nerves and one of circuits. Perhaps a smart friend, that goes a few steps ahead with a light."
+ },
+ "sunflower-butterfly": {
+  "says": "order that grows by itself; transformation",
+  "why": "",
+  "scene": {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "decompress",
+     "sunflower",
+     "butterfly"
+    ],
+    "way": "whirl",
+    "matter": "dust",
+    "motion": "swim"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Even order can come out of noise. Neighbours trade a little, agree a little, and unpack what they have. [beat] Nobody leads. [climax] And still, there is a pattern. [beat] A flower. [beat] A butterfly.\n\nThe dust stays. Only the shapes change."
+ },
+ "message-into-black-hole": {
+  "says": "something disappears, or is ignored for years: a letter falls into a black hole",
+  "why": "The light that is left behind says that it is gone.",
+  "scene": {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "envelope",
+     "black hole"
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "real-stars": {
+  "says": "where we are; the same sky for everybody; the stars are those of the real sky",
+  "why": "",
+  "scene": {
+   "picture": "sky",
+   "with": {
+    "look": [
+     "Orion",
+     "Pleiades",
+     "Big Dipper"
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "stars-in-100000-years": {
+  "says": "what seems eternal changes too, only slowly",
+  "why": "",
+  "scene": {
+   "picture": "sky",
+   "with": {
+    "look": [
+     "Big Dipper"
+    ],
+    "years": 100000
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "earth-journey": {
+  "says": "one world; travel from place to place; the seasons",
+  "why": "",
+  "scene": {
+   "picture": "earth",
+   "with": {
+    "look": [
+     "Amazon",
+     "Sahara",
+     "Finland"
+    ],
+    "months": [
+     1,
+     4
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "city-map": {
+  "says": "this very place: streets where people live",
+  "why": "",
+  "scene": {
+   "picture": "map",
+   "with": {
+    "place": "Helsinki",
+    "at": [
+     60.1695,
+     24.9454
+    ],
+    "across": 4000
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "flags-of-five": {
+  "says": "nations taking part, meeting, comparing",
+  "why": "",
+  "scene": {
+   "picture": "flags",
+   "with": {
+    "show": [
+     "Finland",
+     "Japan",
+     "Kenya",
+     "Brazil",
+     "Switzerland"
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "all-countries": {
+  "says": "the whole of mankind; everybody is counted",
+  "why": "",
+  "scene": {
+   "picture": "flags",
+   "with": {
+    "show": [
+     "countries"
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "old-and-young": {
+  "says": "two that need each other: old and young, experience and energy, man and woman",
+  "why": "",
+  "scene": {
+   "picture": "polarity",
+   "with": {
+    "left": "old",
+    "right": "young"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "garden-through-the-year": {
+  "says": "patience, hibernation and beginning again: growth waits for its season",
+  "why": "",
+  "scene": {
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "flower",
+     "fern",
+     "willow"
+    ]
+   },
+   "weather": [
+    "wind",
+    "rain",
+    "winter",
+    "spring"
+   ]
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "clockwork": {
+  "says": "precision, time that is counted, one part that drives the next",
+  "why": "",
+  "scene": {
+   "picture": "blueprint",
+   "with": {
+    "what": "clock"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "planetary-gears": {
+  "says": "roles that fit into each other; slow strength from fast motion",
+  "why": "",
+  "scene": {
+   "picture": "blueprint",
+   "with": {
+    "what": "planetary_gears"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "four-stroke-engine": {
+  "says": "a cycle that gives power: in, together, fire, out",
+  "why": "",
+  "scene": {
+   "picture": "blueprint",
+   "with": {
+    "what": "engine"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "arch-from-a-chain": {
+  "says": "the right form is found, not forced: a hanging chain, turned over, stands as an arch",
+  "why": "",
+  "scene": {
+   "picture": "blueprint",
+   "with": {
+    "what": "arch"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "cathedral": {
+  "says": "a work of generations, forces led to the ground",
+  "why": "",
+  "scene": {
+   "picture": "blueprint",
+   "with": {
+    "what": "cathedral"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "powers-of-ten": {
+  "says": "from the very small to the very large",
+  "why": "",
+  "scene": {
+   "picture": "scales"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "history-as-one-year": {
+  "says": "how late we came: all of history as one year",
+  "why": "",
+  "scene": {
+   "picture": "year"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "bubbles": {
+  "says": "many of different size; who is large beside whom",
+  "why": "",
+  "scene": {
+   "picture": "bubbles"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "queen-sacrifice": {
+  "says": "a loss that serves a larger aim; courage",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "chess_sacrifice"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "knights-tour": {
+  "says": "one path that leaves nothing out; a thorough search",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "knights_tour"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "go-ladder": {
+  "says": "a chase whose end was decided long before; warning signs",
+  "why": "It behaves as the idea does: White has no choice from the first stone.",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "go_ladder"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "go-territory": {
+  "says": "influence, balance, many small steps that become a border",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "go_territory"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "poker-odds": {
+  "says": "deciding without knowing everything; luck and judgement",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "poker"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "solitaire": {
+  "says": "order out of disorder; patience",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "solitaire"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "growing-dominoes": {
+  "says": "a small cause with a large effect",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "dominoes"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "sudoku": {
+  "says": "each answer makes the next one possible",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "sudoku"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "tower-of-hanoi": {
+  "says": "a large task made of small ones; doubling",
+  "why": "",
+  "scene": {
+   "picture": "game",
+   "with": {
+    "what": "hanoi"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "three-fans": {
+  "says": "computing, energy, heat that must go somewhere",
+  "why": "",
+  "scene": {
+   "picture": "modern",
+   "with": {
+    "what": "rgb_fans"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "espresso": {
+  "says": "morning, a pause, pressure that becomes something good; craft",
+  "why": "",
+  "scene": {
+   "picture": "modern",
+   "with": {
+    "what": "espresso"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "doorbell": {
+  "says": "a visit, news, an opportunity at the door",
+  "why": "",
+  "scene": {
+   "picture": "modern",
+   "with": {
+    "what": "doorbell"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "phone-call": {
+  "says": "reaching somebody far away; asking for help; reconciliation",
+  "why": "",
+  "scene": {
+   "picture": "modern",
+   "with": {
+    "what": "phone_call"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "self-driving-cars": {
+  "says": "machines that see us and stop; trust and safety",
+  "why": "",
+  "scene": {
+   "picture": "modern",
+   "with": {
+    "what": "self_driving"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "satellites": {
+  "says": "what works unseen above us; navigation; the whole from outside",
+  "why": "",
+  "scene": {
+   "picture": "modern",
+   "with": {
+    "what": "satellites"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "families-at-home": {
+  "says": "society, care, belonging; what a statistic is made of",
+  "why": "Nine small stories at once: one can look a second time and find something new.",
+  "scene": {
+   "picture": "modern",
+   "with": {
+    "what": "homes"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "stick-on-a-fence": {
+  "says": "one after another; texture; routine that is alive",
+  "why": "",
+  "scene": {
+   "picture": "comb",
+   "with": {
+    "what": "rods"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "array-read-by-rows": {
+  "says": "data, checking each one, a machine that reads",
+  "why": "",
+  "scene": {
+   "picture": "comb",
+   "with": {
+    "what": "points"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "two-mallets": {
+  "says": "taking turns; practice; play",
+  "why": "",
+  "scene": {
+   "picture": "comb",
+   "with": {
+    "what": "bars"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "paper-animals": {
+  "says": "a fairy tale; told to children; things raised one by one as they are named",
+  "why": "",
+  "scene": {
+   "picture": "papercut",
+   "with": {
+    "shapes": [
+     "owl",
+     "elephant",
+     "tree"
+    ],
+    "land": "hills"
+   },
+   "exit": "gnomes"
+  },
+  "look": "paper",
+  "colors": "F5F8FC,3F7BDB,B84E08",
+  "say": ""
+ },
+ "paper-town": {
+  "says": "small lives in a town; adventure among roofs",
+  "why": "",
+  "scene": {
+   "picture": "papercut",
+   "with": {
+    "shapes": [
+     "rocket",
+     "snail",
+     "fox",
+     "ship"
+    ],
+    "land": "town"
+   },
+   "exit": "curtain"
+  },
+  "look": "paper",
+  "colors": "F5F8FC,3F7BDB,B84E08",
+  "say": ""
+ },
+ "gnomes-take-it-away": {
+  "says": "what was here is taken away, with a smile",
+  "why": "It works with every picture; keep it for light topics.",
+  "scene": {
+   "picture": "papercut",
+   "with": {
+    "shapes": [
+     "owl",
+     "elephant",
+     "tree"
+    ],
+    "land": "hills"
+   },
+   "exit": "gnomes"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "",
+  "at": [
+   0.7,
+   0.8,
+   0.88
+  ]
+ },
+ "stagehand-changes-the-scene": {
+  "says": "one thing is replaced by another; how things are staged",
+  "why": "",
+  "scene": {
+   "picture": "garden",
+   "weather": [
+    "rain",
+    "wind"
+   ],
+   "exit": "stagehand"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "",
+  "at": [
+   0.74,
+   0.86,
+   0.92
+  ]
+ },
+ "photograph-with-depth": {
+  "says": "it really was so: a place and a moment",
+  "why": "",
+  "scene": {
+   "picture": "photo",
+   "with": {
+    "files": [
+     "as08-14-2383.jpg",
+     "as11-40-5875.jpg",
+     "as11-40-5903.jpg"
+    ],
+    "names": [
+     "Earth",
+     "A flag",
+     "Standing on the Moon"
+    ],
+    "moves": [
+     "in",
+     "right",
+     "in"
+    ],
+    "at": [
+     0.5,
+     0.45,
+     0.5,
+     0.5,
+     0.5,
+     0.27
+    ],
+    "credit": "Photographs: NASA"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": ""
+ },
+ "globe-of-links": {
+  "says": "everything is connected with everything",
+  "why": "",
+  "scene": {
+   "picture": "globe"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Today's artificial intelligence is extraordinary at finding patterns. [beat] And yet, some of its deepest scientific problems are still open.\n\nHere are eleven of them."
+ },
+ "cloud-of-examples": {
+  "says": "many examples, and what they have in common",
+  "why": "",
+  "scene": {
+   "picture": "cloud",
+   "with": {
+    "inside": "the training data",
+    "outside": "new rules, rare cases"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Start with the familiar. Inside the distribution of its training data, a model moves with ease from one example to the next. [beat] But the world keeps changing its rules. One step outside, and the model can break down. This is the problem of out-of-distribution generalization."
+ },
+ "branching-tree": {
+  "says": "one thought that branches; reasoning",
+  "why": "",
+  "scene": {
+   "picture": "tree",
+   "with": {
+    "root": "the question",
+    "bad": "a shortcut",
+    "good": "cause and effect"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Reasoning in many steps is just as fragile. A plan is a path through a tree of choices, and one wrong turn near the root spoils everything above it. [beat] Too often, models follow surface heuristics, instead of an internal model of cause and effect."
+ },
+ "robot-arm": {
+  "says": "the machine that has to touch the world",
+  "why": "",
+  "scene": {
+   "picture": "arm",
+   "with": {
+    "word": "cup"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "And symbols need grounding. [beat] To know what the word cup means, a robot must feel weight, balance and friction, while they happen. From language to physical reality, the way is still narrow."
+ },
+ "handful-and-ocean": {
+  "says": "a handful against an ocean; learning from little",
+  "why": "",
+  "scene": {
+   "picture": "few",
+   "with": {
+    "few": 5,
+    "few_label": "a person",
+    "many_label": "a machine"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "A person learns a new task from a handful of examples. [beat] Deep learning typically needs an ocean of them. The missing quality is sample efficiency."
+ },
+ "spiral-of-time": {
+  "says": "memory, and time that comes around",
+  "why": "",
+  "scene": {
+   "picture": "spiral",
+   "with": {
+    "now": "now",
+    "past": "long ago"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Memory is more than a longer context. [beat] A good memory chooses: what to store, what to recall, what to change, and what to let go. Without that choice, the noise only grows."
+ },
+ "likely-words": {
+  "says": "guessing the next word; honest uncertainty",
+  "why": "",
+  "scene": {
+   "picture": "odds",
+   "with": {
+    "start": "The capital of Australia is",
+    "words": [
+     "Sydney",
+     "Canberra",
+     "Melbourne",
+     "Perth"
+    ],
+    "weights": [
+     0.9,
+     0.72,
+     0.3,
+     0.1
+    ],
+    "truth": 1,
+    "quiet": "I do not know"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "A language model predicts the next plausible word. But plausible is not the same as true. When the two part, the model hallucinates. [beat] And the hardest sentence for it to say is a short one. [beat] I do not know."
+ },
+ "growing-square": {
+  "says": "costs that grow faster than the use",
+  "why": "",
+  "scene": {
+   "picture": "square",
+   "with": {
+    "side": "context",
+    "area": "work"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "And everything has its price in energy. With full attention, twice the context means four times the work. [beat] Compute, memory bandwidth and power decide how far this can grow."
+ },
+ "constellation": {
+  "says": "many things that together make one figure; a good last scene",
+  "why": "",
+  "scene": {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "generalization",
+     "reasoning and planning",
+     "symbol grounding",
+     "sample efficiency",
+     "continual learning",
+     "long-term memory",
+     "calibrated uncertainty",
+     "interpretability",
+     "evaluation",
+     "training data",
+     "compute and energy"
+    ],
+    "groups": [
+     3,
+     3,
+     3,
+     2
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Eleven problems. [beat] But step back, and look at them together. [climax] They are connected. [beat] A model that knows what it does not know could ask for the right example. A model with a true memory could keep on learning. And one that understands causes could step outside the cloud.\n\nSolve one of them, and the others begin to move."
+ },
+ "shapes-melt-together": {
+  "says": "four rigid shapes flow into one and part again: merging, cooperation, compromise",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "melting"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "lattice-without-end": {
+  "says": "flight through a lattice that never ends: scale, data centers, repetition",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "endless"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "turning-tower": {
+  "says": "a twisted tower whose windows go on and off: ambition, a city that never sleeps",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "tower"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "mandelbulb": {
+  "says": "a fractal in space: endless detail out of one small rule",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "mandelbulb"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0D0B18",
+   "text": "F8F6FF",
+   "main": "6A4BD8",
+   "light": "B9A6FF",
+   "accent": "5FE3B1",
+   "silver": "AFAAC1",
+   "steel": "635D7B",
+   "field": "2B2740"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "mandelbox": {
+  "says": "a fractal like a machine or a lost temple: the inside of a complicated system",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "mandelbox"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "menger-cathedral": {
+  "says": "a cube full of holes of every size: infinite surface, structure, emptiness",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "sponge"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B120D",
+   "text": "F6FAF2",
+   "main": "3E8E5A",
+   "light": "A5E0A8",
+   "accent": "F4C95D",
+   "silver": "A8B5A9",
+   "steel": "5B6C5F",
+   "field": "253329"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "quaternion-julia": {
+  "says": "a shape that folds out of four dimensions: ideas that we see only a part of",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "julia"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "glass-over-the-sea": {
+  "says": "glass balls float over a sea at dusk: calm, clarity, fragile things",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "glass"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "sea-of-clouds": {
+  "says": "clouds from above with a low sun: distance, dreams, the weather",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "clouds"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "ink-in-water": {
+  "says": "ink in water: moods, mixing, thoughts that are not yet formed",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "marble"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0D0B18",
+   "text": "F8F6FF",
+   "main": "6A4BD8",
+   "light": "B9A6FF",
+   "accent": "5FE3B1",
+   "silver": "AFAAC1",
+   "steel": "635D7B",
+   "field": "2B2740"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "smoke-rises": {
+  "says": "smoke from a fire: what passes, breath, memory",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "smoke"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "hyperbolic-tiles": {
+  "says": "more and more tiles towards the edge, all of the same size: possibilities, infinity",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "hyperbolic"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "picture-in-itself": {
+  "says": "a framed picture hangs in itself: self-reference, recursion, consciousness",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "droste"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0D0B18",
+   "text": "F8F6FF",
+   "main": "6A4BD8",
+   "light": "B9A6FF",
+   "accent": "5FE3B1",
+   "silver": "AFAAC1",
+   "steel": "635D7B",
+   "field": "2B2740"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "rose-window": {
+  "says": "the sun goes by behind stained glass: many pieces make one light",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "rose"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "black-hole-bends-light": {
+  "says": "a black hole with its disk: gravity, what can only be seen by what it does to others",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "lensing"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "slime-mold-network": {
+  "says": "a slime mold connects its food: networks, intelligence without a brain",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "slime"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B120D",
+   "text": "F6FAF2",
+   "main": "3E8E5A",
+   "light": "A5E0A8",
+   "accent": "F4C95D",
+   "silver": "A8B5A9",
+   "steel": "5B6C5F",
+   "field": "253329"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "trefoil": {
+  "says": "the simplest real knot: a problem that cannot be pulled straight",
+  "why": "",
+  "scene": {
+   "picture": "knot",
+   "with": {
+    "what": "trefoil"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "borromean-rings": {
+  "says": "three rings hold together, no two of them do: teams, dependence",
+  "why": "",
+  "scene": {
+   "picture": "knot",
+   "with": {
+    "what": "rings"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "tangle-comes-undone": {
+  "says": "a tangle becomes a ring by itself: it was no knot at all: confusion that clears",
+  "why": "",
+  "scene": {
+   "picture": "knot",
+   "with": {
+    "what": "undone"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B120D",
+   "text": "F6FAF2",
+   "main": "3E8E5A",
+   "light": "A5E0A8",
+   "accent": "F4C95D",
+   "silver": "A8B5A9",
+   "steel": "5B6C5F",
+   "field": "253329"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "hemoglobin": {
+  "says": "the red of the blood, with its four hearts of iron: breath, life",
+  "why": "",
+  "scene": {
+   "picture": "molecule",
+   "with": {
+    "what": "hemoglobin"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "antibody": {
+  "says": "an antibody: defense, recognition, vaccines",
+  "why": "",
+  "scene": {
+   "picture": "molecule",
+   "with": {
+    "what": "antibody"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "protein-folds": {
+  "says": "a loose chain finds its shape: order out of a sequence, AlphaFold",
+  "why": "",
+  "scene": {
+   "picture": "molecule",
+   "with": {
+    "what": "lysozyme",
+    "style": "fold"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.25,
+   0.55,
+   0.95
+  ]
+ },
+ "nucleosome": {
+  "says": "DNA wound around proteins: how a long text is kept in a small place",
+  "why": "",
+  "scene": {
+   "picture": "molecule",
+   "with": {
+    "what": "nucleosome",
+    "style": "chain"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "caffeine": {
+  "says": "the molecule of coffee and tea: alertness, small causes",
+  "why": "",
+  "scene": {
+   "picture": "molecule",
+   "with": {
+    "what": "caffeine"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0D0B18",
+   "text": "F8F6FF",
+   "main": "6A4BD8",
+   "light": "B9A6FF",
+   "accent": "5FE3B1",
+   "silver": "AFAAC1",
+   "steel": "635D7B",
+   "field": "2B2740"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "double-helix": {
+  "says": "the double helix: heredity, a plan",
+  "why": "",
+  "scene": {
+   "picture": "dna",
+   "with": {
+    "what": "turning"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "dna-is-copied": {
+  "says": "the fork of replication: one side is copied at once, the other in pieces: growth, copying",
+  "why": "",
+  "scene": {
+   "picture": "dna",
+   "with": {
+    "what": "copy"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "dna-is-repaired": {
+  "says": "a damaged place is cut out and filled in anew: healing, maintenance, correcting errors",
+  "why": "",
+  "scene": {
+   "picture": "dna",
+   "with": {
+    "what": "repair"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "living-cell": {
+  "says": "a cell cut open: a whole of many parts, a factory, a city",
+  "why": "",
+  "scene": {
+   "picture": "cell",
+   "with": {
+    "what": "cell"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "cell-divides": {
+  "says": "one cell becomes two: growth, inheritance, a company that splits",
+  "why": "",
+  "scene": {
+   "picture": "cell",
+   "with": {
+    "what": "division"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B120D",
+   "text": "F6FAF2",
+   "main": "3E8E5A",
+   "light": "A5E0A8",
+   "accent": "F4C95D",
+   "silver": "A8B5A9",
+   "steel": "5B6C5F",
+   "field": "253329"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.3,
+   0.52,
+   0.85
+  ]
+ },
+ "ion-channel": {
+  "says": "a border that lets only the right ones through: trust, security, exchange",
+  "why": "",
+  "scene": {
+   "picture": "cell",
+   "with": {
+    "what": "membrane"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "kinesin-walks": {
+  "says": "a motor protein carries its load step by step: work, logistics, persistence",
+  "why": "",
+  "scene": {
+   "picture": "cell",
+   "with": {
+    "what": "walker"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "domino-spiral": {
+  "says": "a small push goes all the way: chain reactions, consequences, contagion",
+  "why": "",
+  "scene": {
+   "picture": "collapse",
+   "with": {
+    "what": "dominoes"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "house-of-cards": {
+  "says": "a house of cards is built, and falls when one card is pulled out: bubbles, bad foundations",
+  "why": "",
+  "scene": {
+   "picture": "collapse",
+   "with": {
+    "what": "cards"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.35,
+   0.66,
+   0.8
+  ]
+ },
+ "voice-as-ridges": {
+  "says": "the narrator's voice as a landscape of lines: speech, a signal, listening",
+  "why": "",
+  "scene": {
+   "picture": "sound",
+   "with": {
+    "what": "ridges"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "flight-over-the-sound": {
+  "says": "a flight through a valley made of the sound: music, a journey",
+  "why": "",
+  "scene": {
+   "picture": "sound",
+   "with": {
+    "what": "flight"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "mandala-of-sound": {
+  "says": "rings run outwards with every word: resonance, community",
+  "why": "",
+  "scene": {
+   "picture": "sound",
+   "with": {
+    "what": "mandala"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0D0B18",
+   "text": "F8F6FF",
+   "main": "6A4BD8",
+   "light": "B9A6FF",
+   "accent": "5FE3B1",
+   "silver": "AFAAC1",
+   "steel": "635D7B",
+   "field": "2B2740"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "sand-on-a-plate": {
+  "says": "sand finds the still lines of a sounding plate: order out of vibration",
+  "why": "",
+  "scene": {
+   "picture": "sound",
+   "with": {
+    "what": "plate"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "sunrise": {
+  "says": "the sun rises over water: beginnings, hope, a new era",
+  "why": "",
+  "scene": {
+   "picture": "season",
+   "with": {
+    "what": "sunrise"
+   },
+   "place": "solo"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "sunset": {
+  "says": "the sun sets: an end in peace, farewell",
+  "why": "",
+  "scene": {
+   "picture": "season",
+   "with": {
+    "what": "sunset"
+   },
+   "place": "solo"
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "spring-comes": {
+  "says": "a tree blossoms: awakening, a fresh start",
+  "why": "",
+  "scene": {
+   "picture": "season",
+   "with": {
+    "what": "spring"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "summer-meadow": {
+  "says": "a tree in full leaf, flowers: fullness, ease",
+  "why": "",
+  "scene": {
+   "picture": "season",
+   "with": {
+    "what": "summer"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B120D",
+   "text": "F6FAF2",
+   "main": "3E8E5A",
+   "light": "A5E0A8",
+   "accent": "F4C95D",
+   "silver": "A8B5A9",
+   "steel": "5B6C5F",
+   "field": "253329"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "autumn-leaves": {
+  "says": "leaves turn and fall: harvest, letting go",
+  "why": "",
+  "scene": {
+   "picture": "season",
+   "with": {
+    "what": "autumn"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "winter-snow": {
+  "says": "snow falls on a bare tree: rest, hard times, waiting",
+  "why": "",
+  "scene": {
+   "picture": "season",
+   "with": {
+    "what": "winter"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "year-of-a-tree": {
+  "says": "one tree goes through the year: time, cycles, patience",
+  "why": "",
+  "scene": {
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "place": "solo"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "points-over-glass": {
+  "says": "a list or a summary, before a calm sea with glass balls",
+  "why": "",
+  "scene": {
+   "picture": "field",
+   "with": {
+    "what": "glass"
+   },
+   "place": "background",
+   "caption": [
+    "In short"
+   ],
+   "points": [
+    "It begins small",
+    "Everything takes its turn",
+    "Somebody thought about it"
+   ]
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "hammer-and-nails": {
+  "says": "three nails go into wood, blow by blow: craft, persistence",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "hammer"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "screw-pulls-together": {
+  "says": "a screw joins two boards: joining, precision",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "screwdriver"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "saw-cuts-plank": {
+  "says": "a plank is cut: work by hand, separation",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "saw"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "bridge-meets": {
+  "says": "a bridge grows from both sides until it meets: cooperation, connecting",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "bridge"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "flight-to-orbit": {
+  "says": "a rocket from the ground to orbit: ambition, a great goal",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "space"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "processor-in-layers": {
+  "says": "a processor grows layer on layer: technology, complexity from simple steps",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "chip"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "dilution-series": {
+  "says": "a pipette halves the strength from tube to tube: research, medicine, dose",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "laboratory"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0D0B18",
+   "text": "F8F6FF",
+   "main": "6A4BD8",
+   "light": "B9A6FF",
+   "accent": "5FE3B1",
+   "silver": "AFAAC1",
+   "steel": "635D7B",
+   "field": "2B2740"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "robot-is-mended": {
+  "says": "a broken robot is mended and greets: repair, a second chance",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "robot"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "they-heal-each-other": {
+  "says": "a person mends a robot, later the robot operates on the person: trust, giving back, medicine",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "care"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "robots-build-robots": {
+  "says": "1, 2, 4, 8, 16 robots: automation, doubling, machines that make machines",
+  "why": "",
+  "scene": {
+   "picture": "work",
+   "with": {
+    "what": "robots"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "hand-in-hand": {
+  "says": "two people meet and grow old hand in hand: love, partnership, staying together",
+  "why": "",
+  "scene": {
+   "picture": "gesture",
+   "with": {
+    "what": "partners"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "parent-and-child": {
+  "says": "the child grows up, the parent grows old, the hands stay together: family, care, time",
+  "why": "",
+  "scene": {
+   "picture": "gesture",
+   "with": {
+    "what": "parent"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "grandparent-walks": {
+  "says": "an old hand and a small one: generations, passing something on",
+  "why": "",
+  "scene": {
+   "picture": "gesture",
+   "with": {
+    "what": "grandparent"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "winner-lifts-the-cup": {
+  "says": "the winner lifts the cup: success, an award, a goal that is reached",
+  "why": "",
+  "scene": {
+   "picture": "gesture",
+   "with": {
+    "what": "trophy"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "cup-of-tea": {
+  "says": "tea is made: healing, comfort, patience, a pause",
+  "why": "",
+  "scene": {
+   "picture": "gesture",
+   "with": {
+    "what": "tea"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "folded-hands-four-ways": {
+  "says": "one emoji, four meanings: misunderstanding, culture, politeness",
+  "why": "",
+  "scene": {
+   "picture": "emoji",
+   "with": {
+    "sign": "🙏"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "thumb-is-read-four-ways": {
+  "says": "yes, seen, stop, or an insult: generations and places read it differently",
+  "why": "",
+  "scene": {
+   "picture": "emoji",
+   "with": {
+    "sign": "👍"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "chat-goes-wrong": {
+  "says": "two people misunderstand each other in signs, and make up: communication, feelings",
+  "why": "",
+  "scene": {
+   "picture": "emoji",
+   "with": {
+    "what": "talk"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "smile-spreads": {
+  "says": "one smile goes through a sad crowd: moods, social media, influence, hope",
+  "why": "",
+  "scene": {
+   "picture": "emoji",
+   "with": {
+    "what": "moods"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "frost-closes": {
+  "says": "ice grows from many seeds until it meets: cold, order, ideas that spread",
+  "why": "",
+  "scene": {
+   "picture": "crystal",
+   "with": {
+    "what": "freezing"
+   },
+   "place": "solo"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "one-snowflake": {
+  "says": "a flake grows six equal arms: symmetry, uniqueness, winter",
+  "why": "",
+  "scene": {
+   "picture": "crystal",
+   "with": {
+    "what": "snowflake"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "blades-from-vapor": {
+  "says": "a solid becomes vapor, and crystals grow from it: purity, transformation, chemistry",
+  "why": "",
+  "scene": {
+   "picture": "crystal",
+   "with": {
+    "what": "sublimation"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "programs-on-the-68000": {
+  "says": "programs that copy themselves arise in random memory: the origin of life, computers",
+  "why": "",
+  "scene": {
+   "picture": "machine",
+   "with": {
+    "which": "68000"
+   },
+   "place": "solo"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "pdp11-behind-points": {
+  "says": "a list before the memory of old computers: history of computing",
+  "why": "",
+  "scene": {
+   "picture": "machine",
+   "with": {
+    "which": "pdp11"
+   },
+   "place": "background",
+   "caption": [
+    "By itself"
+   ],
+   "points": [
+    "It begins by chance",
+    "Copies make copies",
+    "They meet and compete"
+   ]
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "vax-behind-points": {
+  "says": "a list before territories of programs: evolution, competition",
+  "why": "",
+  "scene": {
+   "picture": "machine",
+   "with": {
+    "which": "vax"
+   },
+   "place": "background",
+   "caption": [
+    "By itself"
+   ],
+   "points": [
+    "It begins by chance",
+    "Copies make copies",
+    "They meet and compete"
+   ]
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "frost-behind-points": {
+  "says": "a list before growing ice",
+  "why": "",
+  "scene": {
+   "picture": "crystal",
+   "with": {
+    "what": "freezing"
+   },
+   "place": "background",
+   "caption": [
+    "Slowly"
+   ],
+   "points": [
+    "It begins small",
+    "Everything takes its turn",
+    "Somebody thought about it"
+   ]
+  },
+  "look": "",
+  "colors": {
+   "background": "081217",
+   "text": "F4FAF8",
+   "main": "1C8C93",
+   "light": "86E3D6",
+   "accent": "FFB25A",
+   "silver": "A3B5B5",
+   "steel": "536B6E",
+   "field": "1F3338"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "stories-by-the-fire": {
+  "says": "a family listens by the fire: home, warmth, telling stories",
+  "why": "",
+  "scene": {
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "dance-around-the-fire": {
+  "says": "people dance around a fire and drum: ritual, belonging, celebration",
+  "why": "",
+  "scene": {
+   "picture": "gathering",
+   "with": {
+    "what": "fire_dance"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "one-book-wakes-others": {
+  "says": "a book is opened and others begin to shine: knowledge, connections, research",
+  "why": "",
+  "scene": {
+   "picture": "gathering",
+   "with": {
+    "what": "library"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "the-penny-drops": {
+  "says": "a lecture; one after another understands, the caps fly: learning, graduation",
+  "why": "",
+  "scene": {
+   "picture": "gathering",
+   "with": {
+    "what": "university"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "pirouettes": {
+  "says": "a dancer turns faster with the arms drawn in: grace, discipline, balance",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "ballerina"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "orchestra-follows": {
+  "says": "a conductor and an orchestra: leading, working together",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "conductor"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "a-voice-is-heard": {
+  "says": "somebody sings and the sound goes out: expression, being heard",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "singer"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "violin-and-string": {
+  "says": "a violin and its string, seen large: mastery, art and physics",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "violinist"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "song-is-written": {
+  "says": "notes come and are moved until it is a song: creating, revising",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "songwriter"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "three-balls-then-five": {
+  "says": "a juggler gets more balls: too many tasks, coordination",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "juggler"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "magician-vanishes": {
+  "says": "cards, a rabbit, a dove, nobody there: surprise, illusion",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "magician"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "up-the-hill-and-down": {
+  "says": "a cyclist climbs and flies down: perseverance, effort and reward",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "cyclist"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "hawk-comes-to-the-glove": {
+  "says": "a hawk comes and is let go: trust, letting go, training",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "falconer"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "applause-finds-its-beat": {
+  "says": "a hall claps until all fall into one beat: celebrating, thanks, success",
+  "why": "",
+  "scene": {
+   "picture": "performer",
+   "with": {
+    "what": "applause"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "day-goes-by-unseen": {
+  "says": "somebody scrolls while sun, bird, child and moon go by: isolation, doomscrolling, lost time",
+  "why": "",
+  "scene": {
+   "picture": "absorbed",
+   "with": {
+    "what": "scrolling"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "bonsai-forty-years": {
+  "says": "a small tree is cut with care for forty years: patience, devotion",
+  "why": "",
+  "scene": {
+   "picture": "absorbed",
+   "with": {
+    "what": "bonsai"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "landscape-stroke-by-stroke": {
+  "says": "somebody paints a landscape: flow, creativity, seeing",
+  "why": "",
+  "scene": {
+   "picture": "absorbed",
+   "with": {
+    "what": "painting"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "garden-begins-to-bloom": {
+  "says": "planting and watering: care, calm, nature",
+  "why": "",
+  "scene": {
+   "picture": "absorbed",
+   "with": {
+    "what": "gardening"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "armchair-and-orange-lamp": {
+  "says": "a thick book in an armchair in the light of a lamp: calm, learning, an evening alone",
+  "why": "",
+  "scene": {
+   "picture": "absorbed",
+   "with": {
+    "what": "reading"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "tree-carries-apples": {
+  "says": "a tree grows, blooms and carries apples: patience, results, gratitude",
+  "why": "",
+  "scene": {
+   "picture": "harvest",
+   "with": {
+    "what": "apple"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "blossoms-then-cherries": {
+  "says": "a sea of blossoms, then cherries: spring, beauty that passes",
+  "why": "",
+  "scene": {
+   "picture": "harvest",
+   "with": {
+    "what": "cherry"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "carrots-grow-unseen": {
+  "says": "roots grow in the ground and are pulled out: hidden progress, results",
+  "why": "",
+  "scene": {
+   "picture": "harvest",
+   "with": {
+    "what": "carrots"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "luck-makes-a-triangle": {
+  "says": "two dice, then hundreds of throws: luck, randomness, probability",
+  "why": "",
+  "scene": {
+   "picture": "chance",
+   "with": {
+    "what": "dice"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "coin-finds-one-half": {
+  "says": "a coin is flipped again and again: chance, decisions, statistics",
+  "why": "",
+  "scene": {
+   "picture": "chance",
+   "with": {
+    "what": "coin"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "book-of-fairy-tales": {
+  "says": "all the figures rise from a book: stories, imagination, childhood",
+  "why": "",
+  "scene": {
+   "picture": "tale",
+   "with": {
+    "what": "book"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "knight-befriends-dragon": {
+  "says": "fire, courage, and peace: a great danger, making friends",
+  "why": "",
+  "scene": {
+   "picture": "tale",
+   "with": {
+    "what": "dragon"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "pegasus-over-clouds": {
+  "says": "a rider on a winged horse: freedom, dreams, inspiration",
+  "why": "",
+  "scene": {
+   "picture": "tale",
+   "with": {
+    "what": "pegasus"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "joust": {
+  "says": "two knights ride at each other: competition, honor",
+  "why": "",
+  "scene": {
+   "picture": "tale",
+   "with": {
+    "what": "knights"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "prince-and-princess-dance": {
+  "says": "a waltz in a hall: a happy end, romance",
+  "why": "",
+  "scene": {
+   "picture": "tale",
+   "with": {
+    "what": "royal"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "dwarf-digs-gems": {
+  "says": "gems out of a mountain, blow by blow: patient work, treasures",
+  "why": "",
+  "scene": {
+   "picture": "tale",
+   "with": {
+    "what": "dwarf"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "140C0E",
+   "text": "FFF7F0",
+   "main": "B23A48",
+   "light": "FF9E8A",
+   "accent": "FFD166",
+   "silver": "BCA9A6",
+   "steel": "745B5C",
+   "field": "392628"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "orc-and-dwarf-make-peace": {
+  "says": "they fight, get tired and shake hands: conflict, reconciliation",
+  "why": "",
+  "scene": {
+   "picture": "tale",
+   "with": {
+    "what": "orc"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "from-cottage-to-archipelago": {
+  "says": "from a cottage up to hundreds of islands: a shift in perspective, the large picture",
+  "why": "",
+  "scene": {
+   "picture": "archipelago",
+   "with": {},
+   "place": "solo"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "hummingbird-at-flowers": {
+  "says": "it hovers, drinks and darts away: lightness, swiftness, small and agile, exotic",
+  "why": "",
+  "scene": {
+   "picture": "hummingbird",
+   "with": {
+    "what": "flowers"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "strokes-become-a-bird": {
+  "says": "scattered strokes are suddenly a bird: gestalt, the whole and its parts, an idea takes shape",
+  "why": "",
+  "scene": {
+   "picture": "hummingbird",
+   "with": {
+    "what": "gestalt"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "balls-make-a-bell": {
+  "says": "balls fall left or right at every pin and pile up to a bell: many small accidents, order out of chance",
+  "why": "",
+  "scene": {
+   "picture": "distribution",
+   "with": {
+    "what": "binary"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "flat-ones-become-a-bell": {
+  "says": "one flat distribution is a box, two a triangle, eight a bell: the central limit theorem",
+  "why": "",
+  "scene": {
+   "picture": "distribution",
+   "with": {
+    "what": "flat"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "slopes-become-a-bell": {
+  "says": "even slopes add up to a bell: where the sum forgets its parts",
+  "why": "",
+  "scene": {
+   "picture": "distribution",
+   "with": {
+    "what": "linear"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "skewed-and-its-mean": {
+  "says": "a skewed distribution: the mean is not the middle; incomes, waiting times; the bell comes late",
+  "why": "",
+  "scene": {
+   "picture": "distribution",
+   "with": {
+    "what": "skewed"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "one-wide-decides": {
+  "says": "one source much wider than all others decides the sum alone: the largest risk, where effort should go",
+  "why": "",
+  "scene": {
+   "picture": "distribution",
+   "with": {
+    "what": "wide"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "never-a-bell": {
+  "says": "extreme values: averaging does not help and there is never a bell; crises, rare events, models that fail",
+  "why": "",
+  "scene": {
+   "picture": "distribution",
+   "with": {
+    "what": "heavy"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "same-average": {
+  "says": "four different distributions with the same mean and the same spread: what an average hides",
+  "why": "",
+  "scene": {
+   "picture": "distribution",
+   "with": {
+    "what": "average"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "net-computes": {
+  "says": "a point goes through a feed-forward neural network, layer after layer, and an answer comes out: how AI computes",
+  "why": "",
+  "scene": {
+   "picture": "neuralnet",
+   "with": {
+    "what": "forward"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "net-learns": {
+  "says": "a real neural network learns to tell two spirals apart: learning from mistakes, training, practice",
+  "why": "",
+  "scene": {
+   "picture": "neuralnet",
+   "with": {
+    "what": "training"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "waves-on-a-shore": {
+  "says": "waves hit the shore through day and night and take the footprints: eternity of nature, how small our traces are, consolation",
+  "why": "",
+  "scene": {
+   "picture": "shore",
+   "with": {},
+   "place": "solo"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "unbreakable-coconut": {
+  "says": "knife, hammer, car, steam roller and hydraulic press all break on a coconut and steam: a stubborn problem, brute force, resilience, comic",
+  "why": "",
+  "scene": {
+   "picture": "coconut",
+   "with": {
+    "what": "everything"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "press-against-coconut": {
+  "says": "a hydraulic press gives everything and bursts, the coconut blinks: more force does not help",
+  "why": "",
+  "scene": {
+   "picture": "coconut",
+   "with": {
+    "what": "press"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "boot-on-a-pedestal": {
+  "says": "a worn boot that everybody walked past is raised on a pedestal: appreciation, thanks, the worth of the ordinary",
+  "why": "",
+  "scene": {
+   "picture": "honor",
+   "with": {
+    "what": "pedestal"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "gold-silver-bronze": {
+  "says": "a race is decided at the line, then bronze, silver and gold: competition, the three best places",
+  "why": "",
+  "scene": {
+   "picture": "honor",
+   "with": {
+    "what": "medals"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "alarm-clock-rings": {
+  "says": "an alarm clock rings and jumps about, and somebody sits up in bed: a wake-up call, a warning",
+  "why": "",
+  "scene": {
+   "picture": "clock",
+   "with": {
+    "what": "alarm"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "last-train": {
+  "says": "the minute jumps, the train leaves, and one who ran is just inside: the last chance, being in time",
+  "why": "",
+  "scene": {
+   "picture": "clock",
+   "with": {
+    "what": "station"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "seconds-to-zero": {
+  "says": "the last seconds in a ring, down to zero: a deadline, now or never",
+  "why": "",
+  "scene": {
+   "picture": "clock",
+   "with": {
+    "what": "countdown"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "last-of-the-sand": {
+  "says": "the last sand runs through the hourglass: time is running out",
+  "why": "",
+  "scene": {
+   "picture": "clock",
+   "with": {
+    "what": "hourglass"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day."
+ },
+ "a-table-without-a-head": {
+  "says": "a round table: a meeting of equals; dialogue, negotiation, cooperation, democracy, each voice counts the same",
+  "why": "No place is the first, seated heads are level, and each has the same time.",
+  "scene": {
+   "picture": "gathering",
+   "with": {
+    "what": "round_table"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "They come from different sides, and they are not equally tall. But this table has no head. Each one speaks, for the same time, and what each one gives stays on the table. In the end it belongs to all."
+ },
+ "soup-for-two": {
+  "says": "a soup over an open fire, shared by two: romance, patience, a mixture that becomes something new",
+  "why": "The colour of the soup keeps count of what went in; the steam of the two bowls becomes one.",
+  "scene": {
+   "picture": "gathering",
+   "with": {
+    "what": "soup"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Water, and a fire. One gives, and one stirs. Each thing that goes in changes all the others. It takes its time. And then it is something that nobody put in: a soup, for two."
+ },
+ "from-doubt-to-war-and-back": {
+  "says": "one line from a doubt to a war, and down again: conflict, war, quarrel, escalation, de-escalation, peace",
+  "why": "The amplitude grows by the same factor at each step, as on a logarithmic scale; in the end it is small, not zero.",
+  "scene": {
+   "picture": "conflict",
+   "with": {
+    "what": "amplitude"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "A doubt. A debate. A quarrel, a fight, a war. It is one line, and only its height is different. And what went up can come down again. They still differ. But now they talk."
+ },
+ "each-builds-because-the-other-builds": {
+  "says": "two towers grow in answer to each other until both answer less: rivalry, mistrust, an arms race, disarmament",
+  "why": "Lewis F. Richardson's equations: nobody wants the height, and it comes from the answers alone.",
+  "scene": {
+   "picture": "conflict",
+   "with": {
+    "what": "arms_race"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "One builds, because the other one builds. The light between them gets weaker. Nobody wanted it so high. Then both answer a little less, and it comes down by itself."
+ },
+ "a-no-that-carries": {
+  "says": "two people propose, and both may accept, refute or bank: debate, critique, review, science, negotiation, learning from a no",
+  "why": "What was refuted becomes the ground, what was early waits on a shelf, and each idea comes sooner than the last.",
+  "scene": {
+   "picture": "conflict",
+   "with": {
+    "what": "exchange"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "One proposes. The other one looks, and says yes, or no, or not yet. Both may do so. What was refuted carries what holds. And because a no is welcome, the next idea comes sooner."
+ },
+ "only-one-may-say-no": {
+  "says": "one side refutes all, the other falls silent, and the tower leans: power, fear, silence, a bad decision",
+  "why": "The counterexample to a-no-that-carries: the same rules, but the faults of one side are never named.",
+  "scene": {
+   "picture": "conflict",
+   "with": {
+    "what": "one_way"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here only one side may say no. The other one tries again, later, and later, and then no more. Nobody names the faults now. And the tower leans."
+ },
+ "both-sides-are-weighed": {
+  "says": "two sides speak equally long and their reasons lie on a balance: a court, a trial, law, evidence, judgment, fairness",
+  "why": "The balance is a real one, a damped pendulum: it swings with each piece, and only in the end it rests.",
+  "scene": {
+   "picture": "justice",
+   "with": {
+    "what": "court"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "One side speaks, and then the other, for the same time. What they bring is laid on the balance. It swings with every piece. Only when it rests, somebody decides."
+ },
+ "a-call-in-the-night": {
+  "says": "a call, the fastest way through a dark town, and somebody is there: police, an emergency, help, safety",
+  "why": "The way is calculated, street by street; the windows light up around the house that called.",
+  "scene": {
+   "picture": "justice",
+   "with": {
+    "what": "police"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "In the night, somebody calls. A car sets out, and takes the fastest way through the streets. Then somebody is there. And around them, the windows light up."
+ },
+ "days-on-the-wall": {
+  "says": "sunlight walks through a cell, days are counted, a door opens: prison, punishment, waiting, lost time, release, a second chance",
+  "why": "The patch of light moves as the sun and the window say; it is the only thing that comes and goes.",
+  "scene": {
+   "picture": "justice",
+   "with": {
+    "what": "prison"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "The light comes through the bars, and goes over the floor, and is gone. A day. And another one. They are counted on the wall. Then a door opens."
+ },
+ "a-ladybug-takes-off": {
+  "says": "summer, a small beautiful moment, luck, lightness, taking off",
+  "why": "The blade bends as a beam does, and swings back when nobody sits on it any more.",
+  "scene": {
+   "picture": "insects",
+   "with": {
+    "what": "ladybug"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Summer. Somebody small climbs a blade of grass, from one drop to the next. The blade bends a little. Then two red doors open, and it is gone."
+ },
+ "ants-find-the-short-way": {
+  "says": "work, diligence, logistics, a shorter way that nobody knew, swarm intelligence, cooperation without a boss",
+  "why": "A real simulation of the double bridge: scent, evaporation, choice. The leaf gets smaller bite by bite.",
+  "scene": {
+   "picture": "insects",
+   "with": {
+    "what": "ants"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "There are two ways around the stone. Nobody knows which one is shorter. But each one leaves a trace, and follows the stronger one. Soon almost all of them take the short way, and the leaf comes home."
+ },
+ "bees-fill-the-comb": {
+  "says": "gathering a resource together, contributions, saving, community, abundance",
+  "why": "Each brings so little that one sees why there have to be many.",
+  "scene": {
+   "picture": "insects",
+   "with": {
+    "what": "bees"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "No one brings much. Each brings a little, and comes back, and brings a little more. Cell by cell it fills. In the end there is enough for all of them."
+ },
+ "the-alarm-spreads": {
+  "says": "urgency, danger, an alarm that spreads, exponential growth, do not disturb",
+  "why": "For a long time there are few. Then one of them looks at us.",
+  "scene": {
+   "picture": "insects",
+   "with": {
+    "what": "wasps"
+   },
+   "exit": "fade"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "First there is only one. It is alarmed, and it alarms others, and they alarm others. For a while nothing seems to happen. Then everything happens at once."
+ },
+ "berries-and-when-to-go-on": {
+  "says": "picking the easy ones first, diminishing returns, when to move on, leaving something for others",
+  "why": "The hand gets slower, as the law says, and one hears it.",
+  "scene": {
+   "picture": "foraging",
+   "with": {
+    "what": "berries"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "The easy ones come first. Then it gets slower. When it is slower than the day has been so far, one goes on to the next bush. Some are left. The bird knows."
+ },
+ "mushrooms-and-the-web-below": {
+  "says": "searching, learning to see, discovery, a hidden network, autumn, the forest",
+  "why": "The red one is left standing. Under the ground, the web stays when its fruits are taken.",
+  "scene": {
+   "picture": "foraging",
+   "with": {
+    "what": "mushrooms"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "At first one sees nothing. Then one, and then another. The eye has learned. And under the ground, all of them are one."
+ },
+ "volleyball-of-concepts": {
+  "says": "a dialogue, give and take, two sides that need each other, teamwork, a polarity",
+  "why": "The names light up when it is their turn; nobody wins.",
+  "scene": {
+   "picture": "rally",
+   "with": {
+    "what": "volley",
+    "names": [
+     "question",
+     "doubt",
+     "answer",
+     "trust"
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "They stand on two sides of a net. But they play together. A question goes over, and an answer comes back. What counts is how long they keep it in the air."
+ },
+ "pong-of-concepts": {
+  "says": "supply and demand, question and answer, a polarity, technology, games, to and fro",
+  "why": "The eye goes from word to word, with nothing else to look at.",
+  "scene": {
+   "picture": "rally",
+   "with": {
+    "what": "pong",
+    "names": [
+     "supply",
+     "price",
+     "demand",
+     "need"
+    ]
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Supply, and demand. One moves, and the other one has to move as well. The price goes up, the need goes down, and it comes back again. Nobody wins. It only goes on."
+ },
+ "tower-of-waste": {
+  "says": "getting rid of a problem step by step, measures against waste, bureaucracy or debt, special fun for dry concepts",
+  "why": "What falls has a reason: nothing below carries it any more.",
+  "scene": {
+   "picture": "dominoes",
+   "with": {
+    "names": [
+     "measure",
+     "simplify",
+     "share",
+     "repair"
+    ],
+    "tower": "tower of waste"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "This is the tower of waste. First we measure it. A few stones fall. Then we make things simple. Then we share. And at last we repair what we have, and nothing is left of it."
+ },
+ "a-wooden-puzzle": {
+  "says": "suspense, solving a problem, parts that become a whole, evidence, research, a plan that comes together",
+  "why": "The outline comes last, and it is another puzzle each time.",
+  "scene": {
+   "picture": "puzzle",
+   "exit": "airplane"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Nobody knows yet what this will be. One piece fits, and then the next one. Some have to be turned first. It could still be many things. One piece is left. And now one sees it."
+ },
+ "the-crane-unfolds": {
+  "says": "peace, hope, transformation, it can become something else, going back to the beginning",
+  "why": "It begins with the shape to which the page before was folded.",
+  "scene": {
+   "picture": "origami",
+   "with": {
+    "fold": "crane",
+    "begin": "folded"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "What was a page is a bird now. Nothing was added, and nothing was taken away. It was only folded. And it can be opened [climax] again, and become something else."
+ },
+ "a-sheet-becomes-a-boat": {
+  "says": "much from little, a journey, setting out, transformation, patience",
+  "why": "Only two folds.",
+  "scene": {
+   "picture": "origami",
+   "with": {
+    "fold": "sailboat"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "One sheet of paper. One fold, and then another. [beat] And so it is a boat."
+ },
+ "a-boat-sets-out": {
+  "says": "trade, a journey, setting out, courage, trust: the page before it becomes a paper boat, and the paper boat a real one",
+  "why": "The paper meant the boat already. The real one appears on top of it, on the same water.",
+  "scene": {
+   "picture": "symbol",
+   "with": {
+    "thing": "sailboat",
+    "word": "trade"
+   },
+   "exit": "origami crane"
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "So somebody loads a boat, and sets out. What is too much here is missing over there. The wind does not ask who is right. And those who trade with each other have a reason to talk."
+ },
+ "a-crane-for-peace": {
+  "says": "peace, reconciliation, a wish, healing, a good end",
+  "why": "After a page that was folded to a crane, nobody has to explain the symbol.",
+  "scene": {
+   "picture": "symbol",
+   "with": {
+    "thing": "crane",
+    "word": "peace"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "That is how peace often begins. [climax] Not with a great word, but with something that both sides want to keep."
+ },
+ "a-broken-mirror": {
+  "says": "somebody looks into a mirror, it breaks, and each shard shows another one: identity in pieces, shame, a truth or a family that falls apart, many versions of one person",
+  "why": "",
+  "scene": {
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.3,
+   0.5,
+   0.92
+  ]
+ },
+ "a-fossil-is-found": {
+  "says": "an ammonite sinks to the ground of a sea, is covered layer by layer, and is found again: deep time, what remains, old habits, evidence",
+  "why": "",
+  "scene": {
+   "picture": "relic",
+   "with": {
+    "what": "fossil"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.2,
+   0.55,
+   0.95
+  ]
+ },
+ "an-ant-in-amber": {
+  "says": "resin closes over an ant and becomes a stone full of light: a moment that is kept, nostalgia, memory, protection that is also a prison",
+  "why": "",
+  "scene": {
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.2,
+   0.44,
+   0.92
+  ]
+ },
+ "footprints-in-the-desert": {
+  "says": "a light walks over the dunes and the wind fills its footprints: solitude, a long way, traces that vanish, searching",
+  "why": "",
+  "scene": {
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.15,
+   0.4,
+   0.92
+  ]
+ },
+ "a-boat-on-a-dry-lake": {
+  "says": "the lake dries out and the boat lies on cracked mud: stranded, a means without its purpose, climate, too late",
+  "why": "",
+  "scene": {
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.06,
+   0.42,
+   0.95
+  ]
+ },
+ "the-well-runs-dry": {
+  "says": "each bucket finds less water, the last one a stone: burnout, a source used up, giving more than comes back",
+  "why": "",
+  "scene": {
+   "picture": "dryland",
+   "with": {
+    "what": "well"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.6,
+   0.95
+  ]
+ },
+ "an-empty-chair": {
+  "says": "days and seasons pass over an empty chair with a shawl: absence, somebody who is missed, waiting, grief",
+  "why": "",
+  "scene": {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.05,
+   0.42,
+   0.9
+  ]
+ },
+ "a-door-opens": {
+  "says": "at the end of a dark corridor a door opens and light falls out: an opportunity, hope, a secret, a decision",
+  "why": "",
+  "scene": {
+   "picture": "room",
+   "with": {
+    "what": "door"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.15,
+   0.5,
+   0.95
+  ]
+ },
+ "a-door-closes": {
+  "says": "the light in the corridor becomes a line and is gone: an end, exclusion, a chance that is over",
+  "why": "",
+  "scene": {
+   "picture": "room",
+   "with": {
+    "what": "shut"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.08,
+   0.55,
+   0.95
+  ]
+ },
+ "one-candle-lights-many": {
+  "says": "a candle gives its flame to others before it goes out: hope, teaching, passing something on, remembrance",
+  "why": "",
+  "scene": {
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.45,
+   0.95
+  ]
+ },
+ "the-open-cage": {
+  "says": "a bird sees that the cage is open, waits, and flies: freedom, leaving, the fear of freedom",
+  "why": "",
+  "scene": {
+   "picture": "room",
+   "with": {
+    "what": "cage"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.5,
+   0.63
+  ]
+ },
+ "mended-with-gold": {
+  "says": "a bowl breaks and is mended with gold: healing, repair, forgiveness, scars that are worth something",
+  "why": "",
+  "scene": {
+   "picture": "room",
+   "with": {
+    "what": "bowl"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.05,
+   0.28,
+   0.95
+  ]
+ },
+ "stairs-without-end": {
+  "says": "an impossible staircase that always goes up and gets nowhere: futility, routine, ambition without an end, addiction",
+  "why": "",
+  "scene": {
+   "picture": "room",
+   "with": {
+    "what": "stairs"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.15,
+   0.5,
+   0.9
+  ]
+ },
+ "a-stump-grows-again": {
+  "says": "a felled tree goes through rain and winter, and a young tree grows from it: starting again, resilience, what was cut and lives",
+  "why": "",
+  "scene": {
+   "picture": "remains",
+   "with": {
+    "what": "stump"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.3,
+   0.97
+  ]
+ },
+ "nobody-lives-here": {
+  "says": "the last light goes out, ivy climbs the house, the roof falls in and a tree grows out: abandonment, forgetting, nature takes back",
+  "why": "",
+  "scene": {
+   "picture": "remains",
+   "with": {
+    "what": "house"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.08,
+   0.52,
+   0.92
+  ]
+ },
+ "a-ship-in-a-bottle": {
+  "says": "a ship in a bottle goes through a storm of its own and never gets past the cork: a dream kept small, longing, safety that is a prison",
+  "why": "",
+  "scene": {
+   "picture": "remains",
+   "with": {
+    "what": "bottle"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.52,
+   0.95
+  ]
+ },
+ "the-lighthouse-is-awake": {
+  "says": "a beam goes round over the dark sea, and a boat that was lost turns towards it: guidance, somebody who is awake for others, lonely duty",
+  "why": "",
+  "scene": {
+   "picture": "remains",
+   "with": {
+    "what": "lighthouse"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.6,
+   0.95
+  ]
+ },
+ "the-last-strand-holds": {
+  "says": "a rope carries a stone, strand after strand breaks, and the last one holds: strain, trust, a risk that is ignored",
+  "why": "",
+  "scene": {
+   "picture": "remains",
+   "with": {
+    "what": "rope"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.6,
+   0.95
+  ]
+ },
+ "a-town-in-a-suitcase": {
+  "says": "an old suitcase opens and the town that somebody left stands in it with lit windows: homesickness, migration, exile, memory",
+  "why": "",
+  "scene": {
+   "picture": "remains",
+   "with": {
+    "what": "suitcase"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.08,
+   0.4,
+   0.66
+  ]
+ },
+ "a-wall-is-taken-down": {
+  "says": "night on one side of a wall, day on the other; two people knock, look through a chink, and take it down stone by stone: separation, prejudice, a border, reconciliation in small steps",
+  "why": "",
+  "scene": {
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.18,
+   0.55,
+   0.99
+  ]
+ },
+ "the-third-key-fits": {
+  "says": "a lock cut open: two keys do not fit, the third lifts every pin to the line and the door opens: understanding, access, the answer after several failures, trust",
+  "why": "",
+  "scene": {
+   "picture": "passage",
+   "with": {
+    "what": "key"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.25,
+   0.69,
+   0.97
+  ]
+ },
+ "the-bell-wakes-the-village": {
+  "says": "a bell that was silent for years swings, and windows light up where its sound arrives: a call, a warning, the end of a silence, news that spreads",
+  "why": "",
+  "scene": {
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.08,
+   0.52,
+   0.8
+  ]
+ },
+ "the-last-train-and-after": {
+  "says": "the last train leaves, the railway rusts, a wood grows over it and a deer comes: a connection that ended, a region left behind, an old industry, time after us",
+  "why": "",
+  "scene": {
+   "picture": "passage",
+   "with": {
+    "what": "rails"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Now it begins, and everything takes its turn. Some of it is so familiar that we no longer see it. But somebody thought about each part of it, and in the end one can see how much there is in a very ordinary day.",
+  "at": [
+   0.1,
+   0.6,
+   0.97
+  ]
+ }
+}

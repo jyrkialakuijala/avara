@@ -30,6 +30,7 @@ def record(film):
     now, live, done = [], [], []
 
     def note(v, x, y, a=1.0, size=1.0, color="accent"):
+        a *= 1 - film.fades(n / FPS)[0]                                              # (what is covered is not heard)
         if a * v.a > .05 and .5 < v.z < 2:                                       # only of the picture that we are in
             px, py = v.p(x, y)
             now.append((color, x, y, a * v.a * size, px / stage.W, 1 - py / stage.H))

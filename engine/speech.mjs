@@ -5,6 +5,9 @@
 // value for the bursts of p, t, k (and other sudden consonants): 1 where nothing may be struck.
 import { readFileSync } from "node:fs";
 export const HOP = .01, BANDS = 32, ROW = BANDS + 1, LOWEST = 50, PER_OCTAVE = 4;
+// The most that the engine has room for; it would silently make a smaller table (patch.py stops if its own limits or the layout above are others)
+export const MOST = { rows: 1100000, notes: 100000, takes: 40000000 };
+export function fits(what, n, most) { if (n > most) throw new Error(`${what}: ${n} are too many for the engine, which has room for ${most}`); return n; }
 const DEEP = 30;         // dB under the voice's loud places where a band counts as free
 const HOLD = .35;        // s, the leaky integrator that lets go of a band: longer than the gaps in a word, so that the music does not pump
 const REACH = .40;       // s, room begins to open so long before the voice needs all of it, and 0.2 s before it three quarters are there (the same in music.py)
@@ -65,6 +68,7 @@ export function listen({ fs, x }) {  // -> { rows, table, bursts: [s, ...] }
   const rows = Math.ceil(x.length / fs / HOP) + 1, edges = Array.from({ length: BANDS + 1 }, (_, i) => LOWEST * 2 ** ((i - .5) / PER_OCTAVE)), p = bands(x, fs, .06, HOP, rows, edges);
   const table = new Float32Array(rows * ROW), tops = [];
   for (let r = 0; r < rows; ++r) { let top = 0; for (let b = 0; b < BANDS; ++b) top = Math.max(top, p[r * BANDS + b]); tops.push(top); }
+  if (!(quantile(tops, 1) > 0)) return { rows, table, bursts: [] };  // (no sound at all: every band is free; what follows is relative to the loudest)
   const loud = dB(quantile(tops, 1)), voiced = tops.filter(v => dB(v) > loud - 40), full = voiced.length ? dB(quantile(voiced, .8)) : 0;
   for (let b = 0; b < BANDS; ++b) {
     const f = LOWEST * 2 ** (b / PER_OCTAVE), more = f >= CLEAR[0] && f <= CLEAR[1] ? CLEAR[2] : 0;
@@ -85,17 +89,18 @@ export function listen({ fs, x }) {  // -> { rows, table, bursts: [s, ...] }
   for (const t of bursts) for (let r = Math.max(0, Math.floor((t - .03) / HOP)); r <= Math.min(rows - 1, Math.ceil((t + .06) / HOP)); ++r) table[r * ROW + BANDS] = 1;
   return { rows, table, bursts };
 }
-export function giveSpeech(e, { rows, table }) { const at = e.am_speech(rows); new Float32Array(e.memory.buffer, at, table.length).set(table); }  // (after giveGuide, before am_play)
-export function giveLights(e, text) {  // (the lights of a film, from avara/lights.py: 7 numbers a line, or 8)
+export function giveSpeech(e, { rows, table }) { const at = e.am_speech(fits("speech: rows of 0.01 s", rows, MOST.rows)); new Float32Array(e.memory.buffer, at, table.length).set(table); }  // (after giveGuide, before am_play)
+export function giveLights(e, text) {  // (the lights of a film, from avara/lights.py: 7 numbers a line, or 8; the last below 0: a note of its levels, avara/levels.py)
   const rows = text.trim().split("\n").filter(Boolean).map(l => l.trim().split(/\s+/).map(Number));
   for (const r of rows) if (r.length === 7) r.push(0);
   if (rows.some(r => r.length !== 8 || r.some(Number.isNaN))) throw new Error("lights: 7 or 8 numbers a line");
-  const at = e.am_lights(rows.length);
+  rows.sort((a, b) => a[0] - b[0]);  // (the engine takes them in the order of time, and drops what comes too late)
+  const at = e.am_lights(fits("lights: notes", rows.length, MOST.notes));
   new Float32Array(e.memory.buffer, at, 8 * rows.length).set(rows.flat());
   console.log(`lights: ${rows.length} notes`);
 }
 export function giveZooms(e, bytes) {  // (from avara/zooms.py: 32-bit floats, 8 a row, a row every 0.01 s)
   if (bytes.length % 32) throw new Error("zooms: 8 numbers a row");
-  const rows = bytes.length / 32, at = e.am_zooms(rows);
+  const rows = bytes.length / 32, at = e.am_zooms(fits("zooms: rows of 0.01 s", rows, MOST.rows));
   new Uint8Array(e.memory.buffer, at, bytes.length).set(bytes);
 }

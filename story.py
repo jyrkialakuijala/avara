@@ -12,13 +12,27 @@ import json
 import re
 
 import colors
+import fades
+import landing
 import looks
+import people
+import places
 import pictures
+import stagehands
+import weather
+import timeline
 from timeline import MARK
 
 FEELINGS = ("tension", "energy", "brightness")
-SCENE = {"chapter", "picture", "with", "camera", "say", "caption", *FEELINGS}
-TOP = {"title", "closing", "voice", "speed", "soloist", "seed", "pronounce", "scenes", "mood", "colors", "colors_why", "series", "character", "font"}
+PEAK = .6                            # at least so far into the film is its great moment (the task says the last third; the lengths are only estimates)
+SCENE = {"chapter", "picture", "with", "camera", "say", "caption", "weather", "exit", "enter", "place", "points", *FEELINGS}
+TOP = {"title", "closing", "voice", "speed", "soloist", "seed", "pronounce", "scenes", "mood", "colors", "colors_why", "series", "character", "font", "look", "audience"}
+
+
+def pauses(story):
+    """The part of the sentences that are followed by a short pause"""
+    say = [s["say"] for s in story["scenes"] if isinstance(s, dict) and isinstance(s.get("say"), str)]
+    return sum(x.count("[beat]") for x in say) / max(1, sum(len(re.findall(r"[.!?:](?=\s|$)", x)) for x in say))
 
 
 def wrong(story):
@@ -38,6 +52,13 @@ def wrong(story):
         out.append(f"font: one of {', '.join(looks.FONTS)}")
     if story.get("character", "serious") not in looks.CHARACTERS:
         out.append(f"character: one of {', '.join(looks.CHARACTERS)}")
+    if story.get("audience"):
+        try:
+            people.shares(story["audience"])
+        except ValueError as e:
+            out.append(str(e))
+    if story.get("look", "") not in ("", "paper"):
+        out.append("look: paper, or left out")
     marks = 0
     for n, s in enumerate(story["scenes"], 1):
         at = f"scene {n}: "
@@ -56,6 +77,17 @@ def wrong(story):
             continue
         marks += say.count("[climax]")
         out += [at + f"'{m}' in say: only [beat] and [climax]" for m in re.findall(r"\[[^\]]*\]", say) if m not in ("[beat]", "[climax]")]
+        if not isinstance(s.get("weather", []), list) or any(k not in weather.KINDS for k in s.get("weather", [])) or len(s.get("weather", [])) > 6:
+            out.append(at + f"weather: a list of at most 6 of {', '.join(weather.KINDS)}")
+        for k in ("exit", "enter"):
+            if fades.parts(s.get(k)):
+                out += [at + fades.wrong(s[k])] if fades.wrong(s[k]) else []
+            elif k in s and stagehands.wrong(k, s[k]):
+                out.append(at + stagehands.wrong(k, s[k]))
+        after = story["scenes"][n] if n < len(story["scenes"]) else None
+        if stagehands.act(s.get("exit")) == "origami" and isinstance(after, dict) and s["exit"][8:] in stagehands.origami.FOLDS:
+            out += [at + e for e in [landing.wrong(s["exit"][8:], after)] if e]
+        out += [at + e for e in places.wrong(s)]
         if s.get("camera", "out") not in ("out", "in"):
             out.append(at + "camera is 'out' or 'in'")
         c = s.get("caption", [])
@@ -68,6 +100,10 @@ def wrong(story):
                 out.append(at + f"{k} is a number from 0 to 1")
     if marks != 1:
         out.append(f"[climax] must be in the narration exactly once, in the last third; it is there {marks} times")
+    elif not out and len(story["scenes"]) > 3:           # (a few scenes, as in the library, have no course)
+        t = timeline.layout(story)
+        if not PEAK <= t["peak"] / t["total"] <= .95:
+            out.append(f"[climax] is at {100 * t['peak'] / t['total']:.0f} % of the film: it must be in the last third, and not at the very end")
     return out
 
 

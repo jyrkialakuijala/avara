@@ -74,11 +74,14 @@ This is the way it went.
 
 1. **A story is written.** A language model turns the list into speech: short sentences, a picture for each idea, a pause where a thought turns, and a
    mood that rises and falls. This is [`ai-11-problems-story.json`](examples/ai-11-problems/ai-11-problems-story.json), and it is the only step where an AI writes. For this film it was Claude.
-2. **A voice reads it.** Kokoro speaks the sentences. Now it is known [when every word comes](examples/ai-11-problems/ai-11-problems-narration.srt), to the hundredth of a second.
+   (The pictures here were made from [the same story with its creator's own colors](films/ai-11-problems/story.json).)
+2. **A voice reads it.** Kokoro speaks the sentences. Now it is known [when every passage between two pauses begins and ends](examples/ai-11-problems/ai-11-problems-timeline.json);
+   when a word comes inside of it is estimated from its place in the text.
 3. **The lights are followed.** avara goes through the moving pictures before any film exists, and notes where each light appears, how it moves, and
    when the camera travels.
 4. **The music is played.** The lights become notes, the zooms become glissandi, the pauses become solos, and all of it makes room for the voice.
-5. **It is judged.** Is the voice clear above the music, is anything too loud, do the words on the screen fit? If not, avara says so.
+5. **It is judged.** Is the voice clear above the music, is the music loudest at the great moment, do the words on the screen fit, at five moments of every scene? If not, avara
+   says so. It is a check of samples, not a promise: do look and listen.
 6. **The film is drawn**, frame by frame, and joined with its sound and subtitles.
 
 > *Source:* "Updating a model with new knowledge after deployment without overwriting what it already knows [...] is still difficult at scale."

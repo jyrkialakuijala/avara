@@ -6,3 +6,9 @@ films/*/*.mp4
 # clips to listen to, A against B
 films/*/listen/
 engine/built*/
+# the photographs of a film may be private
+films/*/photos/
+# sheets for looking at
+films/.look/
+# the lenses review: kept out of future review snapshots
+LensesReview.md

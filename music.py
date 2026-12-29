@@ -1,16 +1,18 @@
 """Ambient music for a film, by pajupilli's ambient synthesizer, from what the story feels and what moves in the picture.
 
-  python3 music.py films/NAME [measure] [guide] [lights] [zooms] [solos] [render] [mix]      these steps; without any: all seven
+  python3 music.py films/NAME [measure] [guide] [lights] [zooms] [solos] [strikes] [render] [mix]      these steps; without any: all eight
 
   measure   what moves in the picture, and where: work/moves.npz       (as picture_guidance.py of alasin-slide-deck)
   guide     work/guidance.txt, in the language of pajupilli/ambient/GUIDANCE.md
   lights    work/lights.txt: the lights of the picture as notes, each color its own instrument (lights.py)
+  strikes   work/strikes.txt: what is struck in the pictures (ticks.py): wood blocks, agogo, cowbell, claves ..., all played by pajupilli
   zooms     work/zooms.f32: what the music does while the camera zooms (zooms.py)
   solos     work/solos.txt: a phrase of one player in the longer pauses of the speaker (solos.py)
   render    work/music.wav, by a copy of the synthesizer (engine/build.sh) whose players keep out of the speaker's way in time and frequency
             and play the lights, the solos and the zooms; without that copy, by pajupilli's own, without these; the level follows the energy some dB more than the synthesizer's own
   mix       work/mix.wav: the music is a little lower, by a slow hand, while somebody speaks
 """
+import hashlib
 import json
 import os
 import re
@@ -21,9 +23,12 @@ import wave
 
 import numpy as np
 
+import elements
 import film as films
+import heard
 import lights
 import solos
+import ticks
 import zooms
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -39,7 +44,9 @@ EARLY = .8                           # s before somebody speaks the players beco
 RIDE, RIDE_SECS = 3.0, .9            # dB, s: a slow hand on the fader
 SQUEEZE, REACH, DEEP = 2.5, .40, 30.0  # dB, s, dB: a small compressor, never more than SQUEEZE; it looks ahead as engine/speech.mjs does
 CALM = .55                           # while somebody speaks, so much of the energy, the brightness, the new notes and the grains is left out
+LEAN, GRAINY = .8, .35               # octaves, 0 .. 1: how far the number and the length of what is seen lead (elements.py)
 SPAN = 6.0                           # dB between the soloist alone and everybody, on top of the synthesizer's own 9
+STRUCK, PLAYED = -4.0, -27.0          # dB: a full strike beside the loudness of the speech (over 0.05 s; where the voice sounds the engine takes up to 8 dB more), and how the engine plays it
 BELOW = 12.0                         # the music is so many dB (loudness units) below the speech, before the compressor
 
 
@@ -68,10 +75,11 @@ def measure(folder, work):
         x = np.frombuffer(s.get_data(), np.uint8).reshape(SIZE[1], -1, 4)[:, :SIZE[0]]
         return np.abs(sum(x[..., k] * np.float32(w / 255) for k, w in enumerate((.0722, .7152, .2126))) - np.float32(ink))
     times = np.arange(0, film.total - FRAME, STEP)
-    rows = []
+    rows, seen = [], []
     told = begun = time.time()
     for n, t in enumerate(times):
         a, b = light(t, t), light(t + FRAME, t)              # the camera stands still, so that a zoom is not taken for moving lights
+        seen.append(elements.count(a))
         b = b / max(.5, min(2, float((a * b).sum() / max(1e-9, (a * a).sum()))))
         top, change = np.maximum(a, b), np.abs(b - a)
         quick = ramp(change / np.maximum(.1, top), *QUICK)
@@ -81,7 +89,7 @@ def measure(folder, work):
         if time.time() - told > 60 or n + 1 == len(times):
             told = time.time()
             print(f"measured {n + 1}/{len(times)}, {told - begun:.0f} s used, about {(told - begun) / (n + 1) * (len(times) - n - 1):.0f} s left", flush=True)
-    np.savez(os.path.join(work, "moves.npz"), times=times, rows=np.array(rows).T)
+    np.savez(os.path.join(work, "moves.npz"), times=times, rows=np.array(rows).T, elements=np.array(seen).T)
 
 
 def guide(folder, work):
@@ -118,8 +126,13 @@ def guide(folder, work):
         alone[(times > a) & (times < b - .2)] = 1
     alone = smooth(alone, STEP, .3)
     great = np.where(times < peak, ramp(times, peak - BUILD, peak), 1 - ramp(times, peak, peak + FALL)) ** 1.5
+    # many things: the ensemble; very few: a solo; short and small ones: grains
+    kept = elements.read(folder)
+    crowd, small = (2 * x - 1 for x in kept[1:]) if kept else (np.zeros_like(times),) * 2                 # -1 .. 1
+    alone *= 1 - .6 * np.maximum(crowd, 0)
     begun = ramp(times, 3, 14)       # the soloist alone at the start
     lively = sparks + camera + .6 * drift + .25 * calm
+    lively = lively * 2 ** (LEAN * crowd) + .25 * np.maximum(crowd, 0)
     energy = begun * lively * (.25 + .75 * feel["energy"]) * (1 - CALM * speaks) * (1 - .3 * alone) * .8
     after = times > peak
     energy = np.clip(np.maximum(energy, .92 * great), .02, .66 + .26 * great)      # only the culmination has everybody
@@ -129,7 +142,7 @@ def guide(folder, work):
     lines = dict(tension=tension,
                  brightness=np.maximum(np.clip(feel["brightness"] * (.6 + .6 * sparks + .3 * camera) * (1 - CALM * speaks), 0, .8), .92 * great),
                  electronic=np.clip(.12 + .25 * feel["tension"] * (1 - great), 0, .4),
-                 grains=np.clip(sparks * (1 - 1.3 * CALM * speaks) * (1 - .5 * alone) * (1 - great) + .3 * great, 0, 1),
+                 grains=np.clip((sparks * 2 ** (LEAN * small) + GRAINY * np.maximum(small, 0)) * (1 - 1.3 * CALM * speaks) * (1 - .5 * alone) * (1 - great) + .3 * great, 0, 1),
                  motion=np.maximum(.05 + (.8 * camera + .3 * sparks * feel["energy"]) * (1 - CALM * speaks), .9 * great),
                  solo=1 - energy)
     light = np.array(cells) + 1e-7
@@ -156,6 +169,18 @@ def guide(folder, work):
     print(f"guidance: {len(cues)} cues, one every {every:.2f} s, culmination at {peak:.1f} s")
 
 
+def stale():
+    """Was engine/built made from other sources than those in engine/? (build.sh writes the stamp)"""
+    here, stamp = os.path.join(HERE, "engine"), OURS + "stamp"
+    now = hashlib.sha256(b"".join(open(os.path.join(here, n), "rb").read() for n in ("patch.py", "percussion.py", "speech.mjs", "onsets.mjs", "instruments.mjs", "strikes.mjs"))).hexdigest()
+    return not os.path.exists(stamp) or open(stamp).read().strip() != now
+
+
+def samples(path):
+    with wave.open(path) as f:
+        return f.getparams(), np.frombuffer(f.readframes(f.getnframes()), "<i2").reshape(-1, f.getnchannels()) / 32768
+
+
 def render(folder, work, story):
     raw, text = os.path.join(work, "music-raw.wav"), os.path.join(work, "guidance.txt")
     if not os.path.exists(OURS + "check.mjs"):
@@ -163,14 +188,33 @@ def render(folder, work, story):
         if made.returncode:
             print("WARNING: no room for the speaker and no notes for the lights and solos, engine/build.sh failed:", (made.stdout + made.stderr)[-400:], flush=True)
     ours, more = os.path.exists(OURS + "check.mjs"), []
+    if ours and stale():                                     # (not built again by itself: other films may be using it now)
+        print("WARNING: engine/built is older than its sources in engine/: run engine/build.sh", flush=True)
     if ours:
-        notes = [x for n in ("lights.txt", "solos.txt") if os.path.exists(os.path.join(work, n)) for x in open(os.path.join(work, n))]
+        climbs = "levels.py" in open(OURS + "speech.mjs").read()      # (an engine built before there were levels does not know their rows)
+        if not climbs and os.path.exists(os.path.join(work, "levels.txt")):
+            print("WARNING: engine/built does not know levels yet, they stay silent: run engine/build.sh", flush=True)
+        notes = [x for n in ("lights.txt", "solos.txt", "strike-notes.txt", *["levels.txt"] * climbs) if os.path.exists(os.path.join(work, n)) for x in open(os.path.join(work, n))]
         open(os.path.join(work, "notes.txt"), "w").writelines(sorted(notes, key=lambda x: float(x.split()[0])))
         more = [f"-{k}={os.path.join(work, n)}" for k, n in (("speech", "narration.wav"), ("lights", "notes.txt"), ("zooms", "zooms.f32")) if os.path.exists(os.path.join(work, n))]
-    done = subprocess.run(["node", (OURS if ours else AMBIENT) + "check.mjs", *more, f"-guide={text}", f"-wav={raw}", f"-seed={story.get('seed', 1)}", f"-soloist={story.get('soloist', 1)}"],
-                          capture_output=True, text=True)
-    if done.returncode or not os.path.exists(raw):
-        raise SystemExit("pajupilli ambient: " + next((x for x in done.stderr.splitlines() if x.startswith("Error:")), done.stderr[-600:]))
+    call = ["node", (OURS if ours else AMBIENT) + "check.mjs", *more, f"-guide={text}", f"-seed={story.get('seed', 1)}", f"-soloist={story.get('soloist', 1)}"]
+    runs, score, both = [(raw, [])], os.path.join(work, "strikes.txt"), os.path.join(work, "music-raw-struck.wav")
+    if ours and os.path.exists(score):
+        runs.append((both, [f"-strikes={score}"]))           # the same music with the strikes, at the same time: what is more in it are the strikes in their room
+    jobs = [subprocess.Popen([*call, *also, f"-wav={path}"], stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True) for path, also in runs]
+    said = [job.communicate()[1] for job in jobs]
+    for job, err, (path, _) in zip(jobs, said, runs):
+        if job.returncode or not os.path.exists(path):
+            raise SystemExit("pajupilli ambient: " + next((x for x in err.splitlines() if x.startswith("Error:")), err[-600:]))
+    struck = os.path.join(work, "strikes.wav")
+    if len(runs) > 1:
+        (kind, a), (_, b) = samples(raw), samples(both)
+        with wave.open(struck, "wb") as f:
+            f.setparams(kind)
+            f.writeframes(np.clip(np.round((b - a) * 32768), -32768, 32767).astype("<i2").tobytes())
+        os.remove(both)
+    elif os.path.exists(struck):
+        os.remove(struck)
     cues = [(float(m[1]), 1 - float(m[2])) for m in re.finditer(r"^([\d.]+) .*\bsolo=([\d.]+)", open(text).read(), re.M)]
     with wave.open(raw) as f:
         shape = f.getparams()
@@ -178,7 +222,7 @@ def render(folder, work, story):
     t = np.arange(0, len(x) / shape.framerate + .01, .01)
     gain = smooth(SPAN * (np.interp(t, *zip(*cues)) - 1), .01, .5)
     x = x * 10 ** (np.interp(np.arange(len(x)) / shape.framerate, t, gain) / 20)[:, None]
-    x *= .89 / np.abs(x).max()
+    x *= .89 / max(np.abs(x).max(), 1e-9)                    # (silence stays silence)
     with wave.open(os.path.join(work, "music.wav"), "wb") as f:
         f.setparams(shape)
         f.writeframes(np.round(x * 32767).astype("<i2").tobytes())
@@ -194,11 +238,8 @@ def ride(speech, music, path):
     """The players make the room (engine/patch.py). Here is only the rest: a slow hand on the fader, RIDE dB lower while somebody speaks, there and
     back in about RIDE_SECS s, which does not follow the gaps between words; and a compressor of at most SQUEEZE dB, keyed by the voice's level
     after a grayscale dilation into the past with a parabola (DEEP dB at REACH s)."""
-    def read(p):
-        with wave.open(p) as f:
-            return f.getparams(), np.frombuffer(f.readframes(f.getnframes()), "<i2").reshape(-1, f.getnchannels()) / 32768
-    shape, voice = read(speech)
-    kind, x = read(music)
+    shape, voice = samples(speech)
+    kind, x = samples(music)
     n = shape.framerate // 100
     level = np.sqrt(np.add.reduceat((voice ** 2).mean(1), np.arange(0, len(voice), n)) / n)
     k = round(RIDE_SECS * 100)
@@ -225,25 +266,39 @@ def mix(folder, work):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(work, "narration.wav"), "-ar", "48000", "-ac", "2", speech], check=True)
     gain = loudness(speech) - BELOW - loudness(music)
     # the chain of SPATIAL_VIDEO_AMBIENCE.md; then the whole at -16 LUFS, with one gain and no peak above -1.5 dB
+    struck = os.path.join(work, "strikes.wav")               # they belong to what is seen: their level does not follow the music's, which is far down in a calm film
+    also = ["-i", struck] if os.path.exists(struck) else []
     chain = (f"[1]volume={gain}dB,equalizer=f=1800:t=o:w=2.5:g=-6[quiet];"
-             "[0][quiet]amix=inputs=2:normalize=0:duration=longest[mix]")
+             + (f"[2]volume={loudness(speech) + STRUCK - PLAYED}dB[struck];[0][quiet][struck]amix=inputs=3" if also else "[0][quiet]amix=inputs=2")
+             + ":normalize=0:duration=longest[mix]")
     part, lead = out + ".part.wav", os.path.join(work, "music-ridden.wav")
     ride(speech, music, lead)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", speech, "-i", lead, "-filter_complex", chain, "-map", "[mix]", "-c:a", "pcm_f32le", part], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", speech, "-i", lead, *also, "-filter_complex", chain, "-map", "[mix]", "-c:a", "pcm_f32le", part], check=True)
     up = -16 - loudness(part)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", part, "-af", f"volume={up}dB,alimiter=limit=0.84:level=false:latency=true", "-c:a", "pcm_s16le", "-ar", "48000", out], check=True)
     os.remove(part)
     print(f"mix: music {gain:+.1f} dB, all {up:+.1f} dB, loudness {loudness(out):.1f} LUFS")
 
 
+def begin(folder, work):
+    """The pictures that show the sound hear only the voice now: the music does not exist yet"""
+    heard.write(folder, music=False)
+    measure(folder, work)
+
+
+def finish(folder, work):
+    mix(folder, work)
+    heard.write(folder)                                      # now the pictures can show all of it
+
+
 def main():
-    folder, steps = sys.argv[1], sys.argv[2:] or ["measure", "guide", "lights", "zooms", "solos", "render", "mix"]
-    if set(steps) - {"measure", "guide", "lights", "zooms", "solos", "render", "mix"}:
+    folder, steps = sys.argv[1], sys.argv[2:] or ["measure", "guide", "lights", "zooms", "solos", "strikes", "render", "mix"]
+    if set(steps) - {"measure", "guide", "lights", "zooms", "solos", "strikes", "render", "mix"}:
         raise SystemExit(__doc__)
     work = os.path.join(folder, "work")
     story = json.load(open(os.path.join(folder, "story.json"), encoding="utf-8"))
     for s in steps:
-        dict(measure=lambda: measure(folder, work), guide=lambda: guide(folder, work), lights=lambda: lights.write(folder), zooms=lambda: zooms.write(folder), solos=lambda: solos.write(folder), render=lambda: render(folder, work, story), mix=lambda: mix(folder, work))[s]()
+        dict(measure=lambda: begin(folder, work), guide=lambda: guide(folder, work), lights=lambda: lights.write(folder), zooms=lambda: zooms.write(folder), solos=lambda: solos.write(folder), strikes=lambda: ticks.write(folder), render=lambda: render(folder, work, story), mix=lambda: finish(folder, work))[s]()
 
 
 if __name__ == "__main__":

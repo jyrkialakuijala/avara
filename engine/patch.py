@@ -1,8 +1,8 @@
-"""Adds two things to a copy of pajupilli's ambient engine: room for a speaker (speech.mjs), and notes for the lights of a film (../lights.py).
+"""Adds to a copy of pajupilli's ambient engine: room for a speaker (speech.mjs), notes for the lights of a film (../lights.py), its zooms, and the strikes of its pictures (../ticks.py).
 
   python3 patch.py FOLDER      with engine.cc and check.mjs. Every place must be there exactly once, else nothing is changed.
 """
-import os, sys
+import os, re, sys
 folder = sys.argv[1]
 def ed(name, pairs):
     path = os.path.join(folder, name); s = open(path).read()
@@ -76,18 +76,64 @@ LIGHTS = '''  // The lights of a film (avara/lights.py): each a note, its instru
     for (const Tone& o : gTones) if (o.who == kMarimba || o.who == kVibraphone) litRef += strength(o), ++n;
     litRef = n ? litRef / n : 0.05;
   }
+  // The levels of a picture (avara/levels.py), in the same rows, with -(number of the run) as the last: the chord that sounds when a run begins, moved by
+  // so many semitones (1/12 octave, whatever the scale). The length is then the number of the note in the chord. The harmony stays until the run is over.
+  struct Rung { int id = 0, classes = 0; double until = -1, chord[3] = {}, shift = 0, gain = 1; } rung;
+  bool stepping() const { return plan.at < rung.until; }
+  double rungHz(int note) const { return 220 * std::exp2(rung.chord[note % rung.classes] + note / rung.classes + rung.shift / 12); }
+  void rungBegin(size_t at) {
+    rung.id = int(-lit[at + 7]), rung.shift = 0;
+    for (size_t i = at; i < lit.size(); i += 8) if (int(-lit[i + 7]) == rung.id) rung.until = lit[i] + 1.0;
+    double have[3] = {};
+    rung.classes = chordNow(have, 3);
+    for (double o : {0.0, 0.58496, 0.32193}) {  // (too few that sound: the just triad fills it)
+      bool near = false;
+      for (int i = 0; i < rung.classes; ++i) near = near || cyclic(have[0] + o - have[i]) < 0.12;
+      if (!near && rung.classes < 3) have[rung.classes++] = have[0] + o;
+    }
+    for (int i = 0; i < rung.classes; ++i) rung.chord[i] = have[0] + (have[i] - have[0] - std::floor(have[i] - have[0]));  // (over the root, from low to high)
+    std::sort(rung.chord, rung.chord + rung.classes);
+  }
+  void rungNote(const float* e) {
+    const bool wedge = e[6] >= 100;  // (avara/width.py: a voice so many semitones from the chord's root between 392 and 784 Hz, or with 200 and more an octave lower, 300 and more half an octave; the chord itself stays, and the lights with it)
+    if (!wedge) rung.shift = e[2];
+    double hz = rungHz(wedge ? 0 : std::clamp(int(e[6]), 0, 11));
+    if (wedge) hz *= std::exp2(std::ceil(std::log2((e[6] >= 300 ? 277 : e[6] >= 200 ? 196 : 392) / hz)) + e[2] / 12);
+    const double lasts = wedge ? std::fmod(double(e[6]), 100.0) : 0;  // (s; 0: it rings out)
+    double away = 9;
+    const Tone* t = toneFor(std::clamp(int(e[1]), 0, int(kPlayers) - 1), hz, false, &away);
+    if (wedge && int(e[1]) == kFluteTone && away > 0.5) t = toneFor(kPiccolo, hz, false, &away);  // (the flutes' family goes on)
+    if (!t || away > 0.5) t = toneFor(hz < 300 ? kHarp : kCelesta, hz, false, &away);
+    if (!t || away > 0.8) return;
+    if (litRef <= 0) litLoud();
+    for (Strike& q : strikes) {
+      if (q.tone) continue;
+      q = Strike(), q.tone = t, q.ratio = hz / t->hz * (t->fs / kFs), q.own = float(kStrikeGain), q.shade = e[5], q.dull = 1;
+      if (lasts > 0.05) q.left = int(lasts * kFs), q.come = float(1 - std::exp(-1 / (0.006 * kFs))), q.env = 0, q.hz = hz;
+      const double even = std::clamp(litRef / (strength(*t) + 0.1 * litRef), 0.2, 4.0), side = 0.9 * (2 * e[3] - 1);
+      const double lean = 0.8 * e[4] * even * std::min(1.0, std::pow(700 / hz, 0.35)) * std::pow(10.0, -9 * speaker.busy(hz, plan.at, 0.3) / 20);
+      q.l = float(lean * std::sqrt(0.5 * (1 - side))), q.r = float(lean * std::sqrt(0.5 * (1 + side)));
+      break;
+    }
+  }
   bool lights() const { return litAt < lit.size() && lit[litAt] < plan.at + 3; }  // (then the players' own figures rest)
   void shineNotes() {
     for (; litAt < lit.size() && lit[litAt] <= plan.at; litAt += 8) {
       if (speaker.burst(plan.at) && lit[litAt + 7] <= 0) return;  // (after the consonant: at most 0.09 s late)
       const float* e = &lit[litAt];
+      if (e[7] < 0) {
+        if (int(-e[7]) != rung.id) rungBegin(litAt);
+        if (plan.at - e[0] <= 0.25) rungNote(e);
+        continue;
+      }
       const int who = std::clamp(int(e[1]), 0, int(kPlayers) - 1);
       if (plan.at - e[0] > 0.25 || !gPlays[who]) continue;
       const bool exact = e[2] < 0;  // (a moving light: this very step of the scale)
       const double wish = std::fabs(e[2]);
       double hz = wish, least = 1e9;
       auto offer = [&](double f) { const double c = std::fabs(std::log2(f / wish)) + 0.8 * speaker.clash(f, plan.at, 1.0); if (c < least) least = c, hz = f; };
-      if (!exact && progression().n) { const int near = int(std::lround(stepsNow * std::log2(wish / anchor))), far = int(std::ceil(0.75 * stepsNow)); for (int d = -far; d <= far; ++d) if (toneOf(near + d)) offer(hertz(near + d)); }
+      if (!exact && stepping()) { for (int i = 0; i < rung.classes; ++i) for (int o = -2; o <= 3; ++o) offer(rungHz(i) * std::exp2(o)); }  // (the lights go with it)
+      else if (!exact && progression().n) { const int near = int(std::lround(stepsNow * std::log2(wish / anchor))), far = int(std::ceil(0.75 * stepsNow)); for (int d = -far; d <= far; ++d) if (toneOf(near + d)) offer(hertz(near + d)); }
       if (least > 1e8) hz = onScale(wish);
       double away = 9;
       const Tone* t = toneFor(who, hz, e[5] + lightsShift() > 0.5, &away);
@@ -151,9 +197,10 @@ ZOOMS = '''  // The zooms of a film's camera (avara/zooms.py), a row of 8 each 0
   double lightsShift() const { const float* r = zoomRow(); return r ? r[7] : 0; }
   void zoomOthers(float* dry, float* wet, int n) {  // (what has been played so far in this block: pads, soloists, strings)
     const float* r = zoomRow();
+    rung.gain += ((stepping() ? 0.56 : 1.0) - rung.gain) * kDt / 0.4;  // (-5 dB: they stay in the chord that the levels only come to in the end)
     if (!r) return;
     const double was = zoom.gain, wasDark = zoom.dark;
-    zoom.gain += (r[5] - zoom.gain) * kDt / 0.05, zoom.dark += (r[6] - zoom.dark) * kDt / 0.05;
+    zoom.gain += (r[5] * rung.gain - zoom.gain) * kDt / 0.05, zoom.dark += (r[6] - zoom.dark) * kDt / 0.05;
     if (std::fabs(zoom.gain - 1) + std::fabs(was - 1) + std::fabs(zoom.dark) + std::fabs(wasDark) < 1e-4) return;
     auto change = [&](float* y, float& low) {  // (darker: less of what is above about 700 Hz; brighter: a little more)
       for (int s = 0; s < n; ++s) {
@@ -167,18 +214,22 @@ ZOOMS = '''  // The zooms of a film's camera (avara/zooms.py), a row of 8 each 0
   }
   float zoomLow[4 + Screen::kSources] = {};
   static double window(double x) { return x <= 0 || x >= Zoom::kOctaves ? 0 : std::pow(std::sin(M_PI * x / Zoom::kOctaves), 2) * std::exp2(-0.2 * (x - 0.5 * Zoom::kOctaves)); }  // (amplitude; it stands still)
-  void zoomBegin(int id) {  // the chord as it sounds now, each note in its octaves
-    zoom.id = id, zoom.done = -1, zoom.classes = 0;
+  int chordNow(double* have, int most) {  // the chord as it sounds now, the root first: octaves over kLow, 0 .. 1
     Note all[kVoices + 1];
     const int m = sounding(all);
-    double have[Zoom::kClasses] = {};
+    int n = 0;
     auto add = [&](double hz) {
       const double c = std::log2(hz / Zoom::kLow) - std::floor(std::log2(hz / Zoom::kLow));
-      for (int i = 0; i < zoom.classes; ++i) if (cyclic(c - have[i]) < 0.07) return;
-      if (zoom.classes < Zoom::kChord) have[zoom.classes++] = c;
+      for (int i = 0; i < n; ++i) if (cyclic(c - have[i]) < 0.07) return;
+      if (n < most) have[n++] = c;
     };
     if (ground() > 0) add(ground());
     for (int i = 0; i < m; ++i) if (!progression().n || toneOf(int(std::lround(stepsNow * std::log2(all[i].hz / anchor))))) add(all[i].hz);
+    return n;
+  }
+  void zoomBegin(int id) {  // (each note of the chord in its octaves)
+    double have[Zoom::kClasses] = {};
+    zoom.id = id, zoom.done = -1, zoom.classes = chordNow(have, Zoom::kChord);
     // Where it lands. In: near, simple, consonant: each note goes to the nearest one of the just triad over the root. Out: far, with more to see:
     // two more lines come out of those there are, and they spread to the 9th, the 11th, the 7th.
     const bool out = zoomWay(id) > 0;
@@ -263,9 +314,52 @@ ZOOMS = '''  // The zooms of a film's camera (avara/zooms.py), a row of 8 each 0
     }
   }
 '''
+STRIKES = '''  // The strikes of a film's pictures (avara/ticks.py, strikes.mjs): pajupilli's percussion as it was recorded, each at its very sample. Rows of 6: time,
+  // where its take begins and how long it is, Hz (0: without a pitch), loudness, side. One with a pitch goes to the note of the chord nearest to it.
+  std::vector<int16_t> takes;
+  std::vector<double> percRows;
+  size_t percAt = 0;
+  struct Struck { const int16_t* x = nullptr; int len = 0, wait = 0; double at = 0, ratio = 1; float l = 0, r = 0; } percHits[48];
+  static constexpr double kTune = 0.13;  // (octaves: a bell may be made for this chord, but it stays that bell)
+  double intoChord(double hz) {
+    if (hz <= 0 || !progression().n) return 1;
+    const int near = int(std::lround(stepsNow * std::log2(hz / anchor))), far = int(std::ceil(kTune * stepsNow));
+    double least = kTune, best = 1;
+    for (int d = -far; d <= far; ++d) if (toneOf(near + d)) { const double o = std::log2(hertz(near + d) / hz); if (std::fabs(o) < least) least = std::fabs(o), best = std::exp2(o); }
+    return best;
+  }
+  void percussion(float* dry, float* wet, int n) {
+    if (percRows.empty() || !playing || solo) return;
+    if (litRef <= 0) litLoud();
+    for (; percAt < percRows.size() && percRows[percAt] < plan.at - kDt + n / kFs; percAt += 6) {
+      const double* e = &percRows[percAt];
+      if (plan.at - kDt - e[0] > 0.02) continue;  // (this block began at plan.at - kDt)
+      const double from = e[1], len = e[2];
+      if (from < 0 || len < 4 || from + len > double(takes.size())) continue;
+      for (Struck& h : percHits) {
+        if (h.x) continue;
+        const double hz = e[3] > 0 ? e[3] : 900, side = 0.8 * (2 * e[5] - 1), lean = 0.8 * litRef * e[4] * std::pow(10.0, -8 * speaker.busy(hz, plan.at, 0.25) / 20) / 32768;
+        h = Struck(), h.x = &takes[size_t(from)], h.len = int(len) - 1, h.ratio = intoChord(e[3]), h.wait = std::clamp(int(std::lround((e[0] - plan.at + kDt) * kFs)), 0, n - 1);
+        h.l = float(lean * std::sqrt(0.5 * (1 - side))), h.r = float(lean * std::sqrt(0.5 * (1 + side)));
+        break;
+      }
+    }
+    for (Struck& h : percHits) {
+      if (!h.x) continue;
+      for (int s = h.wait; s < n; ++s) {
+        const int k = int(h.at);
+        if (k >= h.len) { h.x = nullptr; break; }
+        const float f = float(h.at - k), y = h.x[k] + f * (h.x[k + 1] - h.x[k]);
+        dry[s] += h.l * y, dry[kBlock + s] += h.r * y, wet[s] += 0.5f * h.l * y, wet[kBlock + s] += 0.5f * h.r * y;
+        h.at += h.ratio;
+      }
+      h.wait = 0;
+    }
+  }
+'''
 engine = [
 ("int node = -1; float direct = 0, own = 0; };", "int node = -1; float direct = 0, own = 0, dull = 0, env = 1, come = 0; int left = 0; double hz = 0, give = 0, shade = 0; };"),
-("  Strike strikes[96];\n", "  Strike strikes[96];\n" + LIGHTS + ZOOMS),
+("  Strike strikes[96];\n", "  Strike strikes[96];\n" + LIGHTS + ZOOMS + STRIKES),
 ("        if ((m.wait -= kDt) > 0) continue;\n        if (featureLeft < 0) {", "        if ((m.wait -= kDt) > 0) continue;\n        if (lights()) { m.wait = 0.5; continue; }\n        if (featureLeft < 0) {"),
 ("    drums(amount, slow), quicken(),", "    if (playing && !solo && !landed()) shineNotes();\n    drums(amount, slow), quicken(),"),
 ("      const double end = q.tone->len - 1;\n      for (int s = 0; s < n; ++s) {\n        const int k = int(q.at);\n        q.lp", "      const double end = q.tone->len - 1;\n      if (q.dull > 0) q.dull = float(1 - std::exp(-2 * M_PI * std::min(18000.0, 1100 * std::exp2(4.2 * std::clamp(q.shade + lightsShift(), 0.0, 1.0))) / kFs));  // (1100 .. 18000 Hz: warm .. hard)\n      const float room1 = q.come > 0 ? float(speaker.yield(q.give, speaker.on() ? speaker.tone(q.hz, plan.at + Speaker::kAhead) : 0, 6)) : 1;  // (a held note gives way like the others)\n      for (int s = 0; s < n; ++s) {\n        const int k = int(q.at);\n        q.lp"),
@@ -323,15 +417,26 @@ engine = [
 ("      for (int s = 0; s < n; ++s) { const float x = kFluteGain * one[s]; dry[s] += 0.85f", "      const float yes = kFluteGain * float(speaker.yield(giveFlute, speaker.on() ? speaker.tone(flute.note.hz, plan.at + Speaker::kAhead) : 0, 6));\n      for (int s = 0; s < n; ++s) { const float x = yes * one[s]; dry[s] += 0.85f"),
 ("      for (int s = 0; s < n; ++s) { const float x = one[s]; dry[s] += 0.62f", "      const float yes = float(speaker.yield(giveBass, speaker.on() ? speaker.tone(bass.note.hz, plan.at + Speaker::kAhead) : 0, 6));\n      for (int s = 0; s < n; ++s) { const float x = yes * one[s]; dry[s] += 0.62f"),
 ("      const float g = float(kCelloGain * (1 - 0.6 * wired()));", "      const float g = float(kCelloGain * (1 - 0.6 * wired()) * speaker.yield(giveCello, speaker.on() ? speaker.tone(cello.note.hz, plan.at + Speaker::kAhead) : 0, 6));"),
-("(chordLeft -= kDt) < 0) nextChord();", "(chordLeft -= kDt) < 0 && !zooming()) nextChord();"),
-("    section(dry, wet, n), synths(dry, wet, n), cloud(dry, wet, n);\n    strike(dry, wet, n);", "    section(dry, wet, n), synths(dry, wet, n), zoomOthers(dry, wet, n), cloud(dry, wet, n);\n    zooms(dry, wet, n), strike(dry, wet, n);"),
-("API float* am_plan()", "API float* am_zooms(int rows) { Engine& e = *gE; e.zoom.rows = std::clamp(rows, 0, 1100000), e.zoom.id = 0, e.zoom.table.assign(size_t(e.zoom.rows) * Engine::Zoom::kRow, 0.0f); return e.zoom.table.data(); }  // (the camera's zooms)\nAPI float* am_speech(int rows) { gE->speaker.rows = std::clamp(rows, 0, 1100000), gE->speaker.table.assign(size_t(gE->speaker.rows) * Speaker::kRow, 0.0f); return gE->speaker.table.data(); }  // (room for a speaker: rows of 33, speech.mjs; 0: none)\nAPI float* am_lights(int n) { gE->litAt = 0, gE->lit.assign(size_t(std::clamp(n, 0, 100000)) * 8, 0.0f); return gE->lit.data(); }  // (notes for the lights of a film, in the order of time)\nAPI float* am_plan()"),
+("(chordLeft -= kDt) < 0) nextChord();", "(chordLeft -= kDt) < 0 && !zooming() && !stepping()) nextChord();"),
+("    section(dry, wet, n), synths(dry, wet, n), cloud(dry, wet, n);\n    strike(dry, wet, n);", "    section(dry, wet, n), synths(dry, wet, n), zoomOthers(dry, wet, n), cloud(dry, wet, n);\n    zooms(dry, wet, n), strike(dry, wet, n), percussion(dry, wet, n);"),
+("API float* am_plan()", "API float* am_zooms(int rows) { Engine& e = *gE; e.zoom.rows = std::clamp(rows, 0, 1100000), e.zoom.id = 0, e.zoom.table.assign(size_t(e.zoom.rows) * Engine::Zoom::kRow, 0.0f); return e.zoom.table.data(); }  // (the camera's zooms)\nAPI int16_t* am_takes(int n) { gE->takes.assign(size_t(std::clamp(n, 0, 40000000)), 0); return gE->takes.data(); }  // (the percussion, recorded)\nAPI double* am_strikes(int n) { gE->percAt = 0, gE->percRows.assign(size_t(std::clamp(n, 0, 100000)) * 6, 0.0); return gE->percRows.data(); }  // (its strikes, in the order of time)\nAPI float* am_speech(int rows) { gE->speaker.rows = std::clamp(rows, 0, 1100000), gE->speaker.table.assign(size_t(gE->speaker.rows) * Speaker::kRow, 0.0f); return gE->speaker.table.data(); }  // (room for a speaker: rows of 33, speech.mjs; 0: none)\nAPI float* am_lights(int n) { gE->litAt = 0, gE->rung = Engine::Rung(), gE->lit.assign(size_t(std::clamp(n, 0, 100000)) * 8, 0.0f); return gE->lit.data(); }  // (notes for the lights of a film, in the order of time)\nAPI float* am_plan()"),
 ]
 check = [
-('import { readGuide, guideTables, guideLine, giveGuide } from "./guide.mjs";', 'import { readGuide, guideTables, guideLine, giveGuide } from "./guide.mjs";\nimport { readWav, listen, giveSpeech, giveLights, giveZooms } from "./speech.mjs";'),
-("-guide=FILE lets the guidance (GUIDANCE.md) in it lead, to its end.", "-guide=FILE lets the guidance (GUIDANCE.md) in it lead, to its end;\n// -speech=FILE.wav makes room for the voice in it (speech.mjs); -lights=FILE plays the lights of a film (avara/lights.py)."),
-("if (g) giveGuide(m.e, guideTables(g)); m.e.am_play(1); m.e.am_quietly(+(opt.quietly || 0));", "if (g) giveGuide(m.e, guideTables(g)); if (opt.speech) { const s = listen(readWav(opt.speech)); giveSpeech(m.e, s); console.log(`speaker: ${(s.rows / 100).toFixed(1)} s, ${s.bursts.length} bursts`); } if (opt.lights) giveLights(m.e, readFileSync(opt.lights, 'utf8')); if (opt.zooms) giveZooms(m.e, readFileSync(opt.zooms)); m.e.am_play(1); m.e.am_quietly(+(opt.quietly || 0));"),
+('import { readGuide, guideTables, guideLine, giveGuide } from "./guide.mjs";', 'import { readGuide, guideTables, guideLine, giveGuide } from "./guide.mjs";\nimport { readWav, listen, giveSpeech, giveLights, giveZooms } from "./speech.mjs";\nimport { giveStrikes } from "./strikes.mjs";'),
+("-guide=FILE lets the guidance (GUIDANCE.md) in it lead, to its end.", "-guide=FILE lets the guidance (GUIDANCE.md) in it lead, to its end;\n// -speech=FILE.wav makes room for the voice in it (speech.mjs); -lights=FILE plays the lights of a film (avara/lights.py), -strikes=FILE its percussion (avara/ticks.py)."),
+("if (g) giveGuide(m.e, guideTables(g)); m.e.am_play(1); m.e.am_quietly(+(opt.quietly || 0));", "if (g) giveGuide(m.e, guideTables(g)); if (opt.speech) { const s = listen(readWav(opt.speech)); giveSpeech(m.e, s); console.log(`speaker: ${(s.rows / 100).toFixed(1)} s, ${s.bursts.length} bursts`); } if (opt.lights) giveLights(m.e, readFileSync(opt.lights, 'utf8')); if (opt.zooms) giveZooms(m.e, readFileSync(opt.zooms)); if (opt.strikes) giveStrikes(m.e, readFileSync(opt.strikes, 'utf8')); m.e.am_play(1); m.e.am_quietly(+(opt.quietly || 0));"),
 ]
+# What speech.mjs says of the table's layout and of the most that fits must be the same as here: it writes straight into the engine's memory
+def number(text, pattern):
+    m = re.search(pattern, text)
+    if not m: raise SystemExit(f"patch.py: not found: {pattern}")
+    return float(m[1])
+ours = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "speech.mjs")).read(); added = "".join(b for _, b in engine)
+if "ROW = BANDS + 1" not in ours or "kRow = kBands + 1" not in added: raise SystemExit("a row of the speaker's table is no longer the bands and the bursts")
+for js, cc in ((r"\bBANDS = (\d+)", r"kBands = (\d+)"), (r"\bHOP = ([\d.]+)", r"kHop = ([\d.]+)"), (r"\bLOWEST = (\d+)", r"kLowest = (\d+)"), (r"\bPER_OCTAVE = (\d+)", r"x = (\d+) \* std::log2"),
+               (r"rows: (\d+)", r"am_speech\(int rows\).*?0, (\d+)\)"), (r"rows: (\d+)", r"am_zooms\(int rows\).*?0, (\d+)\)"),
+               (r"notes: (\d+)", r"am_lights\(int n\).*?0, (\d+)\)"), (r"notes: (\d+)", r"am_strikes\(int n\).*?0, (\d+)\)"), (r"takes: (\d+)", r"am_takes\(int n\).*?0, (\d+)\)")):
+    if number(ours, js) != number(added, cc): raise SystemExit(f"speech.mjs and patch.py differ: {js} is {number(ours, js):g}, {cc} is {number(added, cc):g}")
 done = [ed("engine.cc", engine), ed("check.mjs", check)]      # all or nothing
 for path, s in done: open(path, "w").write(s)
 print("patched", folder)

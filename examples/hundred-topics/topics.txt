@@ -1,0 +1,101 @@
+# One hundred imaginary short films: NAME | what the film is about | words for the idea generator
+last-letter | A postman carries a letter for forty years because the address no longer exists. | letter time loss
+twin-who-left | Two sisters stop speaking over a house neither of them wants. | sister silence house
+village-under-water | A village is flooded for a dam, and its people row over their own roofs. | village water memory
+clockmaker-forgets | A clockmaker with dementia repairs clocks whose purpose they no longer know. | clock forgetting hand
+lie-that-grew | A small lie about a school prize becomes the ground a whole life stands on. | lie truth life
+friend-in-the-machine | An old chess program is the only one who remembers a grandmother's humour. | machine memory laughter
+king-of-nothing | A ruler rules on after everybody has quietly moved away. | king loneliness power
+first-winter-apart | The first winter after a divorce, told by the objects that were divided. | divorce winter home
+border-tree | A tree grows across a border, and each country owns half of its fruit. | border tree fruit
+the-apology | A person practises an apology for years and comes a day too late. | regret late word
+burnout | A nurse who has helped everybody finds that nothing is left inside. | exhaustion care emptiness
+inheritance | Three siblings inherit a debt and a violin. | inheritance debt violin
+gold-fever | A river town finds gold and loses its river. | gold river greed
+the-understudy | An understudy has learned every part except their own life. | actor mask identity
+silence-after-war | The first quiet morning after a war, and nobody trusts it. | war silence peace
+the-whistleblower | One honest report, and a company that turns to stone around it. | truth courage company
+childhood-street | Somebody returns to a childhood street and finds it half its size. | childhood street return
+the-last-speaker | The last speaker of a language talks to birds. | language bird ending
+addiction | Every evening one small step down, on stairs that do not go up. | addiction stairs descent
+second-chance | A prisoner is released and learns to walk through open doors. | prison freedom door
+the-forger | A forger paints better than the masters, and nobody may know. | painting fraud pride
+ocean-of-plastic | A bottle travels the ocean longer than the empire that made it. | ocean bottle time
+the-long-marriage | Fifty years together, seen only by a kitchen table. | marriage table patience
+rumour | A rumour walks through a town faster than its victim. | rumour fire town
+the-astronomer | An astronomer finds a star that has been dead for ages, and loves it still. | star light death
+refugee-key | A family keeps the key of a house that no longer stands. | key exile home
+stage-fright | A singer loses the voice on the night of a lifetime. | voice fear stage
+the-inventor | An inventor makes something kind, and it is sold as a weapon. | invention weapon guilt
+the-orchard | A grandfather plants an orchard whose fruit he will never taste. | orchard patience generation
+jealousy | Two painters share a window, and one watches only the other. | jealousy window painter
+the-drought | A farming valley waits for rain in its third year. | drought hope field
+online-self | A teenager builds a perfect image and disappears behind it. | image teenager screen
+the-hospice | In a hospice, somebody teaches the others to whistle. | death humour breath
+colony-ship | The tenth generation on a starship doubts that there is a destination. | starship doubt journey
+the-translator | A translator softens the words of two enemies, and peace follows. | translator peace words
+wrong-train | A person takes the wrong train and never corrects the mistake. | train chance choice
+perfect-city | A planned city in which nobody has ever got lost, or found anything. | city order freedom
+father-and-son | A father and a son build a boat in order not to have to talk. | father son boat
+imposter | A new professor waits to be found out. | doubt professor mask
+the-glacier | A guide leads the last tour over a glacier they grew up with. | glacier guide farewell
+memory-market | A town where memories can be sold, and the poor forget first. | memory market poverty
+the-beekeeper | A beekeeper keeps on after the bees are gone. | bee loss habit
+online-mob | One sentence, ten thousand stones. | crowd shame stone
+the-lighthouse | A lighthouse is automated, and its keeper stays on. | lighthouse work purpose
+unsent-messages | All the messages somebody typed and deleted. | message love silence
+the-strike | A factory stops, and for the first time one hears the birds. | factory strike silence
+the-diver | A diver searches a wreck for a ring and finds a garden. | wreck ring garden
+bankrupt | A family firm of four generations closes on a Tuesday. | bankruptcy family shop
+the-map-maker | A map maker draws an island out of vanity, and ships look for it. | map island vanity
+sleepless | A city's sleepless people meet without knowing it. | insomnia city night
+the-gardener-of-ruins | Somebody waters weeds in a bombed library. | ruin library garden
+the-algorithm | A program decides who gets a loan, and nobody can ask it why. | algorithm justice fate
+promise | A promise between children is kept eighty years later. | promise child time
+the-hoarder | Behind the piles of newspapers there is one empty chair. | hoarding grief chair
+the-duel | Two old enemies meet every year and forget a little more why. | duel enemy forgetting
+hope-in-a-box | A seed bank in the ice, and the people who guard it in a bad year. | seed ice hope
+the-critic | A critic who has never made anything is asked to make one thing. | critic creation fear
+the-double-life | A person with two families, and two kinds of silence. | secret family silence
+ambition | A climber leaves behind first the pack, then the friend. | ambition mountain friendship
+the-censor | A censor falls in love with a poet through the crossed-out lines. | censorship poem love
+stillbirth-of-a-star | A cloud of gas that was almost a sun. | star failure cloud
+coming-of-age | The summer in which a child stops believing in the lake monster. | summer child belief
+the-puppeteer | A puppeteer notices threads on their own wrists. | puppet control freedom
+the-monastery | A monk copies a book for thirty years and finds a mistake on page one. | monk book mistake
+overfishing | The nets grow larger and the sea grows quieter. | sea net emptiness
+the-anniversary | Somebody lays a table for two, every year. | anniversary grief table
+the-hacker | A hacker breaks into the archive of their own childhood. | hacker childhood secret
+homesick | An immigrant cooks one soup again and again, and it is never right. | homesickness soup taste
+the-general | A general counts the winners and gets a strange sum. | victory cost soldier
+the-understanding | Two scientists on different continents solve the same half. | science half friendship
+time-debt | A company lends time, at interest. | time debt work
+the-tattoo | A name on the skin of somebody who has forgotten the face. | skin name forgetting
+the-fog | A town in which the fog has not lifted for a year. | fog town patience
+the-collector | A butterfly collector dreams of being pinned down. | butterfly collection dream
+the-bridge-builder | A bridge is finished from one side only. | bridge waiting trust
+fame | A one-hit singer hears the song in lifts and supermarkets. | fame song decay
+the-midwife | A midwife has held the first minute of a whole valley. | birth valley hand
+the-refused-gift | A gift goes round a family for years, unopened. | gift family secret
+artificial-spring | A greenhouse on the Moon has its first weed. | moon greenhouse weed
+the-witness | The only witness has a stutter. | witness speech court
+the-old-dog | An old dog waits at a bus stop, and the town changes its timetable. | dog waiting loyalty
+anger | A person keeps their anger like an animal, and feeds it. | anger animal cage
+the-miniaturist | An artist builds a town of matchsticks, with one lit window. | miniature town light
+forgiveness | A mother visits the one who drove the car. | forgiveness mother pain
+the-echo | A valley answers in a voice that is a little older. | echo valley age
+the-debt-of-water | Two villages, one well. | well village quarrel
+burned-manuscript | A writer burns a novel and then remembers every word. | book fire memory
+the-escape-artist | An escape artist who cannot leave home. | escape chain home
+the-iceberg-of-us | What two people say at breakfast, and what they do not. | iceberg breakfast love
+bubble | A speculator buys tulips, houses and air. | bubble greed fall
+the-archivist | An archivist finds their own name in a file from a time before their birth. | archive name mystery
+tipping-point | Everything held, until one leaf fell on it. | balance leaf collapse
+the-shoemaker | A shoemaker repairs the shoes of somebody who never came back for them. | shoe waiting road
+dream-factory | In a factory of dreams the workers sleep badly. | dream factory sleep
+the-heir-of-silence | A family in which one subject is never mentioned. | secret silence family
+last-tree-on-the-island | A people cut down the last tree, and somebody must hold the axe. | tree axe island
+the-optimist | Somebody bails out a boat with a teacup, and sings. | boat hope song
+the-interpreter-of-dust | A cleaner in a museum knows what the visitors leave behind. | museum dust story
+rebirth-of-a-river | A concreted river is dug out again. | river concrete rebirth
+the-second-violin | Somebody has always played the second voice, and one day stops. | violin orchestra silence

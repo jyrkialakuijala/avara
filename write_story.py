@@ -9,27 +9,55 @@ import os
 import re
 import shlex
 import subprocess
+import zlib
 
 import color_world
 import colors
 import looks
+import people
 import pictures
 import story as stories
 
-LOCAL = "pi -p --model llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:IQ4_XS --no-tools --no-session"
+import sys
+IG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "idea_generator")
+if IG not in sys.path:
+    sys.path.insert(0, IG)
+
+LOCAL = "pi -p --model llama.cpp/unsloth/Qwen4-35B-A3B-GGUF:IQ4_XS --no-tools --no-session --no-context-files"          # (AGENTS.md here is for agents with tools: a writer without them tries to call them)
 TASK = """You write the script of a short narrated film. The film is one unbroken camera move through abstract animated pictures; each picture shrinks to
 one light inside the next one. A calm narrator speaks over it, with ambient music.
 
 Turn the SOURCE into a story as JSON. Be flexible: it is a narration to listen to, not a list that is read aloud. Rules:
 - About {words} words in "say" altogether, in {scenes} scenes or so. Short spoken sentences. No headings, bullets, symbols or abbreviations that cannot be spoken.
 - Only facts from the source; add no numbers, names or claims. Use the exact technical terms of the source, and make each understandable by its context.
-- One idea in each scene. Every idea gets the picture that shows it best. Do not use a picture twice. "bars" and "events" only with data from the source.
-- "[beat]" is a short pause, an empty line (\\n\\n) a longer one. Exactly one "[climax]" in the whole film, in the last scene, between two sentences: there the
+- One idea in each scene. Every idea gets the picture that shows it best. Do not use a picture twice (those with "what": not the same "what" twice), except "morph": use it for about half of the scenes, each time with other shapes. "bars" and "events" only with data from the source.
+- "[beat]" is a short pause: 1 or 2 in a scene, never more than 3, only where the listener needs a moment. Sentences follow each other without it. An empty line (\\n\\n) a longer one. Exactly one "[climax]" in the whole film, in the last scene, between two sentences: there the
   narrator is silent for 5 s and the music culminates. The last scene is "constellation", with the subjects of the film as its items.
 - "caption": a big text (at most 16 characters) and 1 or 2 small lines (at most 34 characters each) that go on from it. No caption for constellation.
+- "place" (may be left out) belongs to a scene: "solo": the picture alone on the whole screen, without a caption: for 1 to 3 scenes of a film whose picture is the strongest, with few words and a [beat], so that it and the music can speak. "background": the picture fills the screen, and before it stand "points": 2 to 5 short texts (at most 38 characters), each of which appears when its words are spoken: for a list, a summary, topics or reasons; use in each point a word that you also say, in the same order. Good for both are field, season, sky, earth, cell, sound, crystal (freezing) and machine: something that slowly grows, so that it stays alive behind the text. Most scenes have no "place"
+- The picture also chooses how the music plays: many things in it bring the ensemble, short and small things a grainy sound, and one large thing alone a solo. Change between crowded and empty pictures, and give an intimate sentence an empty one.
 - "chapter": the same short name for scenes that belong together; leave it out in the first and the last scene. "camera": "in" for the first scene of a
   chapter except the first chapter, otherwise leave it out.
 - "tension", "energy", "brightness" from 0 to 1 lead the music. They follow the MOOD: a course with a rise towards the climax, not one level.
+- THE ELEMENTS TAKE TURNS. Where a strong picture begins or changes, the narrator says little or nothing: a [beat] or an empty line before and after it. Where an idea is difficult, the words lead, and
+  the energy of the music is low. Never describe in words what the picture shows already. At least one scene in four is short, with at most 20 words.
+- Think of the visual analogy first, then take the picture for it: change as one continuous deformation (morph), a long time as one year (year), size as a zoom (scales), a mechanism as a drawing that starts
+  to move (blueprint), a town as a circuit (map), a network under the ground (network), memory as grains that are blown away (morph with "way": "wind"), decline and return as seasons (garden), nations
+  that catch up (bubbles). An analogy must be true to the source in the point that matters.
+- A FEELING NEEDS A THING, not a diagram: somebody who is missed is an empty chair ("room"), a broken self-image a mirror ("relic"), exhaustion a well that runs dry ("dryland"), a purpose that is gone a boat on
+  a dry lake ("dryland"), a moment that is kept an ant in amber ("relic"), what remains a fossil ("relic"), forgiveness a bowl mended with gold ("room"), effort without an end stairs that come back to their beginning
+  ("room"), a home that was left a town in a suitcase ("remains"), starting again a stump that grows ("remains"), a dream kept small a ship in a bottle ("remains"), trust under strain the last strand of a rope
+  ("remains"), a separation a wall that two people take down ("passage"), understanding at last the key that fits ("passage"), news or a warning a bell ("passage"), a place that was left behind the railway without
+  trains ("passage"). One or two such things in a film are strong, and more are too many. Never say in "say" what the thing means: speak of the person or the matter, and let the picture be the rest.
+- Say what is known, what is inferred and what is imagined, if the source does.
+- The real world: "sky" has the real stars, "earth" is the Earth from space (good for nature), "map" shows the streets of a real town, "flags" the countries, "polarity" two opposites that need each
+  other, "conflict" a disagreement of any size (and why a no that both may say is useful), "justice" a court, the police or a prison, "rally" two sides that play a ball over a net from concept to concept (a polarity that needs both), "insects" work (ants), gathering (bees), alarm (wasps) or a small summer moment (ladybug), "foraging" searching and knowing when to move on. Three or four dry concepts against one problem can be shot at the "tower of ..." in "dominoes" (never for people), and under a long explanation "puzzle" keeps up a question. Use them where the source speaks of such things, not as decoration. What disappears or is ignored for years falls into a "black hole" in "morph": ["letter", "black hole"].
+- "weather" (may be left out) belongs to a scene, beside "picture": a list of some of wind, rain, storm, winter, spring, sun, autumn, calm, in the order in which "say" names them. It suits "garden"
+- "exit" and "enter" (may be left out) belong to a scene, beside "picture": who changes the scenery. "exit": "gnomes" (they catch the things with lassos and pull them away), "stagehand" (rolls it out on a trolley), "curtain", "airplane" (the page is folded to a paper plane and flies away) or "origami NAME" (it is folded to something that stands for what the next scene says: a sailboat for trade, a crane for peace, a house for home. The next scene must show the real thing, which appears on top of the paper: take the picture "symbol" with the same NAME as thing, or "insects" for ladybug, or "emoji" with that sign); "enter": "stagehand" or "curtain". Only in light, comic or children's films, or where something is taken away, replaced or staged; at most 3 in a film, never in a grave one
+- "exit": "fade" lets the scene go out into black, and the next one comes out of it. Nobody gets tired of it: use it as often as it helps, and make it the first choice where a topic needs careful handling (illness, death, war, loss, disaster, abuse), to give the listener a moment; no gnomes, stagehand or strong color there. It says that time has passed, that something ended, or that we go to another place. Fades in colors are the exception, at most 2 in a film: "fade white" for birth, memory, awakening or blinding light; "fade accent", "fade main+accent" and other colors of the film for a change of mood
+- "look": "paper" (may be left out) belongs to the whole film, beside "title": everything is cut out of paper. It suits fairy tales, crafts, children, and what is told warmly
+- "audience" (may be left out) belongs to the whole film, beside "title": who the people are that are drawn. Leave it out when the topic belongs to everybody: then they stand for the whole world. When the film is about life in one place, name its country ("Switzerland"), or several ("Kenya + Uganda"); a city by its country. A film that only mentions a country is not about it
+  (rain lets it grow, winter puts it to sleep, spring wakes it) and "morph". At most two scenes of a film have it, and only if it fits what is said.
 - "with" has the options of the picture. Fill in all of its texts to suit the subject, at most 22 characters each.
 - "soloist": 0 contrabass, 1 cello, 2 bass flute, 3 synthesizer, 4 basso profondo. "voice": bm_george (calm British man), bf_emma (British woman),
   af_heart (warm American woman), am_michael (American man). "speed": 0.85 slow and grave to 1.05 lively. Choose them by the MOOD.
@@ -45,7 +73,7 @@ MOOD: {mood}
 
 SOURCE
 {source}
-
+{causal}
 Answer with the JSON object only."""
 EXAMPLE = {"title": "Bread", "closing": "Flour, water, time.", "voice": "af_heart", "speed": .92, "soloist": 2, "scenes": [
     {"picture": "globe", "say": "Almost everywhere on Earth, somebody is baking. [beat] It begins with very little.", "caption": ["Bread", "begins with very little"], "tension": .1, "energy": .3, "brightness": .4},
@@ -63,7 +91,7 @@ def whole(source):
         return ""
     return f"""
 EXAMPLE OF A WHOLE FILM (another subject, 4 minutes). See how the list becomes speech, how each idea gets its picture, and how the mood rises and falls.
-Take nothing from it but the craft: no sentence, caption, title or color.
+Take nothing from it but the craft: no sentence, caption, title or color. It is older than some of the rules above (it has no "morph" and too few short scenes): the rules count.
 ITS SOURCE
 {text}
 ITS STORY
@@ -79,22 +107,93 @@ def ask(writer, task):
 
 
 def parse(text):
-    m = re.search(r"\{.*\}", re.sub(r"<think>.*?</think>", "", text, flags=re.S), re.S)
-    if not m:
-        return None, ["the answer has no JSON object"]
+    """-> (the story, []) or (None, what is wrong). There may be words around it, with braces too: the longest object counts"""
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)
+    best, bad, at = None, None, 0
+    while (at := text.find("{", at)) >= 0:
+        try:
+            got, end = json.JSONDecoder().raw_decode(text, at)
+            if best is None or end - at > best[1]:
+                best = got, end - at
+            at = end
+        except json.JSONDecodeError as e:
+            if bad is None or e.pos - at > bad[0]:           # the one that went well for longest is the story with a mistake in it
+                bad = e.pos - at, str(e)
+            at += 1
+    if bad and (best is None or bad[0] > best[1]):
+        return None, [f"not valid JSON: {bad[1]}"]
+    return (best[0], []) if best else (None, ["the answer has no JSON object"])
+
+
+def thin(say):
+    """Fewer short pauses: the last one in the scene stays, where the point is made, and in a long scene one in the middle"""
+    parts = re.split(r"\s*\[beat\]\s*", say)
+    n = len(parts) - 1
+    keep = {n} | ({(n + 1) // 2} if n > 4 else set())
+    return parts[0] + "".join((" [beat] " if k in keep else " ") + p for k, p in enumerate(parts[1:], 1)) if n > 1 else say
+
+
+def given_photos(folder):
+    """The photographs that the user has put into the folder of the film"""
+    here = os.path.join(folder, "photos")
+    some = sorted(f for f in os.listdir(here) if re.search(r"\.(jpe?g|png|webp|tiff?)$", f, re.I) and not f.endswith(".depth.png")) if os.path.isdir(here) else []
+    path = os.path.join(here, "SOURCES.json")
+    told = json.load(open(path)) if os.path.exists(path) else {}
+    if not some:
+        return "\nThere are no photographs for this film: do not use the picture \"photo\".\n"
+    return ("\nPHOTOGRAPHS for the picture \"photo\" (use only these names; you cannot see them, so say nothing about what is in them that their name or title does not tell):\n"
+            + "\n".join(f"- {f}" + (f": '{told[f]['title']}', {told[f].get('by') or 'maker unknown'}; only for its structure: use an abstract style" if f in told else "") for f in some) + "\n")
+
+
+def causal_block(source):
+    """A causal map of the source's ideas — what they do to one another — as creative material for the writer.
+    It is analysis, not content: the writer uses it to choose pictures, analogies and the flow of scenes, and never reads it aloud.
+    Empty when the causal engine is not built or the source touches no concept."""
     try:
-        return json.loads(m[0]), []
-    except json.JSONDecodeError as e:
-        return None, [f"not valid JSON: {e}"]
+        import causality
+        names, S, K = causality.load()
+        if names is None:
+            return ""
+        low = source.lower()
+        idx = {n: i for i, n in enumerate(names)}
+        found = []
+        for name in names:
+            hits = sum(len(re.findall(r"\b" + re.escape(v.lower()) + r"\b", low)) for v in {name, name.replace("_", " ")})
+            if hits:
+                found.append((hits, name))
+        if not found:
+            return ""
+        found.sort(key=lambda t: (-t[0], t[1]))
+        Sn = causality.normalize(S)
+        lines = []
+        for hits, name in found[:8]:
+            a = idx[name]
+            # kinds and targets come from K (aligned with S); normalized strengths are looked up by target,
+            # because normalize() reorders each row and would misalign a positional read against K.
+            kr = K[a].tocoo(); sr = S[a].tocoo(); nr = Sn[a].tocoo()
+            norm = {nr.col[i]: nr.data[i] for i in range(len(nr.data))}
+            edges = [(norm.get(sr.col[i], sr.data[i]), causality.KINDS[int(kr.data[i])], names[sr.col[i]]) for i in range(len(sr.data))]
+            helps = sorted([e for e in edges if e[0] > 0], reverse=True)[:4]
+            hinders = sorted([e for e in edges if e[0] < 0])[:2]
+            if not helps and not hinders:
+                continue
+            lines.append(f"  {name} — " + ", ".join(f"{kind} {t}" for _, kind, t in helps + hinders) + ".")
+        if not lines:
+            return ""
+        return ("\nCAUSAL MAP of the topic (what these ideas do to one another; use it to choose pictures, analogies and the order of ideas — "
+                "do not read it aloud, and do not state it as fact from the source; the source stays the only source of facts):\n"
+                + "\n".join(lines) + "\n")
+    except Exception:
+        return ""
 
 
-def write(source, folder, mood, scheme, why, minutes, writer, who, series=None, show=True):
+def write(source, folder, mood, scheme, why, minutes, writer, who, series=None, show=True, audience=None):
     """scheme: the colors, or None: the writer chooses them by the subject; show: with the whole example"""
     example = {**EXAMPLE, "character": "light", "font": "Cabin"}
     if not scheme:
         example.update(colors={"background": "FBF3E4", "main": "B8772E", "accent": "2F6F8F"}, colors_why="Flour and crust, and the blue paper of the flour bag.")
     task = TASK.format(words=round(minutes * 115), scenes=max(4, round(minutes * 3.2)), pictures=pictures.catalogue(), mood=mood, source=source, color_task=looks.task() + ("" if scheme else "\n" + color_world.task(who)),
-                       example=json.dumps(example, ensure_ascii=False), whole=whole(source) if show else "")
+                       example=json.dumps(example, ensure_ascii=False), whole=whole(source) if show else "", causal=causal_block(source)) + given_photos(folder)
     prompt = task
     for attempt in range(1, 5):
         print(f"story: attempt {attempt}, by '{writer}'", flush=True)
@@ -120,7 +219,13 @@ def write(source, folder, mood, scheme, why, minutes, writer, who, series=None, 
                     story["colors"] = color_world.finish(story["colors"], who, story["character"])
                     bad = stories.wrong(story)
         if not bad:
+            if stories.pauses(story) > .5:                           # (small models put one after nearly every sentence)
+                for s in story["scenes"]:
+                    s["say"] = thin(s["say"])
             story["mood"] = mood
+            story["seed"] = 1 + zlib.crc32(story["title"].encode()) % 9999      # (each film its own: else all begin with the same instruments)
+            if audience:                                             # (what the user says counts more than what the writer thinks)
+                story["audience"] = audience
             if scheme:
                 story.update(colors=scheme, colors_why=why)
             story["font"] = color_world.font(series, who) or story["font"]
@@ -142,20 +247,35 @@ def main():
     p.add_argument("--mood", default="calm, curious and clear; hopeful at the end")
     p.add_argument("--colors", help="a name, a JSON file or background,main,accent; without it: the series, the creator, or the subject decides (color_world.py)")
     p.add_argument("--series", help="films that belong together have the same colors")
+    p.add_argument("--audience", help="whose people are drawn: world, a country such as Switzerland, or several with + between; without it: the country that the film is about, or else the world")
     p.add_argument("--minutes", type=float, default=3)
     p.add_argument("--writer", default=LOCAL)
     p.add_argument("--no-example", action="store_true", help="without the whole example in the task (to compare)")
     o = p.parse_args()
+    if o.audience:
+        try:
+            people.shares(o.audience)
+        except ValueError as e:
+            raise SystemExit(str(e))
     who = color_world.creator()
     scheme, why = color_world.given(o.colors, o.series, who)
     if scheme and scheme not in colors.SCHEMES:
         scheme = colors.scheme(scheme)
     if scheme and colors.wrong(scheme):
         print("WARNING: " + "; ".join(colors.wrong(scheme)))
-    s = write(open(o.source, encoding="utf-8").read(), o.folder, o.mood, scheme, why, o.minutes, o.writer, who, o.series, not o.no_example)
+    s = write(open(o.source, encoding="utf-8").read(), o.folder, o.mood, scheme, why, o.minutes, o.writer, who, o.series, not o.no_example, o.audience)
     print(f"colors: {json.dumps(s['colors'])}, {s['colors_why']}\nletters: {s['font']}, character: {s['character']}")
     print(f"{o.folder}/story.json: '{s['title']}', {len(s['scenes'])} scenes, {sum(len(x['say'].split()) for x in s['scenes'])} words")
 
 
+def test():
+    good = {"title": "A {b} c", "scenes": [{"say": "x"}]}
+    j = json.dumps(good)
+    for text in (j, "Here {it} is:\n```json\n" + j + "\n```\nI used {braces}, and {\"a\": 1}.", "<think>{no}</think>" + j):
+        assert parse(text) == (good, []), text
+    assert parse("none")[0] is None and parse(j[:-3])[0] is None and "not valid" in parse("so: " + j.replace('"say": "x"', '"say" "x"'))[1][0]
+    print("write_story all right")
+
+
 if __name__ == "__main__":
-    main()
+    test() if sys.argv[1:] == ["test"] else main()

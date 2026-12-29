@@ -2,7 +2,10 @@
 // It must be switched on in the engine and have recorded notes that reach the range (to 0.6 of an octave beyond them, as shineNotes in patch.py).
 import { readFileSync } from "node:fs";
 import { engine } from "./check.mjs";
-const m = engine(2, 9), on = Array.from(new Uint8Array(m.e.memory.buffer, m.e.am_players(), 38)), b = readFileSync(new URL("tones.bin", import.meta.url)), n = b.readUInt32LE(4), hz = {};
+const PLAYERS = 38;  // kPlayers in engine.cc
+const m = engine(2, 9), on = Array.from(new Uint8Array(m.e.memory.buffer, m.e.am_players(), PLAYERS)), b = readFileSync(new URL("tones.bin", import.meta.url)), n = b.readUInt32LE(4), hz = {};
+if (b.toString("latin1", 0, 4) !== "TON2" || b.length < 8 + 20 * n) throw new Error("tones.bin has another format than instruments.mjs reads");
+for (let i = 0; i < n; ++i) if ((b.readUInt32LE(8 + 20 * i) & 255) >= PLAYERS || !(b.readFloatLE(20 + 20 * i) >= 0)) throw new Error(`tones.bin: note ${i} has no known player or no number for its pitch`);  // (0: percussion without one)
 for (let i = 0; i < n; ++i) (hz[b.readUInt32LE(8 + 20 * i) & 255] ??= []).push(b.readFloatLE(20 + 20 * i));
 let bad = 0;
 for (const a of process.argv.slice(2)) {

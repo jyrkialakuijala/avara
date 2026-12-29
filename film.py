@@ -10,18 +10,29 @@ import importlib.util
 import json
 import math
 import os
+import re
 import subprocess
 import time
 
 import cairo
 import numpy as np
 
+import automata
 import colors
+import fades
 import looks
-import pictures
+import pictures                      # (first: paper, stagehands and others build on it)
+import clocks
+import heard
+import landing
+import paper
+import people
+import places
 import stage
+import stagehands
 import story as stories
 import timeline
+import weather
 from rng import Rng
 from stage import H, W, step, window, words
 
@@ -74,12 +85,15 @@ def load_more(folder):
 class Film:
     def __init__(self, folder, draft=False):
         load_more(folder)
+        self.folder = folder
         self.story, self.draft = stories.read(os.path.join(folder, "story.json")), draft
         path = os.path.join(folder, "work", "timeline.json")
         self.plan = json.load(open(path)) if os.path.exists(path) else timeline.layout(self.story)
         some = self.story["scenes"]
         if len(self.plan["scenes"]) != len(some):
             raise SystemExit("work/timeline.json is of another version of the story: run narrate.py")
+        if not self.in_time():
+            print("WARNING: work/timeline.json is older than the words or pauses of story.json, so scenes and words come at their old times: run narrate.py", flush=True)
         self.scenes, self.total, self.peak = self.plan["scenes"], self.plan["total"], self.plan["peak"]
         self.pal = stage.Palette(colors.scheme(self.story.get("colors", "deep-water")))
         stage.FONT = self.story.get("font", "Inter")
@@ -88,14 +102,50 @@ class Film:
         self.ways = [s.get("camera", "out") for s in some]
         self.camera = Camera(self.scenes, self.ways)
         self.pictures = [pictures.PICTURES[s["picture"]](s.get("with") or {}, Rng(1000 + 17 * n)) for n, s in enumerate(some)]
+        clocks.different_ticks(self.pictures, self.story["title"])
+        self.heard = heard.Heard(folder)
+        self.follow_words()
+        self.look, self.audience = self.story.get("look", ""), people.audience(self.story)
+        for p in self.pictures:
+            p.audience = self.audience
+        self.places = places.Places(self)
+        self.crews = {n: stagehands.Crew(self, n) for n, s in enumerate(some) if any(s.get(k) and not fades.parts(s[k]) for k in ("exit", "enter"))}
+        self.landings = {n + 1: landing.Landing(self, n, q.exit[8:], self.scenes[n]["start"] + q.begin + stagehands.lasting(q.exit) / q.fast, ARRIVE) for n, q in self.crews.items() if q.goes_on}
+        self.fades = fades.Fades(self.story, self.scenes, self.pal, self.total)
         path = os.path.join(folder, "work", "flashes.json")          # (lights.py: the lights that come at once, and are struck in the music)
         kept = json.load(open(path)) if os.path.exists(path) else {}
         self.flashes = kept["flashes"] if abs(kept.get("total", -1) - self.total) < .01 else []
         r = Rng(5)
         self.dust = [(r.uniform(0, 6.283), r.uniform(0, 1), r.uniform(.3, 1)) for _ in range(170)]
 
+    def in_time(self):
+        """Would the story, with the spoken lengths in the timeline, be laid out in the same way again?"""
+        pieces = self.plan.get("pieces", [])
+        long = {p["text"]: p["end"] - p["start"] for p in pieces}
+        now = timeline.layout(self.story, lambda s: long.get(s, 0.0))
+        same = [p["text"] for p in now["pieces"]] == [p["text"] for p in pieces] and (now["peak"] is None) == (self.plan["peak"] is None)
+        return same and all(abs(a - b) < .01 for a, b in zip([now["total"], now["peak"] or 0, *(p["start"] for p in now["pieces"])],
+                                                              [self.plan["total"], self.plan["peak"] or 0, *(p["start"] for p in pieces)]))
+
+    def follow_words(self):
+        """The pictures that change with the narration learn how long they are seen, and when their words are spoken"""
+        automata.WORDS[:] = [re.sub(r"\[[a-z]+\]", "", x["say"]) for x in self.story["scenes"]]
+        for n, (p, plan) in enumerate(zip(self.pictures, self.scenes)):
+            p.title, p.seconds = self.story["title"], plan["end"] - plan["start"]
+            p.folder, p.heard, p.begins = self.folder, self.heard, plan["start"]
+            pieces, p.cues, after = [x for x in self.plan.get("pieces", []) if x.get("scene") == n], [], 0.0
+            kinds = self.story["scenes"][n].get("weather")
+            p.weather = weather.Weather(kinds, weather.cued(kinds, pieces, plan["start"]), p.seconds, Rng(77 + n)) if kinds else None
+            for shape in getattr(p, getattr(p, "said", "-"), [])[1:]:
+                words = [w for w in re.findall(r"[a-z]{3,}", shape.lower())]
+                spoken = [x["start"] + (x["end"] - x["start"]) * m.start() / max(1, len(x["text"])) - plan["start"]
+                          for x in pieces for m in re.finditer(r"\b(" + "|".join(words or ["-"]) + ")", x["text"].lower())]
+                spoken = [t for t in spoken if t > after]
+                p.cues.append(spoken[0] if spoken else None)
+                after = spoken[0] if spoken else after
+
     def middle(self, n):
-        return 320 if self.pictures[n].wide else 430
+        return self.places.middle(n, 320 if self.pictures[n].wide else 430)
 
     def frame(self, c, t, still=None, named=True):
         """still: the camera stands where it is at that time; named: with words"""
@@ -117,13 +167,18 @@ class Film:
         ending = t - self.scenes[-1]["end"]
         for m in sorted(near, key=lambda m: -self.camera.home[m]):
             self.picture(c, t, m, g, mid, named)
+        self.places.veil(c, n, t)
+        for q in self.landings.values():
+            q.over(c, t)
         self.flash(c, now)
+        if named and self.look == "paper":
+            paper.cover(c, self.pal.dark)
         if named:
             self.captions(c, t)
         self.end(c, ending, named)
-        dark = max(1 - step(t, .2, 2.6), step(t, self.total - 1.8, self.total - .1))
-        if dark > 0:
-            c.set_source_rgba(*self.pal["background"], dark)
+        cover, color = self.fades(t)
+        if cover > 0:                                        # (for the measurement of the lights a fade is their going out, whatever its color)
+            c.set_source_rgba(*(color if named else self.pal["background"]), cover)
             c.paint()
         if self.draft and named:
             words(c, self.pal, W - 8, 13, f"DRAFT  scene {n + 1}  {t:05.1f} s", 8, "steel", 1, align=1)
@@ -161,13 +216,20 @@ class Film:
                 a, cy = step(math.log(z), math.log(.035), math.log(.2)), 60 * (1 - z) / z * step(t, scene["end"], scene["end"] + 5)
         s = self.story["scenes"][m]
         v = stage.View(c, self.pal, mid, H / 2, cx, cy, z, a, after=t - self.peak, energy=s.get("energy", .4), tension=s.get("tension", .3), named=named)
+        self.heard.early = not named
         if a > .004:
             u = (t - scene["start"]) / (scene["end"] - scene["start"])
             flat = a < .995          # all of it fades as one
             if flat:
                 c.push_group()
                 v.a = 1.0
-            p.draw(v, t - scene["start"], min(1.2, max(-.2, u)))
+            self.places.set(m, v, t)
+            at = t - scene["start"], min(1.2, max(-.2, u))
+            show = (lambda: self.crews[m].draw(c, v, p, *at)) if m in self.crews else (lambda: self.paint(p, v, *at))
+            if m in self.landings:
+                self.landings[m].picture(c, v, t, show)
+            else:
+                show()
             if flat:
                 c.pop_group_to_source()
                 c.paint_with_alpha(a)
@@ -177,6 +239,14 @@ class Film:
             stay = 1 - step(t, scene["end"] + 3.5, scene["end"] + 6) if t > scene["end"] and m + 1 < len(self.pictures) else 1
             stage.glow(c, self.pal, x, y, 26, left * stay * .9)
             stage.glow(c, self.pal, x, y, 8, left * stay)
+
+    def paint(self, p, v, t, u):
+        """A picture with its weather, in the look of the film"""
+        if self.look == "paper":
+            v, t = paper.PaperView.of(v), math.floor(t * paper.RATE) / paper.RATE
+        p.draw(v, t, u)
+        if p.weather:
+            p.weather.draw(v, t)
 
     def lit(self, t):
         """The flashes of this moment: (age, x, y, strength, color, number)"""
@@ -211,25 +281,31 @@ class Film:
 
     def specks(self, c, g, mid, t):
         """Dust in the space between: it shows that the camera moves, and it catches the light of a flash"""
+        real = sum(window(t, s["start"] - 1, s["start"] + .5, s["end"] - .5, s["end"] + 1) for s, p in zip(self.scenes, self.pictures) if isinstance(p, (pictures.Sky, pictures.Earth)))
+        if real >= .99:                                              # where the real stars are shown, there are no others
+            return
         near = [(x, y, s * math.exp(-age / .22), color) for age, x, y, s, color, _ in self.lit(t)]
         for a, phase, q in self.dust:
             f = (phase - g * .30) % 1
             r = 14 * math.exp(3.6 * f)
-            x, y, size, a = mid + r * math.cos(a) * 1.2, H / 2 + r * math.sin(a), 1.2 + 2.6 * f * q, .5 * q * math.sin(math.pi * f)
+            x, y, size, a = mid + r * math.cos(a) * 1.2, H / 2 + r * math.sin(a), 1.2 + 2.6 * f * q, .5 * q * math.sin(math.pi * f) * (1 - real)
             stage.glow(c, self.pal, x, y, size, a, "silver")
             for fx, fy, s, color in near:
                 stage.glow(c, self.pal, x, y, 1.7 * size, 2.2 * a * s * math.exp(-math.hypot(x - fx, y - fy) / 60), color)
 
     def captions(self, c, t):
         chapters = []
-        for s, plan in zip(self.story["scenes"], self.scenes):
+        for n, (s, plan) in enumerate(zip(self.story["scenes"], self.scenes)):
             if s.get("chapter") and chapters and chapters[-1][0] == s["chapter"]:
                 chapters[-1][2] = plan["end"]
             elif s.get("chapter"):
                 chapters.append([s["chapter"], plan["start"], plan["end"]])
             a = window(t, plan["start"] + 2.3, plan["start"] + 3.5, plan["end"] - 1.7, plan["end"] - .6)
             lines = s.get("caption") or []
-            if a > 0 and lines:
+            if self.places.place(n) == "background":
+                if plan["start"] < t < plan["end"]:
+                    self.places.write(c, n, t)
+            elif a > 0 and lines:
                 words(c, self.pal, LEFT, 168, lines[0], 38, "accent", a, bold=True, most=196)
                 for i, x in enumerate(lines[1:]):
                     words(c, self.pal, LEFT + 1, 191 + 17 * i, x, 12.5, "text" if i == 0 else "silver", a, most=200)

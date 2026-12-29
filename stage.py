@@ -138,7 +138,7 @@ def scatter(c, pal, x, y, r, a, color="accent", turn=0.0):
 
 
 def glow(c, pal, x, y, r, a, color="accent"):
-    if a <= .004 or not (-r < x < W + r and -r < y < H + r):
+    if a <= .004 or r < .1 or not (-r < x < W + r and -r < y < H + r):      # (cairo cannot invert a scale of almost 0, and draws nothing from then on)
         return
     s = pal.sprite(color)
     c.save()
@@ -183,6 +183,8 @@ def words(c, pal, x, y, s, size, color="silver", a=1.0, bold=False, align=0.0, m
 
 class View:
     """One picture on the screen: its middle at (ox, oy) sees the place (cx, cy), z times enlarged, with light a (0 .. 1)."""
+
+    room, bare = (185, 150), 0.0     # how much of its world is seen to the sides and up and down; 1: it fills the screen and has no faded edge (places.py)
 
     def __init__(self, c, pal, ox, oy, cx, cy, z, a, after=0.0, energy=.4, tension=.3, named=True):
         self.c, self.pal, self.ox, self.oy, self.cx, self.cy, self.z, self.a = c, pal, ox, oy, cx, cy, z, a
@@ -285,6 +287,9 @@ class View:
         for k in range(n, 0, -1):
             self.glow(*where(t - length * k / n), (4 + 7 * (1 - k / n)) * size, .34 * a * (1 - k / (n + 1)), color)
         self.spark(*where(t), a, size, color)
+
+    def tick(self, count, x, y, kind="wood", a=1.0, height=None, name=""):
+        """Something passes over elements in a row: count grows by 1 from one to the next. Not seen, but heard: see ticks.py"""
 
     def words(self, x, y, s, size, color="silver", a=1.0, bold=False, align=0.0, most=None, halo=False):
         a *= self.a * step(self.z, .45, .8) * (1 - step(self.z, 1.5, 2.6))        # words belong to the picture at its own size

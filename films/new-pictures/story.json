@@ -1,0 +1,7 @@
+{"title": "What time does", "closing": "Some things hurry. Some things stay.", "mood": "playful, then calm", "character": "light", "colors": "101820,f2c14e,4fb0c6", "colors_why": "brass of a clock and the sea", "font": "Inter", "seed": 4,
+ "scenes": [
+  {"picture": "clock", "with": {"what": "station", "tick": "agogo"}, "say": "The train leaves in a minute, and somebody is still running.", "caption": ["Hurry"], "tension": 0.5, "energy": 0.6, "brightness": 0.6},
+  {"picture": "coconut", "with": {"what": "hammer"}, "say": "Some problems do not care. We hit them hard. [beat] The hammer breaks, and the coconut is still fine.", "caption": ["Stubborn"], "tension": 0.6, "energy": 0.7, "brightness": 0.5},
+  {"picture": "morph", "with": {"shapes": ["neural"], "way": "flow", "matter": "dust", "motion": "still"}, "say": "Others solve themselves, if they are given time. Out of noise, slowly, comes a shape.", "caption": ["Patience"], "tension": 0.4, "energy": 0.4, "brightness": 0.6},
+  {"picture": "shore", "say": "And under it all is a rhythm that was here before any clock. [climax] The waves come, and they go, and they come.", "caption": ["Always"], "tension": 0.3, "energy": 0.4, "brightness": 0.7}
+ ]}

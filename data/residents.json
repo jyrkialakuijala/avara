@@ -1,0 +1,2427 @@
+{
+"Burundi": {
+"people": 14047.8,
+"born": {
+"Sub-Saharan Africa": 0.99991,
+"Europe": 9e-05
+}
+},
+"Comoros": {
+"people": 866.6,
+"born": {
+"Sub-Saharan Africa": 0.99938,
+"Europe": 0.00062
+}
+},
+"Djibouti": {
+"people": 1168.7,
+"born": {
+"Sub-Saharan Africa": 0.89219,
+"Somalia": 0.09071,
+"Eritrea and Ethiopia": 0.01201,
+"Central and Western Asia": 0.00508
+}
+},
+"Eritrea": {
+"people": 3535.6,
+"born": {
+"Eritrea and Ethiopia": 0.99649,
+"Sub-Saharan Africa": 0.00263,
+"Somalia": 0.00064,
+"Europe": 0.00013,
+"Sudan, Africa": 5e-05
+}
+},
+"Ethiopia": {
+"people": 132059.8,
+"born": {
+"Eritrea and Ethiopia": 0.99253,
+"Sub-Saharan Africa": 0.00352,
+"Somalia": 0.00303,
+"Sudan, Africa": 0.00069,
+"Eastern Asia": 0.00021
+}
+},
+"Kenya": {
+"people": 56432.9,
+"born": {
+"Sub-Saharan Africa": 0.99159,
+"Somalia": 0.00763,
+"Eritrea and Ethiopia": 0.00061,
+"Sudan, Africa": 0.00018
+}
+},
+"Madagascar": {
+"people": 31965.0,
+"born": {
+"Sub-Saharan Africa": 0.99936,
+"Europe": 0.00046,
+"Eastern Asia": 0.0001,
+"Southern Asia": 8e-05
+}
+},
+"Malawi": {
+"people": 21655.3,
+"born": {
+"Sub-Saharan Africa": 0.99984,
+"Southern Asia": 0.0001,
+"Europe": 6e-05
+}
+},
+"Mauritius": {
+"people": 1271.2,
+"born": {
+"Sub-Saharan Africa": 0.97963,
+"Southern Asia": 0.01554,
+"Eastern Asia": 0.00253,
+"Europe": 0.00218,
+"Northern America": 7e-05,
+"South-Eastern Asia": 5e-05
+}
+},
+"Mayotte": {
+"people": 326.5,
+"born": {
+"Sub-Saharan Africa": 0.9414,
+"Europe": 0.0586
+}
+},
+"Mozambique": {
+"people": 34631.8,
+"born": {
+"Sub-Saharan Africa": 0.99973,
+"Europe": 0.00014,
+"Southern Asia": 0.00012
+}
+},
+"Réunion": {
+"people": 878.6,
+"born": {
+"Sub-Saharan Africa": 0.88685,
+"Europe": 0.11315
+}
+},
+"Rwanda": {
+"people": 14256.6,
+"born": {
+"Sub-Saharan Africa": 1.0
+}
+},
+"Seychelles": {
+"people": 130.4,
+"born": {
+"Sub-Saharan Africa": 0.91621,
+"Southern Asia": 0.06215,
+"South-Eastern Asia": 0.00891,
+"Europe": 0.00729,
+"Eastern Asia": 0.00419,
+"Somalia": 0.00051,
+"Oceania": 0.00041,
+"Latin America and the Caribbean": 0.00034
+}
+},
+"Somalia": {
+"people": 19009.2,
+"born": {
+"Somalia": 0.9959,
+"Eritrea and Ethiopia": 0.00255,
+"Central and Western Asia": 0.00155
+}
+},
+"South Sudan": {
+"people": 11943.4,
+"born": {
+"Sub-Saharan Africa": 0.94684,
+"Sudan, Africa": 0.05112,
+"Eritrea and Ethiopia": 0.00144,
+"Northern Africa": 0.00047,
+"Southern Asia": 0.00013
+}
+},
+"Uganda": {
+"people": 50015.1,
+"born": {
+"Sub-Saharan Africa": 0.99461,
+"Sudan, Africa": 0.00294,
+"Somalia": 0.00135,
+"Eritrea and Ethiopia": 0.00107
+}
+},
+"United Republic of Tanzania": {
+"people": 68560.2,
+"born": {
+"Sub-Saharan Africa": 0.99976,
+"Southern Asia": 0.00013
+}
+},
+"Zambia": {
+"people": 21315.0,
+"born": {
+"Sub-Saharan Africa": 0.99923,
+"Southern Asia": 0.0004,
+"Europe": 0.00014,
+"Northern America": 0.0001,
+"Eastern Asia": 0.0001
+}
+},
+"Zimbabwe": {
+"people": 16634.4,
+"born": {
+"Sub-Saharan Africa": 0.99891,
+"Europe": 0.00109
+}
+},
+"Angola": {
+"people": 37885.8,
+"born": {
+"Sub-Saharan Africa": 0.99939,
+"Europe": 0.00061
+}
+},
+"Cameroon": {
+"people": 29123.7,
+"born": {
+"Sub-Saharan Africa": 0.99968,
+"Europe": 0.00027
+}
+},
+"Central African Republic": {
+"people": 5330.7,
+"born": {
+"Sub-Saharan Africa": 0.99104,
+"Sudan, Africa": 0.00577,
+"Europe": 0.00296,
+"Northern America": 0.00022
+}
+},
+"Chad": {
+"people": 20299.1,
+"born": {
+"Sub-Saharan Africa": 0.94629,
+"Sudan, Africa": 0.05355,
+"Northern Africa": 9e-05,
+"Europe": 7e-05
+}
+},
+"Congo": {
+"people": 6333.0,
+"born": {
+"Sub-Saharan Africa": 0.99718,
+"Europe": 0.00238,
+"Central and Western Asia": 0.00019,
+"Eastern Asia": 0.00015,
+"Latin America and the Caribbean": 9e-05
+}
+},
+"Democratic Republic of the Congo": {
+"people": 109276.3,
+"born": {
+"Sub-Saharan Africa": 0.99994,
+"Sudan, Africa": 6e-05
+}
+},
+"Equatorial Guinea": {
+"people": 1892.5,
+"born": {
+"Sub-Saharan Africa": 0.91213,
+"Europe": 0.08787
+}
+},
+"Gabon": {
+"people": 2539.0,
+"born": {
+"Sub-Saharan Africa": 0.99044,
+"Europe": 0.00731,
+"Central and Western Asia": 0.00111,
+"Northern Africa": 0.00046,
+"Northern America": 0.00037,
+"Eastern Asia": 0.00032
+}
+},
+"Sao Tome and Principe": {
+"people": 235.5,
+"born": {
+"Sub-Saharan Africa": 0.99959,
+"Europe": 0.00041
+}
+},
+"Algeria": {
+"people": 46814.3,
+"born": {
+"Northern Africa": 0.99824,
+"Central and Western Asia": 0.00131,
+"Somalia": 0.00026,
+"Europe": 8e-05,
+"South-Eastern Asia": 5e-05
+}
+},
+"Egypt": {
+"people": 116538.3,
+"born": {
+"Northern Africa": 0.99026,
+"Sudan, Africa": 0.00459,
+"Central and Western Asia": 0.0027,
+"Europe": 0.00066,
+"Eritrea and Ethiopia": 0.00046,
+"Somalia": 0.00046,
+"Sub-Saharan Africa": 0.0004,
+"Eastern Asia": 0.00033,
+"South-Eastern Asia": 8e-05
+}
+},
+"Libya": {
+"people": 7381.0,
+"born": {
+"Northern Africa": 0.88335,
+"Central and Western Asia": 0.07541,
+"Somalia": 0.01598,
+"Europe": 0.00726,
+"Sudan, Africa": 0.00546,
+"South-Eastern Asia": 0.00442,
+"Sub-Saharan Africa": 0.00263,
+"Northern America": 0.00195,
+"Southern Asia": 0.00147,
+"Eritrea and Ethiopia": 0.00107,
+"Eastern Asia": 0.00073,
+"Latin America and the Caribbean": 0.00015,
+"Oceania": 0.00011
+}
+},
+"Morocco": {
+"people": 38081.2,
+"born": {
+"Northern Africa": 0.99779,
+"Europe": 0.00167,
+"Central and Western Asia": 0.00024,
+"Sub-Saharan Africa": 0.00023,
+"Northern America": 7e-05
+}
+},
+"Sudan": {
+"people": 50449.0,
+"born": {
+"Sudan, Africa": 0.95248,
+"Sub-Saharan Africa": 0.03641,
+"Eritrea and Ethiopia": 0.01025,
+"Northern Africa": 0.00073,
+"Southern Asia": 6e-05,
+"Eastern Asia": 5e-05
+}
+},
+"Tunisia": {
+"people": 12277.1,
+"born": {
+"Northern Africa": 0.99784,
+"Europe": 0.00138,
+"Sub-Saharan Africa": 0.00043,
+"Central and Western Asia": 0.00028,
+"Northern America": 7e-05
+}
+},
+"Western Sahara": {
+"people": 590.5,
+"born": {
+"Northern Africa": 0.99062,
+"Sub-Saharan Africa": 0.00887,
+"Europe": 0.00051
+}
+},
+"Botswana": {
+"people": 2521.1,
+"born": {
+"Sub-Saharan Africa": 0.99173,
+"Southern Asia": 0.00318,
+"Europe": 0.00228,
+"Eastern Asia": 0.00214,
+"Northern America": 0.00049,
+"Oceania": 0.00018
+}
+},
+"Eswatini": {
+"people": 1242.8,
+"born": {
+"Sub-Saharan Africa": 0.99928,
+"Somalia": 0.00032,
+"Northern America": 0.00029,
+"Oceania": 8e-05
+}
+},
+"Lesotho": {
+"people": 2337.4,
+"born": {
+"Sub-Saharan Africa": 0.99891,
+"Southern Asia": 0.00075,
+"Eastern Asia": 0.0002,
+"Northern America": 0.00015
+}
+},
+"Namibia": {
+"people": 3030.1,
+"born": {
+"Sub-Saharan Africa": 0.99031,
+"Europe": 0.00602,
+"Eastern Asia": 0.00125,
+"Latin America and the Caribbean": 0.00068,
+"Northern America": 0.00046,
+"Southern Asia": 0.00035,
+"Northern Africa": 0.00026,
+"Oceania": 0.00022,
+"South-Eastern Asia": 0.00015,
+"Central and Western Asia": 0.00011,
+"Eritrea and Ethiopia": 8e-05,
+"Sudan, Africa": 7e-05
+}
+},
+"South Africa": {
+"people": 64007.2,
+"born": {
+"Sub-Saharan Africa": 0.99392,
+"Europe": 0.00173,
+"Eritrea and Ethiopia": 0.00172,
+"Southern Asia": 0.00127,
+"Somalia": 0.00068,
+"Eastern Asia": 0.00016,
+"Northern America": 0.00014,
+"Latin America and the Caribbean": 9e-05,
+"Oceania": 8e-05,
+"Central and Western Asia": 7e-05,
+"Northern Africa": 7e-05,
+"South-Eastern Asia": 6e-05
+}
+},
+"Benin": {
+"people": 14462.7,
+"born": {
+"Sub-Saharan Africa": 0.99988,
+"Europe": 0.00012
+}
+},
+"Burkina Faso": {
+"people": 23548.8,
+"born": {
+"Sub-Saharan Africa": 1.0
+}
+},
+"Cabo Verde": {
+"people": 524.9,
+"born": {
+"Sub-Saharan Africa": 0.9915,
+"Europe": 0.00657,
+"Latin America and the Caribbean": 0.00104,
+"Northern America": 0.00082,
+"Eastern Asia": 5e-05
+}
+},
+"Côte d'Ivoire": {
+"people": 31934.2,
+"born": {
+"Sub-Saharan Africa": 1.0
+}
+},
+"Gambia": {
+"people": 2760.0,
+"born": {
+"Sub-Saharan Africa": 1.0
+}
+},
+"Ghana": {
+"people": 34427.4,
+"born": {
+"Sub-Saharan Africa": 0.99975,
+"Europe": 0.0001
+}
+},
+"Guinea": {
+"people": 14754.8,
+"born": {
+"Sub-Saharan Africa": 0.99842,
+"Latin America and the Caribbean": 0.00065,
+"Northern Africa": 0.00055,
+"Eastern Asia": 0.00013,
+"Europe": 0.00013,
+"Oceania": 7e-05
+}
+},
+"Guinea-Bissau": {
+"people": 2201.4,
+"born": {
+"Sub-Saharan Africa": 0.99961,
+"Europe": 0.00028,
+"Northern America": 0.00011
+}
+},
+"Liberia": {
+"people": 5612.8,
+"born": {
+"Sub-Saharan Africa": 0.99958,
+"Europe": 0.00012,
+"Central and Western Asia": 0.00012,
+"Southern Asia": 0.0001,
+"Northern America": 7e-05
+}
+},
+"Mali": {
+"people": 24478.6,
+"born": {
+"Sub-Saharan Africa": 0.99803,
+"Europe": 0.00051,
+"Central and Western Asia": 0.00043,
+"Eastern Asia": 0.00033,
+"Latin America and the Caribbean": 0.00028,
+"Northern Africa": 0.00017,
+"Northern America": 8e-05,
+"South-Eastern Asia": 7e-05
+}
+},
+"Mauritania": {
+"people": 5169.4,
+"born": {
+"Sub-Saharan Africa": 0.9923,
+"Northern Africa": 0.00719,
+"Central and Western Asia": 0.00032,
+"Europe": 6e-05,
+"Eastern Asia": 5e-05,
+"Latin America and the Caribbean": 5e-05
+}
+},
+"Niger": {
+"people": 27032.4,
+"born": {
+"Sub-Saharan Africa": 0.99987,
+"Sudan, Africa": 9e-05
+}
+},
+"Nigeria": {
+"people": 232679.5,
+"born": {
+"Sub-Saharan Africa": 1.0
+}
+},
+"Saint Helena": {
+"people": 5.2,
+"born": {
+"Sub-Saharan Africa": 0.92581,
+"Europe": 0.07419
+}
+},
+"Senegal": {
+"people": 18502.0,
+"born": {
+"Sub-Saharan Africa": 0.99815,
+"Europe": 0.00101,
+"Northern Africa": 0.00057,
+"Central and Western Asia": 0.00018,
+"Northern America": 5e-05
+}
+},
+"Sierra Leone": {
+"people": 8642.0,
+"born": {
+"Sub-Saharan Africa": 0.99976,
+"Southern Asia": 0.00011,
+"Central and Western Asia": 6e-05
+}
+},
+"Togo": {
+"people": 9515.2,
+"born": {
+"Sub-Saharan Africa": 0.99979,
+"Europe": 0.00012,
+"Eastern Asia": 6e-05
+}
+},
+"Kazakhstan": {
+"people": 20592.6,
+"born": {
+"Central and Western Asia": 0.95139,
+"Europe": 0.03391,
+"Eastern Asia": 0.01397,
+"Southern Asia": 0.0007
+}
+},
+"Kyrgyzstan": {
+"people": 7186.0,
+"born": {
+"Central and Western Asia": 0.97786,
+"Europe": 0.02181,
+"Eastern Asia": 0.00031
+}
+},
+"Tajikistan": {
+"people": 10590.9,
+"born": {
+"Central and Western Asia": 0.97596,
+"Europe": 0.0226,
+"Southern Asia": 0.00136
+}
+},
+"Turkmenistan": {
+"people": 7494.5,
+"born": {
+"Central and Western Asia": 0.98812,
+"Europe": 0.0116,
+"Southern Asia": 0.00028
+}
+},
+"Uzbekistan": {
+"people": 36361.9,
+"born": {
+"Central and Western Asia": 0.96988,
+"Europe": 0.03012
+}
+},
+"China": {
+"people": 1419321.3,
+"born": {
+"Eastern Asia": 0.99941,
+"South-Eastern Asia": 0.00037,
+"Europe": 6e-05,
+"Northern America": 6e-05
+}
+},
+"China, Hong Kong SAR": {
+"people": 7414.9,
+"born": {
+"Eastern Asia": 0.93985,
+"South-Eastern Asia": 0.0453,
+"Southern Asia": 0.00532,
+"Northern America": 0.00411,
+"Europe": 0.00375,
+"Oceania": 0.00167
+}
+},
+"China, Macao SAR": {
+"people": 720.3,
+"born": {
+"Eastern Asia": 0.94372,
+"South-Eastern Asia": 0.05279,
+"Europe": 0.00349
+}
+},
+"China, Taiwan Province of China": {
+"people": 23214.0,
+"born": {
+"Eastern Asia": 0.96363,
+"South-Eastern Asia": 0.03524,
+"Northern America": 0.00054,
+"Europe": 0.00031,
+"Southern Asia": 0.00024
+}
+},
+"Dem. People's Republic of Korea": {
+"people": 26498.8,
+"born": {
+"Eastern Asia": 0.99951,
+"South-Eastern Asia": 0.00024,
+"Latin America and the Caribbean": 0.00014,
+"Northern America": 6e-05
+}
+},
+"Japan": {
+"people": 123753.0,
+"born": {
+"Eastern Asia": 0.98315,
+"South-Eastern Asia": 0.01021,
+"Southern Asia": 0.00282,
+"Latin America and the Caribbean": 0.00222,
+"Europe": 0.00065,
+"Northern America": 0.0006,
+"Oceania": 0.00013,
+"Central and Western Asia": 0.00012,
+"Sub-Saharan Africa": 9e-05
+}
+},
+"Mongolia": {
+"people": 3475.5,
+"born": {
+"Eastern Asia": 0.99808,
+"Europe": 0.00118,
+"Northern America": 0.00032,
+"South-Eastern Asia": 0.00015,
+"Central and Western Asia": 0.00015,
+"Oceania": 8e-05
+}
+},
+"Republic of Korea": {
+"people": 51717.6,
+"born": {
+"Eastern Asia": 0.98233,
+"South-Eastern Asia": 0.01266,
+"Central and Western Asia": 0.00193,
+"Southern Asia": 0.00131,
+"Northern America": 0.00115,
+"Europe": 0.00061
+}
+},
+"Afghanistan": {
+"people": 42647.5,
+"born": {
+"Southern Asia": 0.9999,
+"Central and Western Asia": 0.0001
+}
+},
+"Bangladesh": {
+"people": 173562.4,
+"born": {
+"Southern Asia": 0.98393,
+"South-Eastern Asia": 0.01318,
+"Eastern Asia": 0.00162,
+"Europe": 0.00044,
+"Northern America": 0.00042,
+"Central and Western Asia": 0.00028,
+"Latin America and the Caribbean": 0.00014
+}
+},
+"Bhutan": {
+"people": 791.5,
+"born": {
+"Southern Asia": 0.99761,
+"Eastern Asia": 0.00158,
+"Europe": 0.00029,
+"Northern America": 0.00025,
+"South-Eastern Asia": 0.00019,
+"Oceania": 7e-05
+}
+},
+"India": {
+"people": 1450935.8,
+"born": {
+"Southern Asia": 0.99974,
+"South-Eastern Asia": 0.00013,
+"Eastern Asia": 7e-05
+}
+},
+"Iran (Islamic Republic of)": {
+"people": 91567.7,
+"born": {
+"Southern Asia": 0.9993,
+"Central and Western Asia": 0.0007
+}
+},
+"Maldives": {
+"people": 527.8,
+"born": {
+"Southern Asia": 0.99394,
+"South-Eastern Asia": 0.00327,
+"Europe": 0.00189,
+"Northern America": 0.00032,
+"Eastern Asia": 0.00026,
+"Oceania": 0.00022,
+"Northern Africa": 8e-05
+}
+},
+"Nepal": {
+"people": 29651.1,
+"born": {
+"Southern Asia": 0.99935,
+"Eastern Asia": 0.00065
+}
+},
+"Pakistan": {
+"people": 251269.2,
+"born": {
+"Southern Asia": 0.99997
+}
+},
+"Sri Lanka": {
+"people": 23103.6,
+"born": {
+"Southern Asia": 0.99892,
+"Europe": 0.00037,
+"Central and Western Asia": 0.00034,
+"Eastern Asia": 0.00018,
+"South-Eastern Asia": 0.0001
+}
+},
+"Brunei Darussalam": {
+"people": 462.7,
+"born": {
+"South-Eastern Asia": 0.95449,
+"Southern Asia": 0.02984,
+"Eastern Asia": 0.00744,
+"Europe": 0.00601,
+"Oceania": 0.00182,
+"Northern America": 0.00039
+}
+},
+"Cambodia": {
+"people": 17638.8,
+"born": {
+"South-Eastern Asia": 0.99981,
+"Eastern Asia": 0.00012
+}
+},
+"Indonesia": {
+"people": 283487.9,
+"born": {
+"South-Eastern Asia": 0.99945,
+"Eastern Asia": 0.00037,
+"Southern Asia": 0.00011
+}
+},
+"Lao People's Democratic Republic": {
+"people": 7769.8,
+"born": {
+"South-Eastern Asia": 0.99786,
+"Eastern Asia": 0.00211
+}
+},
+"Malaysia": {
+"people": 35557.7,
+"born": {
+"South-Eastern Asia": 0.96777,
+"Southern Asia": 0.03034,
+"Eastern Asia": 0.00139,
+"Central and Western Asia": 0.00022,
+"Europe": 0.00011,
+"Oceania": 9e-05,
+"Somalia": 8e-05
+}
+},
+"Myanmar": {
+"people": 54500.1,
+"born": {
+"South-Eastern Asia": 0.99855,
+"Eastern Asia": 0.00076,
+"Southern Asia": 0.00069
+}
+},
+"Philippines": {
+"people": 115843.7,
+"born": {
+"South-Eastern Asia": 0.99926,
+"Eastern Asia": 0.0004,
+"Southern Asia": 0.00022,
+"Northern America": 7e-05
+}
+},
+"Singapore": {
+"people": 5832.4,
+"born": {
+"South-Eastern Asia": 0.82451,
+"Eastern Asia": 0.09862,
+"Southern Asia": 0.06779,
+"Northern America": 0.00538,
+"Oceania": 0.0037
+}
+},
+"Thailand": {
+"people": 71668.0,
+"born": {
+"South-Eastern Asia": 0.99245,
+"Eastern Asia": 0.00316,
+"Europe": 0.00273,
+"Southern Asia": 0.00087,
+"Northern America": 0.0008
+}
+},
+"Timor-Leste": {
+"people": 1400.6,
+"born": {
+"South-Eastern Asia": 0.99808,
+"Eastern Asia": 0.00077,
+"Oceania": 0.00051,
+"Southern Asia": 0.0003,
+"Europe": 0.00022,
+"Latin America and the Caribbean": 7e-05
+}
+},
+"Viet Nam": {
+"people": 100987.7,
+"born": {
+"South-Eastern Asia": 0.99678,
+"Eastern Asia": 0.00322
+}
+},
+"Armenia": {
+"people": 2973.8,
+"born": {
+"Central and Western Asia": 0.98954,
+"Europe": 0.00804,
+"Southern Asia": 0.00242
+}
+},
+"Azerbaijan": {
+"people": 10336.6,
+"born": {
+"Central and Western Asia": 0.99637,
+"Europe": 0.00337,
+"Southern Asia": 0.00025
+}
+},
+"Bahrain": {
+"people": 1607.0,
+"born": {
+"Central and Western Asia": 0.52122,
+"Southern Asia": 0.35077,
+"Northern Africa": 0.05611,
+"South-Eastern Asia": 0.05497,
+"Sudan, Africa": 0.00816,
+"Europe": 0.00309,
+"Sub-Saharan Africa": 0.00227,
+"Eritrea and Ethiopia": 0.00186,
+"Northern America": 0.00096,
+"Somalia": 0.0006
+}
+},
+"Cyprus": {
+"people": 1358.3,
+"born": {
+"Central and Western Asia": 0.88039,
+"Europe": 0.08061,
+"Southern Asia": 0.01324,
+"Sub-Saharan Africa": 0.00683,
+"South-Eastern Asia": 0.00616,
+"Northern Africa": 0.00436,
+"Northern America": 0.00369,
+"Oceania": 0.00242,
+"Eastern Asia": 0.00135,
+"Latin America and the Caribbean": 0.00046,
+"Sudan, Africa": 0.00041,
+"Eritrea and Ethiopia": 6e-05
+}
+},
+"Georgia": {
+"people": 3807.7,
+"born": {
+"Central and Western Asia": 0.98487,
+"Europe": 0.01497,
+"Southern Asia": 8e-05
+}
+},
+"Iraq": {
+"people": 46042.0,
+"born": {
+"Central and Western Asia": 0.99912,
+"Southern Asia": 0.00037,
+"Northern Africa": 0.00037,
+"Sudan, Africa": 9e-05
+}
+},
+"Israel": {
+"people": 9387.0,
+"born": {
+"Central and Western Asia": 0.80785,
+"Europe": 0.08904,
+"Northern Africa": 0.04421,
+"Eritrea and Ethiopia": 0.01419,
+"Northern America": 0.01392,
+"Southern Asia": 0.01153,
+"Latin America and the Caribbean": 0.01073,
+"Sub-Saharan Africa": 0.00715,
+"Sudan, Africa": 0.00064,
+"Oceania": 0.00052,
+"Eastern Asia": 0.0002
+}
+},
+"Jordan": {
+"people": 11552.9,
+"born": {
+"Central and Western Asia": 0.92387,
+"Northern Africa": 0.07173,
+"Southern Asia": 0.00236,
+"South-Eastern Asia": 0.00204
+}
+},
+"Kuwait": {
+"people": 4934.5,
+"born": {
+"Southern Asia": 0.43721,
+"Central and Western Asia": 0.37637,
+"Northern Africa": 0.09608,
+"South-Eastern Asia": 0.06968,
+"Sudan, Africa": 0.01114,
+"Europe": 0.00371,
+"Eritrea and Ethiopia": 0.00204,
+"Sub-Saharan Africa": 0.00183,
+"Northern America": 0.00117,
+"Somalia": 0.00077
+}
+},
+"Lebanon": {
+"people": 5806.0,
+"born": {
+"Central and Western Asia": 0.98065,
+"Eritrea and Ethiopia": 0.00889,
+"Southern Asia": 0.00536,
+"Sudan, Africa": 0.00203,
+"Northern Africa": 0.00187,
+"South-Eastern Asia": 0.0012
+}
+},
+"Oman": {
+"people": 5281.5,
+"born": {
+"Central and Western Asia": 0.57084,
+"Southern Asia": 0.38962,
+"Northern Africa": 0.01771,
+"South-Eastern Asia": 0.01281,
+"Sudan, Africa": 0.00467,
+"Sub-Saharan Africa": 0.00435
+}
+},
+"Qatar": {
+"people": 3048.4,
+"born": {
+"Southern Asia": 0.56242,
+"Central and Western Asia": 0.27889,
+"South-Eastern Asia": 0.07559,
+"Northern Africa": 0.06502,
+"Sudan, Africa": 0.00819,
+"Europe": 0.00294,
+"Eritrea and Ethiopia": 0.00265,
+"Sub-Saharan Africa": 0.00235,
+"Northern America": 0.00151,
+"Somalia": 0.00044
+}
+},
+"Saudi Arabia": {
+"people": 33962.8,
+"born": {
+"Central and Western Asia": 0.6842,
+"Southern Asia": 0.20416,
+"Northern Africa": 0.04507,
+"South-Eastern Asia": 0.03274,
+"Sudan, Africa": 0.02694,
+"Eritrea and Ethiopia": 0.00544,
+"Somalia": 0.00145
+}
+},
+"State of Palestine": {
+"people": 5495.4,
+"born": {
+"Central and Western Asia": 0.99394,
+"Northern Africa": 0.00444,
+"Northern America": 0.00162
+}
+},
+"Syrian Arab Republic": {
+"people": 24672.8,
+"born": {
+"Central and Western Asia": 0.99989,
+"Southern Asia": 5e-05
+}
+},
+"Türkiye": {
+"people": 87473.8,
+"born": {
+"Central and Western Asia": 0.97493,
+"Europe": 0.01543,
+"Southern Asia": 0.00662,
+"Northern Africa": 0.00138,
+"Northern America": 0.0004,
+"Eastern Asia": 0.00035,
+"Somalia": 0.00033,
+"Sub-Saharan Africa": 0.00019,
+"Sudan, Africa": 0.00019,
+"South-Eastern Asia": 0.00018
+}
+},
+"United Arab Emirates": {
+"people": 11027.1,
+"born": {
+"Southern Asia": 0.5006,
+"Central and Western Asia": 0.31671,
+"Northern Africa": 0.08004,
+"South-Eastern Asia": 0.07846,
+"Sudan, Africa": 0.01166,
+"Europe": 0.00442,
+"Sub-Saharan Africa": 0.00324,
+"Eritrea and Ethiopia": 0.00266,
+"Northern America": 0.00137,
+"Somalia": 0.00085
+}
+},
+"Yemen": {
+"people": 40583.2,
+"born": {
+"Central and Western Asia": 0.99081,
+"Somalia": 0.00773,
+"Sudan, Africa": 0.00074,
+"Eritrea and Ethiopia": 0.00049,
+"Northern Africa": 0.00021
+}
+},
+"Belarus": {
+"people": 9056.7,
+"born": {
+"Europe": 0.9859,
+"Central and Western Asia": 0.01393
+}
+},
+"Bulgaria": {
+"people": 6757.7,
+"born": {
+"Europe": 0.98767,
+"Central and Western Asia": 0.00948,
+"Northern America": 0.00086,
+"Southern Asia": 0.00048,
+"Eastern Asia": 0.00044,
+"Northern Africa": 0.00029,
+"Latin America and the Caribbean": 0.00025,
+"South-Eastern Asia": 0.00021,
+"Sub-Saharan Africa": 0.00021,
+"Oceania": 8e-05
+}
+},
+"Czechia": {
+"people": 10735.9,
+"born": {
+"Europe": 0.99142,
+"South-Eastern Asia": 0.00322,
+"Central and Western Asia": 0.0022,
+"Eastern Asia": 0.00128,
+"Northern America": 0.00084,
+"Southern Asia": 0.00065,
+"Northern Africa": 0.00024,
+"Latin America and the Caribbean": 0.00014
+}
+},
+"Hungary": {
+"people": 9676.1,
+"born": {
+"Europe": 0.98876,
+"Eastern Asia": 0.00302,
+"Central and Western Asia": 0.00204,
+"Northern America": 0.00158,
+"Southern Asia": 0.00137,
+"South-Eastern Asia": 0.00106,
+"Latin America and the Caribbean": 0.0007,
+"Northern Africa": 0.00059,
+"Sub-Saharan Africa": 0.00057,
+"Oceania": 0.00019,
+"Somalia": 6e-05
+}
+},
+"Poland": {
+"people": 38539.2,
+"born": {
+"Europe": 0.99808,
+"Northern America": 0.00094,
+"Central and Western Asia": 0.00049,
+"Northern Africa": 0.00015,
+"South-Eastern Asia": 9e-05,
+"Oceania": 5e-05,
+"Southern Asia": 5e-05,
+"Latin America and the Caribbean": 5e-05
+}
+},
+"Republic of Moldova": {
+"people": 3035.0,
+"born": {
+"Europe": 0.99799,
+"Central and Western Asia": 0.00189,
+"Northern America": 0.00012
+}
+},
+"Romania": {
+"people": 19015.1,
+"born": {
+"Europe": 0.99844,
+"Central and Western Asia": 0.0008,
+"Northern America": 0.00056,
+"Eastern Asia": 0.00014,
+"Southern Asia": 7e-05
+}
+},
+"Russian Federation": {
+"people": 144820.4,
+"born": {
+"Europe": 0.97262,
+"Central and Western Asia": 0.02703,
+"Eastern Asia": 0.00015,
+"Southern Asia": 8e-05
+}
+},
+"Slovakia": {
+"people": 5506.8,
+"born": {
+"Europe": 0.99715,
+"Northern America": 0.00064,
+"Central and Western Asia": 0.00052,
+"South-Eastern Asia": 0.00052,
+"Eastern Asia": 0.00042,
+"Latin America and the Caribbean": 0.00019,
+"Northern Africa": 0.00015,
+"Southern Asia": 0.00015,
+"Sub-Saharan Africa": 0.00014,
+"Oceania": 0.0001
+}
+},
+"Ukraine": {
+"people": 37860.2,
+"born": {
+"Europe": 0.97725,
+"Central and Western Asia": 0.02174,
+"South-Eastern Asia": 0.00037,
+"Southern Asia": 0.00032,
+"Eastern Asia": 0.0002,
+"Northern America": 8e-05,
+"Northern Africa": 5e-05
+}
+},
+"Channel Islands": {
+"people": 168.1,
+"born": {
+"Europe": 1.0
+}
+},
+"Denmark": {
+"people": 5977.4,
+"born": {
+"Europe": 0.93053,
+"Central and Western Asia": 0.0196,
+"Southern Asia": 0.01589,
+"South-Eastern Asia": 0.0077,
+"Northern America": 0.00649,
+"Latin America and the Caribbean": 0.00492,
+"Eastern Asia": 0.00484,
+"Sub-Saharan Africa": 0.00398,
+"Northern Africa": 0.00186,
+"Somalia": 0.00178,
+"Eritrea and Ethiopia": 0.00143,
+"Oceania": 0.00083,
+"Sudan, Africa": 0.00015
+}
+},
+"Estonia": {
+"people": 1360.5,
+"born": {
+"Europe": 0.98672,
+"Central and Western Asia": 0.00844,
+"Southern Asia": 0.00129,
+"Northern America": 0.00104,
+"Sub-Saharan Africa": 0.00068,
+"Eastern Asia": 0.0006,
+"Latin America and the Caribbean": 0.00055,
+"South-Eastern Asia": 0.00026,
+"Northern Africa": 0.0002,
+"Oceania": 0.00019
+}
+},
+"Faroe Islands": {
+"people": 55.4,
+"born": {
+"Europe": 0.97772,
+"South-Eastern Asia": 0.00829,
+"Northern America": 0.00538,
+"Eastern Asia": 0.00216,
+"Latin America and the Caribbean": 0.00199,
+"Southern Asia": 0.00166,
+"Sub-Saharan Africa": 0.00152,
+"Eritrea and Ethiopia": 0.00089,
+"Northern Africa": 0.00039
+}
+},
+"Finland": {
+"people": 5617.3,
+"born": {
+"Europe": 0.95895,
+"Central and Western Asia": 0.00915,
+"Southern Asia": 0.00805,
+"South-Eastern Asia": 0.00689,
+"Sub-Saharan Africa": 0.00378,
+"Eastern Asia": 0.00343,
+"Somalia": 0.00299,
+"Latin America and the Caribbean": 0.00198,
+"Northern America": 0.00176,
+"Northern Africa": 0.00151,
+"Eritrea and Ethiopia": 0.00082,
+"Oceania": 0.00038,
+"Sudan, Africa": 0.00029
+}
+},
+"Iceland": {
+"people": 393.4,
+"born": {
+"Europe": 0.94529,
+"South-Eastern Asia": 0.01904,
+"Northern America": 0.01179,
+"Latin America and the Caribbean": 0.00557,
+"Southern Asia": 0.0042,
+"Central and Western Asia": 0.0037,
+"Sub-Saharan Africa": 0.00367,
+"Eastern Asia": 0.00361,
+"Northern Africa": 0.00164,
+"Oceania": 0.00098,
+"Eritrea and Ethiopia": 0.00038,
+"Somalia": 0.00012
+}
+},
+"Ireland": {
+"people": 5255.0,
+"born": {
+"Europe": 0.93929,
+"Southern Asia": 0.01931,
+"Latin America and the Caribbean": 0.01087,
+"Northern America": 0.00988,
+"Sub-Saharan Africa": 0.00916,
+"South-Eastern Asia": 0.00488,
+"Eastern Asia": 0.00411,
+"Oceania": 0.0025
+}
+},
+"Isle of Man": {
+"people": 84.2,
+"born": {
+"Europe": 0.97943,
+"Sub-Saharan Africa": 0.01138,
+"Northern America": 0.00537,
+"Oceania": 0.00381
+}
+},
+"Latvia": {
+"people": 1871.9,
+"born": {
+"Europe": 0.99088,
+"Central and Western Asia": 0.00721,
+"Southern Asia": 0.00091,
+"Northern America": 0.00035,
+"Eastern Asia": 0.00027,
+"South-Eastern Asia": 0.00011,
+"Latin America and the Caribbean": 0.00011,
+"Northern Africa": 6e-05,
+"Oceania": 6e-05
+}
+},
+"Lithuania": {
+"people": 2859.1,
+"born": {
+"Europe": 0.99591,
+"Central and Western Asia": 0.00318,
+"Southern Asia": 0.00029,
+"Northern America": 0.00023,
+"Eastern Asia": 0.00011,
+"Latin America and the Caribbean": 0.0001,
+"South-Eastern Asia": 6e-05
+}
+},
+"Norway": {
+"people": 5576.7,
+"born": {
+"Europe": 0.9159,
+"Southern Asia": 0.01709,
+"Central and Western Asia": 0.01631,
+"South-Eastern Asia": 0.01382,
+"Eritrea and Ethiopia": 0.00653,
+"Latin America and the Caribbean": 0.00624,
+"Somalia": 0.00584,
+"Eastern Asia": 0.00521,
+"Sub-Saharan Africa": 0.00478,
+"Northern America": 0.00449,
+"Northern Africa": 0.00216,
+"Sudan, Africa": 0.00096,
+"Oceania": 0.00064
+}
+},
+"Sweden": {
+"people": 10607.0,
+"born": {
+"Europe": 0.86867,
+"Central and Western Asia": 0.05306,
+"Southern Asia": 0.03048,
+"South-Eastern Asia": 0.0094,
+"Eritrea and Ethiopia": 0.00895,
+"Somalia": 0.00786,
+"Latin America and the Caribbean": 0.00689,
+"Eastern Asia": 0.00635,
+"Northern America": 0.00277,
+"Northern Africa": 0.00271,
+"Sub-Saharan Africa": 0.00181,
+"Sudan, Africa": 0.00106
+}
+},
+"United Kingdom": {
+"people": 69138.2,
+"born": {
+"Europe": 0.90094,
+"Southern Asia": 0.0477,
+"Sub-Saharan Africa": 0.01952,
+"Northern America": 0.00639,
+"Eastern Asia": 0.00631,
+"South-Eastern Asia": 0.00568,
+"Central and Western Asia": 0.0048,
+"Oceania": 0.00344,
+"Latin America and the Caribbean": 0.00288,
+"Somalia": 0.00235
+}
+},
+"Albania": {
+"people": 2791.8,
+"born": {
+"Europe": 0.99812,
+"Northern America": 0.00118,
+"Central and Western Asia": 0.0007
+}
+},
+"Andorra": {
+"people": 81.9,
+"born": {
+"Europe": 0.9695,
+"Latin America and the Caribbean": 0.01476,
+"Northern Africa": 0.00695,
+"South-Eastern Asia": 0.00629,
+"Northern America": 0.00154,
+"Oceania": 0.00095
+}
+},
+"Bosnia and Herzegovina": {
+"people": 3164.3,
+"born": {
+"Europe": 1.0
+}
+},
+"Croatia": {
+"people": 3875.3,
+"born": {
+"Europe": 0.99831,
+"Northern America": 0.00061,
+"Oceania": 0.0004,
+"Latin America and the Caribbean": 0.00018,
+"Central and Western Asia": 0.00015,
+"Eastern Asia": 0.00012,
+"Northern Africa": 0.00011,
+"Sub-Saharan Africa": 6e-05
+}
+},
+"Gibraltar": {
+"people": 39.3,
+"born": {
+"Europe": 0.96734,
+"Northern Africa": 0.03266
+}
+},
+"Greece": {
+"people": 10047.8,
+"born": {
+"Europe": 0.94921,
+"Central and Western Asia": 0.0278,
+"Southern Asia": 0.00772,
+"Northern America": 0.00382,
+"Northern Africa": 0.00345,
+"Sub-Saharan Africa": 0.00238,
+"Oceania": 0.00231,
+"South-Eastern Asia": 0.00108,
+"Latin America and the Caribbean": 0.00078,
+"Eastern Asia": 0.00045,
+"Eritrea and Ethiopia": 0.0004,
+"Somalia": 0.0004,
+"Sudan, Africa": 0.0002
+}
+},
+"Holy See": {
+"people": 0.5,
+"born": {
+"Europe": 1.0
+}
+},
+"Italy": {
+"people": 59342.9,
+"born": {
+"Europe": 0.94351,
+"Northern Africa": 0.01346,
+"Latin America and the Caribbean": 0.01212,
+"Southern Asia": 0.01122,
+"Sub-Saharan Africa": 0.00824,
+"Eastern Asia": 0.0043,
+"South-Eastern Asia": 0.00292,
+"Central and Western Asia": 0.00182,
+"Northern America": 0.00125,
+"Eritrea and Ethiopia": 0.00058,
+"Oceania": 0.00032,
+"Somalia": 0.00021,
+"Sudan, Africa": 6e-05
+}
+},
+"Malta": {
+"people": 539.6,
+"born": {
+"Europe": 0.83364,
+"Oceania": 0.04459,
+"Northern America": 0.03019,
+"Northern Africa": 0.02364,
+"Central and Western Asia": 0.01803,
+"Somalia": 0.01384,
+"Eritrea and Ethiopia": 0.01031,
+"Sub-Saharan Africa": 0.00695,
+"South-Eastern Asia": 0.00686,
+"Southern Asia": 0.00505,
+"Eastern Asia": 0.00408,
+"Latin America and the Caribbean": 0.00146,
+"Sudan, Africa": 0.00136
+}
+},
+"Montenegro": {
+"people": 638.5,
+"born": {
+"Europe": 0.99905,
+"Northern America": 0.0006,
+"Oceania": 0.00021,
+"Central and Western Asia": 0.00013
+}
+},
+"North Macedonia": {
+"people": 1823.0,
+"born": {
+"Europe": 0.98777,
+"Central and Western Asia": 0.01113,
+"Northern Africa": 0.0011
+}
+},
+"Portugal": {
+"people": 10425.3,
+"born": {
+"Europe": 0.92803,
+"Sub-Saharan Africa": 0.04434,
+"Latin America and the Caribbean": 0.02038,
+"Southern Asia": 0.0022,
+"Northern America": 0.00177,
+"Eastern Asia": 0.00163,
+"Central and Western Asia": 0.00064,
+"South-Eastern Asia": 0.0005,
+"Northern Africa": 0.00035,
+"Oceania": 0.00015
+}
+},
+"San Marino": {
+"people": 33.6,
+"born": {
+"Europe": 0.99598,
+"Latin America and the Caribbean": 0.00402
+}
+},
+"Serbia": {
+"people": 6736.2,
+"born": {
+"Europe": 0.9986,
+"Northern America": 0.00049,
+"Eastern Asia": 0.00035,
+"Central and Western Asia": 0.00026,
+"Oceania": 0.00016,
+"Southern Asia": 0.00011
+}
+},
+"Slovenia": {
+"people": 2118.7,
+"born": {
+"Europe": 0.99592,
+"Latin America and the Caribbean": 0.00072,
+"Eastern Asia": 0.00068,
+"Northern America": 0.00067,
+"Central and Western Asia": 0.00067,
+"South-Eastern Asia": 0.00033,
+"Southern Asia": 0.00029,
+"Sub-Saharan Africa": 0.00024,
+"Oceania": 0.00022,
+"Northern Africa": 0.00019
+}
+},
+"Spain": {
+"people": 47910.5,
+"born": {
+"Europe": 0.8642,
+"Latin America and the Caribbean": 0.09143,
+"Northern Africa": 0.02612,
+"Sub-Saharan Africa": 0.00555,
+"Southern Asia": 0.00477,
+"Eastern Asia": 0.00443,
+"Northern America": 0.00153,
+"South-Eastern Asia": 0.00128,
+"Central and Western Asia": 0.00068
+}
+},
+"Austria": {
+"people": 9120.8,
+"born": {
+"Europe": 0.93425,
+"Central and Western Asia": 0.03668,
+"Southern Asia": 0.01451,
+"South-Eastern Asia": 0.00333,
+"Northern Africa": 0.00281,
+"Eastern Asia": 0.00257,
+"Northern America": 0.00185,
+"Sub-Saharan Africa": 0.00162,
+"Somalia": 0.00128,
+"Latin America and the Caribbean": 0.00108
+}
+},
+"Belgium": {
+"people": 11738.8,
+"born": {
+"Europe": 0.90074,
+"Northern Africa": 0.02775,
+"Sub-Saharan Africa": 0.02284,
+"Central and Western Asia": 0.01948,
+"Southern Asia": 0.01139,
+"Latin America and the Caribbean": 0.00698,
+"South-Eastern Asia": 0.0034,
+"Eastern Asia": 0.00301,
+"Northern America": 0.00199,
+"Eritrea and Ethiopia": 0.00124,
+"Somalia": 0.00119
+}
+},
+"France": {
+"people": 66548.5,
+"born": {
+"Europe": 0.90423,
+"Northern Africa": 0.04918,
+"Sub-Saharan Africa": 0.02406,
+"Central and Western Asia": 0.00691,
+"Latin America and the Caribbean": 0.00445,
+"Southern Asia": 0.00416,
+"South-Eastern Asia": 0.0035,
+"Eastern Asia": 0.00201,
+"Northern America": 0.00099,
+"Sudan, Africa": 0.00053
+}
+},
+"Germany": {
+"people": 84552.2,
+"born": {
+"Europe": 0.92646,
+"Central and Western Asia": 0.05131,
+"Southern Asia": 0.01324,
+"Eastern Asia": 0.00245,
+"Northern Africa": 0.00228,
+"Northern America": 0.00222,
+"South-Eastern Asia": 0.00205
+}
+},
+"Liechtenstein": {
+"people": 39.9,
+"born": {
+"Europe": 0.9486,
+"Central and Western Asia": 0.01773,
+"Latin America and the Caribbean": 0.01272,
+"South-Eastern Asia": 0.00584,
+"Northern America": 0.00438,
+"Eastern Asia": 0.00363,
+"Sub-Saharan Africa": 0.00186,
+"Southern Asia": 0.00184,
+"Northern Africa": 0.00166,
+"Eritrea and Ethiopia": 0.00068,
+"Somalia": 0.00065,
+"Oceania": 0.0004
+}
+},
+"Luxembourg": {
+"people": 673.0,
+"born": {
+"Europe": 0.90296,
+"Sub-Saharan Africa": 0.03051,
+"Latin America and the Caribbean": 0.01372,
+"Central and Western Asia": 0.01068,
+"Eastern Asia": 0.01029,
+"Northern Africa": 0.00913,
+"Southern Asia": 0.00898,
+"Northern America": 0.00654,
+"South-Eastern Asia": 0.00454,
+"Eritrea and Ethiopia": 0.00164,
+"Oceania": 0.00069,
+"Sudan, Africa": 0.00018,
+"Somalia": 0.00013
+}
+},
+"Monaco": {
+"people": 38.6,
+"born": {
+"Europe": 1.0
+}
+},
+"Netherlands": {
+"people": 18228.7,
+"born": {
+"Europe": 0.90277,
+"Central and Western Asia": 0.02792,
+"Latin America and the Caribbean": 0.01718,
+"Northern Africa": 0.0131,
+"Southern Asia": 0.01217,
+"South-Eastern Asia": 0.01027,
+"Eastern Asia": 0.0055,
+"Eritrea and Ethiopia": 0.00331,
+"Sub-Saharan Africa": 0.00319,
+"Northern America": 0.00288,
+"Somalia": 0.00172
+}
+},
+"Switzerland": {
+"people": 8922.0,
+"born": {
+"Europe": 0.92674,
+"Central and Western Asia": 0.01688,
+"Latin America and the Caribbean": 0.01394,
+"Southern Asia": 0.01392,
+"Northern America": 0.00732,
+"South-Eastern Asia": 0.00682,
+"Northern Africa": 0.00622,
+"Eritrea and Ethiopia": 0.00419,
+"Eastern Asia": 0.00397
+}
+},
+"Anguilla": {
+"people": 14.6,
+"born": {
+"Latin America and the Caribbean": 0.90646,
+"Northern America": 0.05145,
+"Europe": 0.04209
+}
+},
+"Antigua and Barbuda": {
+"people": 93.8,
+"born": {
+"Latin America and the Caribbean": 0.94093,
+"Northern America": 0.03611,
+"Europe": 0.01419,
+"Central and Western Asia": 0.00348,
+"Eastern Asia": 0.00178,
+"Sub-Saharan Africa": 0.0013,
+"Eritrea and Ethiopia": 0.00103,
+"Southern Asia": 0.00091,
+"Oceania": 0.00018,
+"Northern Africa": 0.0001
+}
+},
+"Aruba": {
+"people": 108.1,
+"born": {
+"Latin America and the Caribbean": 0.88501,
+"Europe": 0.06976,
+"Eastern Asia": 0.01655,
+"South-Eastern Asia": 0.01472,
+"Northern America": 0.00898,
+"Southern Asia": 0.00484,
+"Central and Western Asia": 0.00014
+}
+},
+"Bahamas": {
+"people": 401.3,
+"born": {
+"Latin America and the Caribbean": 0.9501,
+"Northern America": 0.03244,
+"Europe": 0.01021,
+"South-Eastern Asia": 0.0033,
+"Southern Asia": 0.00182,
+"Sub-Saharan Africa": 0.00107,
+"Eastern Asia": 0.00066,
+"Oceania": 0.0003,
+"Northern Africa": 8e-05
+}
+},
+"Barbados": {
+"people": 282.5,
+"born": {
+"Latin America and the Caribbean": 0.97076,
+"Europe": 0.01534,
+"Northern America": 0.01068,
+"Southern Asia": 0.00282,
+"Eastern Asia": 0.00025,
+"Oceania": 0.00014
+}
+},
+"Bonaire, Sint Eustatius and Saba": {
+"people": 30.7,
+"born": {
+"Latin America and the Caribbean": 1.0
+}
+},
+"British Virgin Islands": {
+"people": 39.5,
+"born": {
+"Latin America and the Caribbean": 0.88883,
+"Northern America": 0.07446,
+"Europe": 0.03344,
+"Southern Asia": 0.00149,
+"Central and Western Asia": 0.00089,
+"Oceania": 0.00089
+}
+},
+"Cayman Islands": {
+"people": 74.5,
+"born": {
+"Latin America and the Caribbean": 0.83017,
+"Northern America": 0.07175,
+"Europe": 0.04744,
+"South-Eastern Asia": 0.0322,
+"Southern Asia": 0.01149,
+"Oceania": 0.004,
+"Sub-Saharan Africa": 0.00247,
+"Eastern Asia": 0.00031,
+"Central and Western Asia": 0.00018
+}
+},
+"Cuba": {
+"people": 10979.8,
+"born": {
+"Latin America and the Caribbean": 0.99986,
+"Europe": 0.00012
+}
+},
+"Curaçao": {
+"people": 185.5,
+"born": {
+"Latin America and the Caribbean": 0.88907,
+"Europe": 0.09123,
+"Eastern Asia": 0.00648,
+"Southern Asia": 0.00566,
+"Northern America": 0.00372,
+"Central and Western Asia": 0.00224,
+"South-Eastern Asia": 0.00161
+}
+},
+"Dominica": {
+"people": 66.2,
+"born": {
+"Latin America and the Caribbean": 0.96617,
+"Northern America": 0.01585,
+"Europe": 0.01473,
+"Sub-Saharan Africa": 0.00096,
+"Central and Western Asia": 0.00093,
+"Eastern Asia": 0.00072,
+"Southern Asia": 0.00053,
+"Oceania": 0.00011
+}
+},
+"Dominican Republic": {
+"people": 11427.6,
+"born": {
+"Latin America and the Caribbean": 0.99584,
+"Europe": 0.00206,
+"Northern America": 0.00153,
+"Eastern Asia": 0.00047
+}
+},
+"Grenada": {
+"people": 117.2,
+"born": {
+"Latin America and the Caribbean": 0.99713,
+"Northern America": 0.00287
+}
+},
+"Guadeloupe": {
+"people": 375.1,
+"born": {
+"Latin America and the Caribbean": 0.84314,
+"Europe": 0.15099,
+"Northern America": 0.00254,
+"Central and Western Asia": 0.00141,
+"Sub-Saharan Africa": 0.00102,
+"Southern Asia": 0.00051,
+"Northern Africa": 0.0004
+}
+},
+"Haiti": {
+"people": 11772.6,
+"born": {
+"Latin America and the Caribbean": 0.99932,
+"Europe": 0.00041,
+"Northern America": 0.00021,
+"Eastern Asia": 5e-05
+}
+},
+"Jamaica": {
+"people": 2839.2,
+"born": {
+"Latin America and the Caribbean": 0.99453,
+"Northern America": 0.00308,
+"Europe": 0.00194,
+"Southern Asia": 0.00046
+}
+},
+"Martinique": {
+"people": 343.2,
+"born": {
+"Latin America and the Caribbean": 0.84007,
+"Europe": 0.1572,
+"Sub-Saharan Africa": 0.00137,
+"Eastern Asia": 0.00052,
+"Central and Western Asia": 0.00051,
+"Northern Africa": 0.00034
+}
+},
+"Montserrat": {
+"people": 4.4,
+"born": {
+"Latin America and the Caribbean": 0.92684,
+"Northern America": 0.0439,
+"Europe": 0.02927
+}
+},
+"Puerto Rico": {
+"people": 3242.2,
+"born": {
+"Latin America and the Caribbean": 0.95249,
+"Northern America": 0.0462,
+"Europe": 0.00089,
+"Eastern Asia": 0.00036
+}
+},
+"Saint Kitts and Nevis": {
+"people": 46.8,
+"born": {
+"Latin America and the Caribbean": 1.0
+}
+},
+"Saint Lucia": {
+"people": 179.7,
+"born": {
+"Latin America and the Caribbean": 0.98522,
+"Northern America": 0.00638,
+"Europe": 0.00534,
+"Southern Asia": 0.00124,
+"Central and Western Asia": 0.00076,
+"Sub-Saharan Africa": 0.00049,
+"Eastern Asia": 0.00033,
+"South-Eastern Asia": 0.00017,
+"Oceania": 6e-05
+}
+},
+"Saint Vincent and the Grenadines": {
+"people": 100.6,
+"born": {
+"Latin America and the Caribbean": 0.98542,
+"Europe": 0.00896,
+"Northern America": 0.00561
+}
+},
+"Sint Maarten (Dutch part)": {
+"people": 43.4,
+"born": {
+"Latin America and the Caribbean": 0.92747,
+"Europe": 0.02419,
+"Southern Asia": 0.02323,
+"Northern America": 0.00972,
+"Central and Western Asia": 0.00891,
+"Eastern Asia": 0.00482,
+"South-Eastern Asia": 0.00164
+}
+},
+"Trinidad and Tobago": {
+"people": 1507.8,
+"born": {
+"Latin America and the Caribbean": 0.98496,
+"Northern America": 0.00885,
+"Europe": 0.00306,
+"Southern Asia": 0.00112,
+"Eastern Asia": 0.00101,
+"Sub-Saharan Africa": 0.00059,
+"South-Eastern Asia": 0.0004
+}
+},
+"Turks and Caicos Islands": {
+"people": 46.5,
+"born": {
+"Latin America and the Caribbean": 0.93804,
+"Northern America": 0.04763,
+"Europe": 0.01433
+}
+},
+"United States Virgin Islands": {
+"people": 84.9,
+"born": {
+"Latin America and the Caribbean": 0.79679,
+"Northern America": 0.20321
+}
+},
+"Belize": {
+"people": 417.1,
+"born": {
+"Latin America and the Caribbean": 0.97472,
+"Northern America": 0.01515,
+"Eastern Asia": 0.00654,
+"Southern Asia": 0.00183,
+"Europe": 0.00147,
+"Central and Western Asia": 0.00016,
+"Sub-Saharan Africa": 0.00013
+}
+},
+"Costa Rica": {
+"people": 5129.9,
+"born": {
+"Latin America and the Caribbean": 0.99113,
+"Northern America": 0.00411,
+"Europe": 0.00326,
+"Eastern Asia": 0.00121,
+"Central and Western Asia": 0.0001,
+"South-Eastern Asia": 6e-05,
+"Southern Asia": 5e-05
+}
+},
+"El Salvador": {
+"people": 6338.2,
+"born": {
+"Latin America and the Caribbean": 0.99872,
+"Northern America": 0.00092,
+"Europe": 0.00026,
+"Eastern Asia": 7e-05
+}
+},
+"Guatemala": {
+"people": 18406.4,
+"born": {
+"Latin America and the Caribbean": 0.99896,
+"Northern America": 0.00062,
+"Europe": 0.00021,
+"Eastern Asia": 0.00017
+}
+},
+"Honduras": {
+"people": 10825.7,
+"born": {
+"Latin America and the Caribbean": 0.99905,
+"Northern America": 0.00069,
+"Europe": 0.00015,
+"Eastern Asia": 8e-05
+}
+},
+"Mexico": {
+"people": 130861.0,
+"born": {
+"Latin America and the Caribbean": 0.9926,
+"Northern America": 0.00651,
+"Europe": 0.0005,
+"Eastern Asia": 0.00022,
+"Sub-Saharan Africa": 7e-05,
+"Southern Asia": 6e-05
+}
+},
+"Nicaragua": {
+"people": 6916.1,
+"born": {
+"Latin America and the Caribbean": 0.99889,
+"Northern America": 0.00064,
+"Europe": 0.00033
+}
+},
+"Panama": {
+"people": 4515.6,
+"born": {
+"Latin America and the Caribbean": 0.97593,
+"Eastern Asia": 0.00803,
+"Northern America": 0.00647,
+"Europe": 0.00557,
+"Southern Asia": 0.00191,
+"Central and Western Asia": 0.00098,
+"South-Eastern Asia": 0.00086,
+"Oceania": 0.00013,
+"Northern Africa": 8e-05
+}
+},
+"Argentina": {
+"people": 45696.2,
+"born": {
+"Latin America and the Caribbean": 0.99509,
+"Europe": 0.00339,
+"Eastern Asia": 0.00089,
+"Northern America": 0.0004,
+"Central and Western Asia": 0.00013
+}
+},
+"Bolivia (Plurinational State of)": {
+"people": 12413.3,
+"born": {
+"Latin America and the Caribbean": 0.99671,
+"Europe": 0.00217,
+"Northern America": 0.00064,
+"Eastern Asia": 0.00034
+}
+},
+"Brazil": {
+"people": 211998.6,
+"born": {
+"Latin America and the Caribbean": 0.99769,
+"Europe": 0.00133,
+"Eastern Asia": 0.00044,
+"Sub-Saharan Africa": 0.00015,
+"Northern America": 0.00014,
+"Central and Western Asia": 0.00014,
+"Southern Asia": 6e-05
+}
+},
+"Chile": {
+"people": 19764.8,
+"born": {
+"Latin America and the Caribbean": 0.99485,
+"Europe": 0.00269,
+"Northern America": 0.00085,
+"Eastern Asia": 0.00083,
+"Central and Western Asia": 0.00027,
+"Southern Asia": 0.00015,
+"Sub-Saharan Africa": 0.00011,
+"Oceania": 0.00011,
+"South-Eastern Asia": 8e-05
+}
+},
+"Colombia": {
+"people": 52886.4,
+"born": {
+"Latin America and the Caribbean": 0.99872,
+"Europe": 0.00068,
+"Northern America": 0.00047,
+"Eastern Asia": 6e-05
+}
+},
+"Ecuador": {
+"people": 18135.5,
+"born": {
+"Latin America and the Caribbean": 0.99718,
+"Europe": 0.00172,
+"Northern America": 0.00082,
+"Eastern Asia": 0.00018,
+"Southern Asia": 5e-05
+}
+},
+"Falkland Islands (Malvinas)": {
+"people": 3.5,
+"born": {
+"Latin America and the Caribbean": 0.42677,
+"Europe": 0.39129,
+"Sub-Saharan Africa": 0.14429,
+"Oceania": 0.02952,
+"Northern America": 0.00813
+}
+},
+"French Guiana": {
+"people": 308.5,
+"born": {
+"Latin America and the Caribbean": 0.8969,
+"Europe": 0.09027,
+"Eastern Asia": 0.00622,
+"South-Eastern Asia": 0.00361,
+"Northern Africa": 0.00152,
+"Sub-Saharan Africa": 0.0015
+}
+},
+"Guyana": {
+"people": 831.1,
+"born": {
+"Latin America and the Caribbean": 0.99577,
+"Northern America": 0.00207,
+"Eastern Asia": 0.00144,
+"Europe": 0.00072
+}
+},
+"Paraguay": {
+"people": 6929.2,
+"born": {
+"Latin America and the Caribbean": 0.99757,
+"Eastern Asia": 0.00091,
+"Europe": 0.00087,
+"Northern America": 0.00066
+}
+},
+"Peru": {
+"people": 34217.8,
+"born": {
+"Latin America and the Caribbean": 0.99801,
+"Europe": 0.00094,
+"Northern America": 0.00039,
+"Eastern Asia": 0.00039,
+"South-Eastern Asia": 0.00018
+}
+},
+"Suriname": {
+"people": 634.4,
+"born": {
+"Latin America and the Caribbean": 0.97398,
+"Eastern Asia": 0.01589,
+"Europe": 0.01014
+}
+},
+"Uruguay": {
+"people": 3386.6,
+"born": {
+"Latin America and the Caribbean": 0.98593,
+"Europe": 0.01361,
+"Northern America": 0.00045
+}
+},
+"Venezuela (Bolivarian Republic of)": {
+"people": 28405.5,
+"born": {
+"Latin America and the Caribbean": 0.99187,
+"Europe": 0.00633,
+"Central and Western Asia": 0.00083,
+"Eastern Asia": 0.00048,
+"Northern America": 0.00039
+}
+},
+"Bermuda": {
+"people": 64.6,
+"born": {
+"Northern America": 0.78864,
+"Europe": 0.11704,
+"Latin America and the Caribbean": 0.03989,
+"South-Eastern Asia": 0.03269,
+"Southern Asia": 0.01075,
+"Sub-Saharan Africa": 0.00608,
+"Oceania": 0.00315,
+"Eastern Asia": 0.0015,
+"Central and Western Asia": 0.00026
+}
+},
+"Canada": {
+"people": 39742.4,
+"born": {
+"Northern America": 0.78488,
+"Europe": 0.04693,
+"Southern Asia": 0.04564,
+"Eastern Asia": 0.03098,
+"South-Eastern Asia": 0.02869,
+"Latin America and the Caribbean": 0.02473,
+"Central and Western Asia": 0.01381,
+"Sub-Saharan Africa": 0.01133,
+"Northern Africa": 0.00785,
+"Eritrea and Ethiopia": 0.00223,
+"Oceania": 0.00155,
+"Somalia": 0.00087,
+"Sudan, Africa": 0.00049
+}
+},
+"Greenland": {
+"people": 55.8,
+"born": {
+"Northern America": 0.89688,
+"Europe": 0.09775,
+"South-Eastern Asia": 0.00519,
+"Eastern Asia": 0.00019
+}
+},
+"Saint Pierre and Miquelon": {
+"people": 5.6,
+"born": {
+"Northern America": 0.8669,
+"Europe": 0.1331
+}
+},
+"United States of America": {
+"people": 345426.6,
+"born": {
+"Northern America": 0.85133,
+"Latin America and the Caribbean": 0.08195,
+"Southern Asia": 0.01512,
+"Eastern Asia": 0.01487,
+"Europe": 0.01456,
+"South-Eastern Asia": 0.01413,
+"Sub-Saharan Africa": 0.00371,
+"Central and Western Asia": 0.00239,
+"Eritrea and Ethiopia": 0.00113,
+"Northern Africa": 0.00082
+}
+},
+"Australia": {
+"people": 26713.2,
+"born": {
+"Oceania": 0.72617,
+"Europe": 0.07905,
+"Southern Asia": 0.06061,
+"South-Eastern Asia": 0.04612,
+"Eastern Asia": 0.03801,
+"Sub-Saharan Africa": 0.01548,
+"Central and Western Asia": 0.01443,
+"Latin America and the Caribbean": 0.00971,
+"Northern America": 0.00644,
+"Northern Africa": 0.00206,
+"Eritrea and Ethiopia": 0.0009,
+"Sudan, Africa": 0.00066,
+"Somalia": 0.00036
+}
+},
+"New Zealand": {
+"people": 5213.9,
+"born": {
+"Oceania": 0.7735,
+"Europe": 0.06617,
+"Eastern Asia": 0.04359,
+"Southern Asia": 0.04049,
+"South-Eastern Asia": 0.03714,
+"Sub-Saharan Africa": 0.02248,
+"Northern America": 0.00931,
+"Latin America and the Caribbean": 0.00561,
+"Central and Western Asia": 0.0017
+}
+},
+"Fiji": {
+"people": 928.8,
+"born": {
+"Oceania": 0.99258,
+"Southern Asia": 0.00579,
+"Eastern Asia": 0.00119,
+"Europe": 0.00044
+}
+},
+"New Caledonia": {
+"people": 292.6,
+"born": {
+"Oceania": 0.80155,
+"Europe": 0.18015,
+"South-Eastern Asia": 0.0108,
+"Northern Africa": 0.00715,
+"Eastern Asia": 0.00035
+}
+},
+"Papua New Guinea": {
+"people": 10576.5,
+"born": {
+"Oceania": 0.99818,
+"South-Eastern Asia": 0.00149,
+"Europe": 0.00017,
+"Northern America": 0.0001
+}
+},
+"Solomon Islands": {
+"people": 819.2,
+"born": {
+"Oceania": 0.99907,
+"South-Eastern Asia": 0.00045,
+"Eastern Asia": 0.00039,
+"Europe": 6e-05
+}
+},
+"Vanuatu": {
+"people": 327.8,
+"born": {
+"Oceania": 0.99715,
+"Europe": 0.00285
+}
+},
+"Guam": {
+"people": 167.8,
+"born": {
+"Oceania": 0.59743,
+"South-Eastern Asia": 0.20213,
+"Northern America": 0.12612,
+"Eastern Asia": 0.04742,
+"Latin America and the Caribbean": 0.02691
+}
+},
+"Kiribati": {
+"people": 134.5,
+"born": {
+"Oceania": 0.99955,
+"Northern America": 0.00039,
+"Europe": 6e-05
+}
+},
+"Marshall Islands": {
+"people": 37.5,
+"born": {
+"Oceania": 0.931,
+"Northern America": 0.04323,
+"South-Eastern Asia": 0.01623,
+"Eastern Asia": 0.00954
+}
+},
+"Micronesia (Fed. States of)": {
+"people": 113.2,
+"born": {
+"Oceania": 0.98898,
+"Northern America": 0.00465,
+"South-Eastern Asia": 0.00338,
+"Eastern Asia": 0.00299
+}
+},
+"Nauru": {
+"people": 11.9,
+"born": {
+"Oceania": 0.87009,
+"Southern Asia": 0.08121,
+"Eastern Asia": 0.03796,
+"South-Eastern Asia": 0.01074
+}
+},
+"Northern Mariana Islands": {
+"people": 44.3,
+"born": {
+"Oceania": 0.56182,
+"South-Eastern Asia": 0.26517,
+"Eastern Asia": 0.10945,
+"Northern America": 0.02994,
+"Latin America and the Caribbean": 0.02184,
+"Southern Asia": 0.01178
+}
+},
+"Palau": {
+"people": 17.7,
+"born": {
+"Oceania": 0.75896,
+"South-Eastern Asia": 0.17981,
+"Eastern Asia": 0.04142,
+"Northern America": 0.01981
+}
+},
+"American Samoa": {
+"people": 46.8,
+"born": {
+"Oceania": 0.89488,
+"Northern America": 0.05623,
+"South-Eastern Asia": 0.02922,
+"Eastern Asia": 0.01967
+}
+},
+"Cook Islands": {
+"people": 13.7,
+"born": {
+"Oceania": 0.98593,
+"Europe": 0.01099,
+"Northern America": 0.00308
+}
+},
+"French Polynesia": {
+"people": 281.8,
+"born": {
+"Oceania": 0.90353,
+"Europe": 0.0891,
+"Northern Africa": 0.00261,
+"Eastern Asia": 0.00245,
+"Northern America": 0.0021,
+"Southern Asia": 0.00015,
+"South-Eastern Asia": 7e-05
+}
+},
+"Niue": {
+"people": 1.8,
+"born": {
+"Oceania": 0.99451,
+"Northern America": 0.00549
+}
+},
+"Samoa": {
+"people": 218.0,
+"born": {
+"Oceania": 0.99783,
+"Northern America": 0.00147,
+"Eastern Asia": 0.00041,
+"Europe": 0.00029
+}
+},
+"Tokelau": {
+"people": 2.5,
+"born": {
+"Oceania": 1.0
+}
+},
+"Tonga": {
+"people": 104.2,
+"born": {
+"Oceania": 0.98829,
+"Eastern Asia": 0.00589,
+"Southern Asia": 0.00582
+}
+},
+"Tuvalu": {
+"people": 9.6,
+"born": {
+"Oceania": 0.99942,
+"Northern America": 0.00058
+}
+},
+"Wallis and Futuna Islands": {
+"people": 11.3,
+"born": {
+"Oceania": 0.91799,
+"Europe": 0.07959,
+"Sub-Saharan Africa": 0.00243
+}
+}
+}

@@ -19,7 +19,7 @@ while [ $# -gt 0 ]; do
     --now) NOW=1 TOGETHER=2; shift ;;
     --height) HEIGHT=$2; shift 2 ;;
     --fps) FPS=$2; shift 2 ;;
-    --mood|--colors|--series|--minutes|--writer) WRITE+=("$1" "$2"); shift 2 ;;
+    --mood|--colors|--series|--audience|--minutes|--writer) WRITE+=("$1" "$2"); shift 2 ;;
     *) echo "There is no option $1"; exit 2 ;;
   esac
 done
@@ -29,14 +29,19 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONWARNINGS=ignore
 QUEUE=; ! command -v batchli >/dev/null || QUEUE=1          # only a missing batchli is replaced: if it is there but does not answer, say so
 free() {
   local queue=
-  [ -z "$QUEUE" ] || queue=$(batchli status) || return 1   # no answer from the queue: not free
-  ! grep -q 'project=/home/jyrki/alasin state=\(running\|waiting\)' <<< "$queue" && ! ps -eo args | grep -q '^/home/jyrki/alasin/reference/target/'
+  [ -z "$QUEUE" ] || queue=$(timeout 60 batchli status) || return 2   # no answer from the queue: not free
+  ! grep -q 'project=/home/jyrki/alasin[^ ]* state=\(running\|waiting\)' <<< "$queue" && ! ps -eo pcpu,comm,args | awk '$1 > 20 && $2 !~ /tmux|claude|node|bash/ && /\/home\/jyrki\/alasin/ { f = 1 } END { exit !f }'       # alasin and its sister projects
 }
 wait_for_alasin() {
-  local seen=0 looks=0
+  local seen=0 looks=0 silent=0 state
   [ -z "$NOW" ] || return 0
   while [ $seen -lt 2 ]; do
-    if free; then seen=$((seen + 1)); else seen=0; fi
+    state=0; free || state=$?
+    if [ $state = 0 ]; then seen=$((seen + 1)); else seen=0; fi
+    if [ $state = 2 ]; then silent=$((silent + 1)); else silent=0; fi
+    if [ $silent -ge 3 ]; then
+      echo "batchli does not answer, so nobody knows if alasin is at work. See: systemctl --user status batchlid. With --now the film is made without waiting." >&2; exit 1
+    fi
     looks=$((looks + 1))
     [ $((looks % 10)) -ne 1 ] || echo "$(date +%T) waiting for alasin's work, free looks: $seen"
     [ $seen -ge 2 ] || sleep 60
@@ -65,6 +70,8 @@ else
   python3 write_story.py "$SOURCE" "$F" "${WRITE[@]}"      # (the local model runs on another machine)
 fi
 python3 story.py "$F"
+nice -n 19 python3 photos.py "$F"                        # (the depth of the photographs in films/NAME/photos, once)
+python3 maps.py "$F"                                       # (from OpenStreetMap, once; only if there is a map in the story)
 wait_for_alasin
 nice -n 19 ~/kokoro/kokoro/.venv/bin/python narrate.py "$F"
 nice -n 19 python3 judge.py "$F" words
@@ -78,6 +85,10 @@ else                                                       # in pieces of 15 s, 
   OUT=$F/$NAME.mp4 COPY=$PWD/$W/final PIECE=15
   rm -rf "$COPY"; mkdir -p "$COPY/film/work"
   cp ./*.py "$COPY/"; cp "$F"/story.json "$COPY/film/"; cp "$W/timeline.json" "$W/flashes.json" "$COPY/film/work/"
+  [ ! -f "$W/heard.npz" ] || cp "$W/heard.npz" "$COPY/film/work/"     # (voice and music, for the pictures that show the sound)
+  cp -r data "$COPY/"; [ ! -d "$F/maps" ] || cp -r "$F/maps" "$COPY/film/"
+  [ ! -d "$F/photos" ] || cp -r "$F/photos" "$COPY/film/"
+  [ ! -d neural ] || cp -r neural "$COPY/"
   [ ! -f "$F/pictures_more.py" ] || cp "$F/pictures_more.py" "$COPY/film/"
   starts=$(python3 -c "import math; print(*range(0, math.ceil($total), $PIECE))")
   if [ -n "$QUEUE" ]; then

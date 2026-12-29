@@ -33,8 +33,9 @@
    "picture": "cycle",
    "with": {
     "stages": [
-     "full moon",
      "new moon",
+     "half moon",
+     "full moon",
      "half moon"
     ]
    },

@@ -12,11 +12,13 @@ import sys
 
 import numpy as np
 
+import elements
 from rng import Rng
 
 LONG = 2.4                           # s
 AFTER, BEFORE = .20, .40             # s, free after the last word and before the next
 NONE = .1                            # so many of the pauses stay without a solo
+CROWDED, NEARER = .5, 2.0            # so many when very much is seen (then the ensemble has the pause); dB nearer when hardly anything is
 FORGET, SOFTER = 60.0, 3.0           # s, dB for each solo that is still remembered
 LEVEL = 1.5                          # against a light of full strength
 # number in engine.cc, lowest and highest pitch in Hz, s between notes at rest, does it hold its notes
@@ -62,8 +64,8 @@ def phrase(r, who, begin, end, energy, brightness, loud, sparse):
     return rows
 
 
-def plan_solos(story, plan, taken=()):
-    """taken: [(begin, end)] where the zoom of the camera is the music (zooms.py)"""
+def plan_solos(story, plan, taken=(), crowd=lambda t: .5):
+    """taken: [(begin, end)] where the zoom of the camera is the music (zooms.py); crowd: how much is seen at a time, 0 .. 1 (elements.py)"""
     r = Rng(7000 + story.get("seed", 1))
     rows, played, use, tired, last = [], [], {k: 0.0 for k in WHO}, 0.0, 0.0
     for begin, end, n in pauses(plan):
@@ -71,11 +73,13 @@ def plan_solos(story, plan, taken=()):
             continue
         s = story["scenes"][n]
         chance, best = r.uniform(), max(WHO, key=lambda k: r.uniform() - 2 * use[k])
-        if played and played[-1][2] and chance < NONE:                # (never two empty ones in a row, and the first pause has one)
+        many = 2 * float(crowd((begin + end) / 2)) - 1
+        none = NONE + (CROWDED - NONE) * many if many > 0 else NONE * (1 + many)
+        if played and played[-1][2] and chance < none:                # (never two empty ones in a row, and the first pause has one)
             played.append((begin, end, None))
             continue
         tired *= np.exp(-(begin - last) / FORGET)
-        rows += phrase(r, best, begin + AFTER, end - BEFORE, s.get("energy", .4), s.get("brightness", .4), LEVEL * 10 ** (-SOFTER * tired / 20), .25 * tired)
+        rows += phrase(r, best, begin + AFTER, end - BEFORE, s.get("energy", .4), s.get("brightness", .4), LEVEL * 10 ** ((-SOFTER * tired - NEARER * many) / 20), .25 * tired)
         use = {k: .75 * v + (k == best) for k, v in use.items()}
         tired, last = tired + 1, begin
         played.append((begin, end, best))
@@ -87,7 +91,8 @@ def write(folder):
     story, plan = json.load(open(os.path.join(folder, "story.json"), encoding="utf-8")), json.load(open(os.path.join(work, "timeline.json")))
     path = os.path.join(work, "zooms.json")
     taken = [(z[0], z[1]) for z in json.load(open(path)) if z[3] != "fade"] if os.path.exists(path) else ()
-    rows, played = plan_solos(story, plan, taken)
+    kept = elements.read(folder)
+    rows, played = plan_solos(story, plan, taken, *([lambda t: np.interp(t, kept[0], kept[1])] if kept else []))
     with open(os.path.join(work, "solos.txt"), "w") as f:
         f.writelines(" ".join(f"{x:.4g}" if n else f"{x:.3f}" for n, x in enumerate(row)) + "\n" for row in rows)
     print(f"solos: {len(rows)} notes; " + ", ".join(f"{a:.0f} s {w or 'none'}" for a, _, w in played))
@@ -110,6 +115,10 @@ def test():
     many = {k: np.mean([sum(a < x[0] < b for x in rows) for a, b, w in played if w and (b - a > 5) == k]) for k in (False, True)}
     print(f"notes in a pause of 3.2 s: {many[False]:.1f}, of 7 s: {many[True]:.1f}; players: {names}")
     assert many[True] > 1.5 * many[False]
+    empty = [sum(w is None for *_, w in plan_solos(dict(story, seed=k), plan, (), lambda t: c)[1]) for c in (0, .5, 1) for k in range(20)]
+    few, usual, much = (sum(empty[i:i + 20]) for i in (0, 20, 40))
+    print(f"pauses without a solo, of {20 * len(played)}: {few} when little is seen, {usual} usually, {much} when much is")
+    assert few == 0 < usual < .5 * much
     print("all right")
 
 

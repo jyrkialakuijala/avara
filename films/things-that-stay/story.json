@@ -1,0 +1,182 @@
+{
+ "title": "Things that stay",
+ "closing": "Somebody was here.",
+ "mood": "quiet, honest, a little warm at the end",
+ "character": "serious",
+ "font": "Inter",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "seed": 7,
+ "colors": {
+  "background": "0E1116",
+  "main": "4A6A8C",
+  "accent": "F0A04B"
+ },
+ "colors_why": "dusk in a room, and one lamp",
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "Nobody has moved it. [beat] The shawl is where it was in spring.",
+   "caption": [
+    "Spring"
+   ],
+   "tension": 0.25,
+   "energy": 0.25,
+   "brightness": 0.4
+  },
+  {
+   "picture": "dryland",
+   "with": {
+    "what": "well"
+   },
+   "say": "For years, everybody came here with an empty bucket. Nobody ever asked how deep it was.",
+   "caption": [
+    "Giving"
+   ],
+   "tension": 0.4,
+   "energy": 0.35,
+   "brightness": 0.4
+  },
+  {
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "say": "There was one sentence, on one evening. [beat] After that, everybody remembered somebody else.",
+   "caption": [
+    "One evening"
+   ],
+   "tension": 0.65,
+   "energy": 0.5,
+   "brightness": 0.4
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "stairs"
+   },
+   "say": "So you work. You get up early, and you climb, and you are proud of the view.",
+   "caption": [
+    "Working"
+   ],
+   "tension": 0.6,
+   "energy": 0.6,
+   "brightness": 0.5
+  },
+  {
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   },
+   "say": "They were going to go out in it together, one summer.",
+   "caption": [
+    "One summer"
+   ],
+   "tension": 0.5,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "say": "You walk for a long time. [beat] When you turn around, nobody has walked there.",
+   "caption": [
+    "Walking"
+   ],
+   "tension": 0.5,
+   "energy": 0.35,
+   "brightness": 0.5
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "shut"
+   },
+   "say": "And some things are simply over.",
+   "caption": [],
+   "tension": 0.6,
+   "energy": 0.2,
+   "brightness": 0.2
+  },
+  {
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "But one afternoon is still there. Every leg of it, every breath of air.",
+   "caption": [
+    "One afternoon"
+   ],
+   "tension": 0.35,
+   "energy": 0.4,
+   "brightness": 0.7
+  },
+  {
+   "picture": "relic",
+   "with": {
+    "what": "fossil"
+   },
+   "say": "What was heavy sinks. It is covered, and covered again. And then, much later, it rains in the right place.",
+   "caption": [
+    "Much later"
+   ],
+   "tension": 0.4,
+   "energy": 0.45,
+   "brightness": 0.5
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "cage"
+   },
+   "say": "It took a while to notice that the door was open.",
+   "caption": [],
+   "tension": 0.35,
+   "energy": 0.45,
+   "brightness": 0.7
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "bowl"
+   },
+   "say": "It will not be as it was. [climax] Look where it holds.",
+   "caption": [
+    "Mending"
+   ],
+   "tension": 0.5,
+   "energy": 0.7,
+   "brightness": 0.7
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "say": "Somebody taught you this. Now it is your turn to be generous with it.",
+   "caption": [
+    "Your turn"
+   ],
+   "tension": 0.3,
+   "energy": 0.6,
+   "brightness": 0.7
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "Go on. [beat] It is only morning.",
+   "caption": [],
+   "tension": 0.15,
+   "energy": 0.5,
+   "brightness": 0.9
+  }
+ ]
+}
