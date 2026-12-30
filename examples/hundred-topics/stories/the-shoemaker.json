@@ -1,0 +1,128 @@
+{
+ "title": "The Shoes Left Behind",
+ "closing": "The work is faithful.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "In an imagined shop, the door closes behind someone who is gone. [beat] The shoemaker takes the shoes left behind.",
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The work",
+   "camera": "in",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "measure",
+     "cut",
+     "stitch",
+     "last",
+     "polish"
+    ]
+   },
+   "say": "He cannot walk the road in his place. [beat] So he mends what the journey left here, stitch by stitch. The work becomes its own way onward.",
+   "caption": [
+    "Mended",
+    "the work goes on"
+   ],
+   "tension": 0.2,
+   "energy": 0.32,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The ways",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "The traveler takes a way, and the shoemaker another. [listen] The shoes wait where the ways began.",
+   "caption": [
+    "The ways",
+    "the shoes wait"
+   ],
+   "tension": 0.28,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The years",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "weather": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "say": "Autumn leaves, winter comes, and spring is slow to wake. [beat] He repairs, and keeps the shelf clear. Waiting becomes a kind of work, and the work keeps him company.",
+   "caption": [
+    "The years",
+    "he repairs and waits"
+   ],
+   "tension": 0.34,
+   "energy": 0.38,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The years",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "place": "solo",
+   "say": "He keeps them on the shelf by the lamp. [beat] The shop stays warm around them, and the street outside does not.",
+   "tension": 0.3,
+   "energy": 0.34,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "shoemaker",
+     "shoes",
+     "repair",
+     "waiting",
+     "absence",
+     "traveler",
+     "shop"
+    ],
+    "groups": [
+     4,
+     3
+    ]
+   },
+   "say": "A shoemaker, shoes left behind, repair done by hand, and a waiting that has no letter. [beat] He does not know whether they will be claimed. He only knows the next stitch, the next day. The light is weak, but it is enough.\n\n[climax] He keeps working, because the work is faithful. [beat] The shop is small, but it holds them all.",
+   "tension": 0.42,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 9574
+}

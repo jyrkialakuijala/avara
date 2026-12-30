@@ -1,0 +1,140 @@
+{
+ "title": "Threads",
+ "closing": "Nothing was cut.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "string",
+     "road"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "It always begins the same way. [beat] Under one lamp he works alone, and the little figure lives by a string in his hand. He lifts a finger, and it lifts its hand. He gives it a step, and it steps. He knows every step by heart, and the hour of every step. [beat] Its whole life is one road, and he walks that road for it. Nothing else on the stage moves.",
+   "caption": [
+    "The work",
+    "a figure that cannot",
+    "move by itself"
+   ],
+   "tension": 0.12,
+   "energy": 0.26,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "Under the lamp",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "the same step",
+     "the same bow",
+     "the lamp out"
+    ]
+   },
+   "say": "The play never changes. [beat] The same step, the same bow, the lamp out.",
+   "caption": [
+    "Every night",
+    "one play, one step,",
+    "one bow, one lamp"
+   ],
+   "tension": 0.14,
+   "energy": 0.22,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "Under the lamp",
+   "picture": "knot",
+   "with": {
+    "what": "trefoil"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then one night he lifts his own hand to the lamp. [beat] Thin threads. On his own wrists.",
+   "tension": 0.42,
+   "energy": 0.2,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The threads",
+   "camera": "in",
+   "picture": "polarity",
+   "with": {
+    "left": "his hand",
+    "right": "the pull",
+    "shapes": [
+     "hand",
+     "rope"
+    ],
+    "lead": [
+     -0.2,
+     0.3
+    ]
+   },
+   "say": "He stands still, and the puppet stands still too. [beat] He lets his hand fall, and something in him does not let go. He pulls, and the thread pulls back. He tries again, and again, and it does not move. For the first time, the pull is stronger than the hand. He is not the one who moves.",
+   "caption": [
+    "The pull",
+    "he lets go,",
+    "and something holds"
+   ],
+   "tension": 0.55,
+   "energy": 0.34,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The threads",
+   "picture": "ways",
+   "with": {
+    "what": "funicular",
+    "end": "journey"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "So he lets go, a little. [listen] The puppet rises, and he sinks; they meet halfway, and each ends where the other was.",
+   "tension": 0.48,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the puppeteer",
+     "the puppet",
+     "the threads",
+     "the wrists",
+     "the lamp",
+     "the stage"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "He never cuts them. [beat] He sits down on the boards, and the puppet sits down beside him. [climax] The lamp burns on over two that sit still. [beat] The threads go up into the dark, and stay taut. The play is over, and nobody bows.\n\nNobody comes, and the night goes on.",
+   "tension": 0.3,
+   "energy": 0.46,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 6782
+}

@@ -1,0 +1,135 @@
+{
+ "title": "A table for two",
+ "closing": "Every year, a table for two.",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "the cloth",
+     "two plates",
+     "a candle",
+     "the waiting"
+    ]
+   },
+   "say": "Every year, on the same evening, somebody lays the table for two. [beat] The rules are small, and they never change. [beat] Nobody knows who began it, or why. It is simply done, the way other people breathe. The house keeps its own calendar, and the candle is lit before night, and the chairs are pulled out.",
+   "caption": [
+    "Every year",
+    "a table for two"
+   ],
+   "tension": 0.1,
+   "energy": 0.28,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The two",
+   "camera": "in",
+   "picture": "gathering",
+   "with": {
+    "what": "soup"
+   },
+   "say": "And they came. [beat] One pot, two spoons, and bread broken between them. [beat] The candle burned down while they talked. The night was long, and it was enough. Nobody counted the hours, because nobody wanted to. The spoons came out of the same drawer every time.",
+   "caption": [
+    "The evening",
+    "one pot, two spoons"
+   ],
+   "tension": 0.16,
+   "energy": 0.36,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The two",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "One year, the second stayed away. [beat] The chair stayed empty.",
+   "tension": 0.34,
+   "energy": 0.22,
+   "brightness": 0.2
+  },
+  {
+   "chapter": "The year",
+   "camera": "in",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "flower",
+     "grass"
+    ]
+   },
+   "weather": [
+    "autumn",
+    "winter",
+    "spring"
+   ],
+   "say": "But the table was still laid. [beat] Autumn came, and winter, and spring.\n\nThe hands that set the places grew slower, and the rules did not change. Two places, year after year, and the same candle lit at the same hour.",
+   "caption": [
+    "The years",
+    "and the two places stayed"
+   ],
+   "tension": 0.28,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The year",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "say": "But in the imagination, the two ways came back to one door, and they met there at the table. [listen] And they sat down, and the bread was broken in two, and the evening was whole, and nothing was missing.",
+   "caption": [
+    "Imagination",
+    "the two ways met"
+   ],
+   "tension": 0.4,
+   "energy": 0.42,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the table",
+     "two places",
+     "a candle",
+     "bread",
+     "the chair",
+     "the year",
+     "the waiting"
+    ],
+    "groups": [
+     4,
+     3
+    ]
+   },
+   "say": "It is a small thing, and it is done every year. [beat] And yet it holds a year, and everybody who belongs to it has a place. [climax] And the year is whole.",
+   "tension": 0.36,
+   "energy": 0.48,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 611
+}

@@ -1,0 +1,126 @@
+{
+ "title": "Escape artist",
+ "closing": "The door stayed open.",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "performer",
+   "with": {
+    "what": "magician"
+   },
+   "place": "solo",
+   "say": "They called him an escape artist. [beat] Every knot came free, every cuff fell open, every locked case gave way. At home, none of it worked.",
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "Home",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "shut"
+   },
+   "exit": "fade",
+   "say": "His home was an ordinary house. [beat] He would stand before the door, test the lock, count the hinges, and imagine the street outside. Then he would step back, and the evening would pass. The house knew his every escape, and kept him.",
+   "caption": [
+    "The door",
+    "ordinary, and kept him"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "Home",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "key",
+     "road",
+     "candle"
+    ]
+   },
+   "say": "So he escaped in pictures. [beat] A key grew into a road, and the road ran past every fence he had ever measured. It ended in a candle burning in his own window. [beat] He knew that light by heart, and could not walk toward it.",
+   "caption": [
+    "A key",
+    "grew into a road, then a candle"
+   ],
+   "tension": 0.38,
+   "energy": 0.42,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Home",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "In his mind, on an ordinary night, he turned the key. [listen] Two ways opened: the ridge, and the water.",
+   "caption": [
+    "Two ways",
+    "the ridge, or the water"
+   ],
+   "tension": 0.5,
+   "energy": 0.38,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The door",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "exit": "fade",
+   "say": "Then he opened the real door. [beat] Light fell into the room, and the old knots on the wall seemed to loosen.\n\nHe did not go out. But he let the door stay open, and for once that felt like enough.",
+   "caption": [
+    "Open",
+    "he let the door stay open"
+   ],
+   "tension": 0.58,
+   "energy": 0.5,
+   "brightness": 0.55
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "escape artist",
+     "home",
+     "door",
+     "key",
+     "road",
+     "candle"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "The escape artist could not leave home. [climax] But home was not the only room he had. [beat] The key, the road and the candle stayed with him, and the door was open. [beat] Escape had become a choice he could make without going anywhere. He was still at home. But he was no longer shut inside it.",
+   "tension": 0.6,
+   "energy": 0.7,
+   "brightness": 0.75
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2520
+}

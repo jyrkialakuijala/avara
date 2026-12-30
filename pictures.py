@@ -29,6 +29,7 @@ class Picture:
     options = {}
     wide = False                     # True: in the middle of the screen, without a caption at the left
     anchor = (0, 0)
+    listen = None                    # [from, to], s after the scene's beginning: nobody speaks ([listen] in the story): film.py sets it
     peak = None                      # s after the scene's beginning: the great moment of the film, if it is in this scene: film.py sets it
     heard, begins = Heard(), 0.0      # what the film sounds like (heard.py), and when the scene begins, s: film.py sets them
     fills, solo = False, 1.17        # does its world go on without an end? And how much larger is it when it is alone (places.py)
@@ -917,6 +918,7 @@ from relics import Relic  # noqa: E402,F401
 from rooms import Room  # noqa: E402,F401
 from remains import Remains  # noqa: E402,F401
 from passage import Passage  # noqa: E402,F401
+from ways import Ways  # noqa: E402,F401
 from trials import Coconut, Honor  # noqa: E402,F401
 from clocks import Clock  # noqa: E402,F401
 from conflict import Conflict  # noqa: E402,F401

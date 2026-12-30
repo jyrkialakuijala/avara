@@ -1,0 +1,138 @@
+{
+ "title": "The last Tuesday",
+ "closing": "One trade. Four generations. One Tuesday.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "layers",
+   "with": {
+    "layers": [
+     "the first",
+     "the second",
+     "the third",
+     "the fourth"
+    ]
+   },
+   "say": "This did not happen. It was made up. [beat] A family firm of four generations, one trade, one room. It began with a bench and a promise nobody wrote down. Nobody there called it a firm; they called it work. And the room stayed the same, long after the hands had changed.",
+   "caption": [
+    "Four",
+    "generations, one trade"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The years",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "flower",
+     "grass",
+     "fern"
+    ]
+   },
+   "weather": [
+    "spring",
+    "sun",
+    "autumn",
+    "winter"
+   ],
+   "say": "Spring after spring, and sun on the bench. The trade grew, and it was never only a trade; it was mornings, and small repairs, and people who came back year after year. Nothing in it was ever in a hurry. [beat] Autumn filled the shelves. Then came the winter, and it stayed.",
+   "caption": [
+    "Years",
+    "the trade grows,",
+    "and the winter stays"
+   ],
+   "tension": 0.24,
+   "energy": 0.4,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The years",
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "chair"
+   },
+   "say": "One Tuesday, the door is locked. [beat] The bench stands empty. The chair stays where it always was.",
+   "tension": 0.5,
+   "energy": 0.25,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "After",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "Two of them walk out of the yard. [beat] One takes the old road home. The other walks on, into what is not written.\n\nThey stop in the empty room, and listen. [listen] What the room says, they know by heart.",
+   "caption": [
+    "Two roads",
+    "one goes back,",
+    "one goes on"
+   ],
+   "tension": 0.4,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "After",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "One day is small. [beat] It holds the whole firm. They keep it, and it is enough.",
+   "caption": [
+    "Kept",
+    "one Tuesday holds",
+    "the whole firm"
+   ],
+   "tension": 0.36,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the bench",
+     "four generations",
+     "the last Tuesday",
+     "two roads",
+     "the trade",
+     "what is kept"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "A firm is not a building. [beat] It is the hands, the years, and one ordinary Tuesday. [climax] And the ending is not nothing.\n\nFour generations, one trade, one closed door. Step back, and look at them together. [beat] The trade was real. The hands were real. What was kept stays kept.",
+   "tension": 0.28,
+   "energy": 0.45,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4822
+}

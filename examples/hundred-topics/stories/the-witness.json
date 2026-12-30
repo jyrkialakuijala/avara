@@ -1,0 +1,122 @@
+{
+ "title": "The only witness",
+ "closing": "The stutter was heard.",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "An imaginary short film. [beat] People have no names. There is a room, and a chair for the witness. The chair waits. [beat] The only witness has a stutter.",
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The sentence",
+   "camera": "in",
+   "picture": "puzzle",
+   "with": {
+    "shape": "any",
+    "cut": "jigsaw",
+    "word": "sentence"
+   },
+   "caption": [
+    "Sentence",
+    "not one object, but pieces"
+   ],
+   "say": "Start with the sentence. [beat] It is not a single object. It is a row of pieces, and each piece has weight. The witness knows the meaning before the pieces arrive. The stutter lives in the distance between them. It is not empty. It is full of effort. [beat] To the room, the answer seems late. To the witness, the pieces are still moving.",
+   "tension": 0.22,
+   "energy": 0.32,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The sentence",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "road",
+     "hourglass"
+    ]
+   },
+   "place": "solo",
+   "say": "Then the sentence changes shape. [beat] A road bends. It becomes an hourglass. The sand is the stutter.",
+   "tension": 0.3,
+   "energy": 0.38,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The room",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "key"
+   },
+   "caption": [
+    "The key",
+    "patience opens the slow sentence"
+   ],
+   "say": "The turn is quiet. [beat] No one finishes the sentence for the witness. A key is not found in a lock. It is found in the room's patience. When the key fits, the slow sentence opens. [beat] The witness can go on. The room does not ask for speed. It asks for the sentence, piece by piece, until it is complete. The room listens.",
+   "tension": 0.42,
+   "energy": 0.34,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The room",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "caption": [
+    "Another way",
+    "meaning and mouth"
+   ],
+   "say": "The meaning has its way. [listen] The mouth is the witness's way.",
+   "tension": 0.45,
+   "energy": 0.36,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "witness",
+     "chair",
+     "sentence",
+     "stutter",
+     "key",
+     "listening"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "So the film ends where the chair began. [beat] The chair is still there. The sentence is still slow. The stutter is still there. [climax] The hearing is complete. The only witness has a stutter. [beat] It was heard, and that is enough. The listening stays.",
+   "tension": 0.55,
+   "energy": 0.62,
+   "brightness": 0.7
+  }
+ ],
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "mood": "that of the story",
+ "seed": 6184
+}

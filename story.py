@@ -4,7 +4,7 @@
  "voice": "bm_george", "speed": 0.92, "soloist": 1, "seed": 2,
  "pronounce": {"SRAM": "ˈɛsɹæm"},
  "scenes": [{"chapter": "Reasoning", "picture": "tree", "with": {...}, "camera": "out",
-             "say": "Words. [beat] More words.\n\nA new paragraph. [climax] After the great moment.",
+             "say": "Words. [beat] More words.\n\nA new paragraph. [climax] After the great moment.",       ([listen]: 9 s for what moves and is heard)
              "caption": ["Big", "smaller line", "smaller line"],
              "tension": 0.3, "energy": 0.4, "brightness": 0.4}]}
 """
@@ -76,7 +76,11 @@ def wrong(story):
             out.append(at + "'say' has no words")
             continue
         marks += say.count("[climax]")
-        out += [at + f"'{m}' in say: only [beat] and [climax]" for m in re.findall(r"\[[^\]]*\]", say) if m not in ("[beat]", "[climax]")]
+        out += [at + f"'{m}' in say: only [beat], [listen] and [climax]" for m in re.findall(r"\[[^\]]*\]", say) if m not in ("[beat]", "[listen]", "[climax]")]
+        if say.count("[listen]") > 1:
+            out.append(at + "[listen] at most once in a scene")
+        if re.search(r"\[listen\](\s|\[beat\])*\[climax\]|\[climax\](\s|\[beat\])*\[listen\]", say):
+            out.append(at + "words must stand between [listen] and [climax]: each is a silence of its own")
         if not isinstance(s.get("weather", []), list) or any(k not in weather.KINDS for k in s.get("weather", [])) or len(s.get("weather", [])) > 6:
             out.append(at + f"weather: a list of at most 6 of {', '.join(weather.KINDS)}")
         for k in ("exit", "enter"):

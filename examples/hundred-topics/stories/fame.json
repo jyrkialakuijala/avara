@@ -1,0 +1,148 @@
+{
+ "title": "Lifts and supermarkets",
+ "closing": "One song, and a life after it.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "performer",
+   "with": {
+    "what": "singer"
+   },
+   "place": "solo",
+   "say": "She was a one-hit singer. The song was hers, and it was enough. [beat] She had never asked for more.",
+   "tension": 0.1,
+   "energy": 0.18,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "The song goes out",
+   "picture": "flow",
+   "camera": "in",
+   "with": {
+    "sources": [
+     "one song"
+    ],
+    "targets": [
+     "lifts",
+     "supermarkets",
+     "strangers"
+    ]
+   },
+   "say": "Then it went out of her hands. It rode in the lifts of tall buildings. It played in supermarkets, over the tins and the flowers, while people chose what to buy. [beat] It had a life of its own, and it did not need her.",
+   "caption": [
+    "Everywhere",
+    "in lifts and supermarkets",
+    "and never with her"
+   ],
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The song goes out",
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   },
+   "say": "One evening, a lift between two floors. [listen] Her own voice, out of the ceiling. [beat] And she stood still, and let it pass her.",
+   "tension": 0.22,
+   "energy": 0.22,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The song goes out",
+   "picture": "field",
+   "with": {
+    "what": "endless"
+   },
+   "place": "background",
+   "points": [
+    "the aisles",
+    "the bread",
+    "the empty till"
+   ],
+   "say": "Then the shops again, at closing time, when the floor is clean. The same song over the aisles, over the bread, over the empty till. [beat] She stood with a basket, and bought nothing. The lights went half up, and nobody looked up.",
+   "exit": "fade",
+   "tension": 0.32,
+   "energy": 0.34,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "After",
+   "picture": "relic",
+   "camera": "in",
+   "with": {
+    "what": "amber"
+   },
+   "say": "People knew the song before they knew her. They asked for it in the street, by the till, and she smiled and said thank you. [beat] It went on without her, and she could not change a note of it.",
+   "caption": [
+    "One hit",
+    "the song everyone knows",
+    "the person nobody knows"
+   ],
+   "exit": "fade",
+   "tension": 0.44,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "After",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "flower",
+     "grass"
+    ]
+   },
+   "weather": [
+    "winter",
+    "spring"
+   ],
+   "place": "solo",
+   "say": "She did not sing for a long time. Winter came, and stayed. [beat] Then one spring morning, she sang again, quietly, to herself.",
+   "tension": 0.3,
+   "energy": 0.32,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the song",
+     "the singer",
+     "the lift",
+     "the supermarket",
+     "the silence",
+     "the singing"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "One song. One singer. [climax] A lift, a shop, and a loudspeaker in the dark. Then the silence, and the singing again. [beat] It was never only hers, and she was never only that.\n\nAnd the song went on, and so did she.",
+   "tension": 0.4,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 9093
+}

@@ -1,0 +1,124 @@
+{
+ "title": "The unmentioned",
+ "closing": "One subject. Never mentioned.",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "gathering",
+   "with": {
+    "what": "round_table"
+   },
+   "say": "In this family there is a table, and there is talk. [beat] They speak of the weather, of school, of the bread, of the long day and the short night. They speak of everything that can be said out loud. [beat] One subject is never mentioned. Nobody puts it into words, and nobody takes it away. It is simply not said.",
+   "caption": [
+    "One subject",
+    "is never mentioned"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The subject",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "exit": "fade",
+   "say": "It has a place in the house, as much as any of them. [beat] Nobody says its name, and nobody looks at it. It is there, and it is not spoken of. And the house goes on around it, as it always has, and as it always will.",
+   "caption": [
+    "A place",
+    "in the house,",
+    "never named"
+   ],
+   "tension": 0.2,
+   "energy": 0.26,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The subject",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "One evening, the child asks about it. [listen] Nobody answers.",
+   "caption": [
+    "A question",
+    "asked one evening;",
+    "nobody answers"
+   ],
+   "tension": 0.38,
+   "energy": 0.18,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The years",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "exit": "fade",
+   "say": "The years go by. [beat] The table is set again, and the talk returns, and the bread is baked. The subject is still not mentioned. [beat] The family goes on around it, and that is enough for all of them. Nothing is said, and nothing is lost.",
+   "caption": [
+    "The years",
+    "the table is set again;",
+    "the subject is not mentioned"
+   ],
+   "tension": 0.3,
+   "energy": 0.28,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The years",
+   "picture": "symbol",
+   "with": {
+    "thing": "lantern",
+    "word": ""
+   },
+   "place": "solo",
+   "say": "And it is still there, kept by the family. [beat] Nobody mentions it, and nobody lets it go.",
+   "tension": 0.25,
+   "energy": 0.24,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the family",
+     "the table",
+     "the talk",
+     "the years",
+     "the subject",
+     "the question"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "Now look at them together. [beat] The family, the table, the talk, and the years that pass over them. [climax] And the subject that is never mentioned. [beat] It is the one they all keep, and the one nobody names. It is the quiet subject, and it is the family, and it is the whole story.",
+   "tension": 0.45,
+   "energy": 0.46,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 5941
+}

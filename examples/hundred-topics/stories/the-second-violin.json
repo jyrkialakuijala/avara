@@ -1,0 +1,137 @@
+{
+ "title": "The second voice",
+ "closing": "Then both of them sang.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "Linux Libertine O",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "polarity",
+   "with": {
+    "left": "the first voice",
+    "right": "the second voice",
+    "shapes": [
+     "sun",
+     "moon"
+    ],
+    "lead": [
+     1,
+     1
+    ]
+   },
+   "say": "Two voices sang together. [beat] One always sang first. The other always sang the second voice, and was glad to.",
+   "caption": [
+    "Second voice",
+    "the voice that always",
+    "came after"
+   ],
+   "tension": 0.1,
+   "energy": 0.22,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The second voice",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "the first line",
+     "the answer",
+     "the pause",
+     "the next day"
+    ]
+   },
+   "say": "For a long time it went on like that. [beat] The first line, the answer, the pause, and then the next day, with the first line again. [beat] Nobody had ever written it down. It was simply how it was, and it was enough for both of them.",
+   "caption": [
+    "Always",
+    "the first line, the answer,",
+    "the pause, and again"
+   ],
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "One day",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then one day, in the middle of a line, it stopped. [beat] The second voice did not begin again.",
+   "tension": 0.3,
+   "energy": 0.18,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "After",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "say": "\n\nThe voice that had always sung first went on alone. [beat] It sang the first line, and waited for the second to come after it. [beat] Nothing came. The calling went on and on over the silence, and nobody answered it, and it did not know what else to do.",
+   "caption": [
+    "Alone",
+    "the first voice, calling,",
+    "with nothing after it"
+   ],
+   "tension": 0.45,
+   "energy": 0.32,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "After",
+   "picture": "ways",
+   "with": {
+    "what": "funicular",
+    "end": "revelation"
+   },
+   "say": "Then the one that had stopped drew a breath, and sang a line that nobody had given it. [listen] And the other one heard it, and answered after it.",
+   "caption": [
+    "A new line",
+    "sung by the one",
+    "that had stopped"
+   ],
+   "tension": 0.5,
+   "energy": 0.42,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the first voice",
+     "the second voice",
+     "the day it stopped",
+     "the silence",
+     "a line of its own"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "Two voices had always made one sound. [beat] One of them only ever answered. [beat] Then the answering stopped, and the silence had a line of its own. [climax] And now they sing, each in the place the other left. Nobody is the second voice now. [beat] There are only two voices, and both of them sing, and the sound is full, and it goes on.",
+   "tension": 0.3,
+   "energy": 0.48,
+   "brightness": 0.75
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 5776
+}

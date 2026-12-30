@@ -51,7 +51,7 @@ It is here to begin from, not to choose from. If every film takes the same scene
 - **Destruction is funnier when it grows.** Few stones, more stones, all of them. Let what was shot go back to its place and stay lit: the concepts are what one shall remember, not the heap.
 - **A fold must mean something.** Fold the old page to what the next sentence is about: a boat for trade, a crane for peace. The real one appears on top of the paper, and the paper goes away behind it. A paper shape that only turns into another shape says nothing. The old picture has to be ready before somebody takes its page.
 
-## The scenes (229)
+## The scenes (235)
 
 ### `absorbed`
 
@@ -2059,6 +2059,58 @@ Decisions, plans, search, causes and consequences, evolution, descent.
 
 ```json
 {"picture": "tree", "with": {"root": "the question", "bad": "a shortcut", "good": "cause and effect"}}
+```
+
+### `ways`
+
+Funicular: an exchange, trading places, roles reversed, a swap, give and take, a balance, one rises because another sinks; journey: a journey, parting and meeting again, two ways to one place, an open question, a search. end, for journey: question (it stays open), journey, happy, sad, revelation (something great is understood). The way is heard only while nobody speaks: a sentence, [listen], a sentence.
+
+**each-takes-the-others-place**: two cars on one rope trade places: an exchange, a swap, roles reversed, give and take, balance *Both hang on the same rope, so neither can move without the other; the two instruments cross at the very moment when the cars do.*
+
+![each-takes-the-others-place](each-takes-the-others-place.jpg)
+
+```json
+{"picture": "ways", "with": {"what": "funicular"}}
+```
+
+**two-ways-and-a-signpost**: they part, meet again higher up, and do not know which way to go: a question, doubt, a decision, a search *The way ends higher than it began, and so does the music, which stays open.*
+
+![two-ways-and-a-signpost](two-ways-and-a-signpost.jpg)
+
+```json
+{"picture": "ways", "with": {"what": "journey", "end": "question"}}
+```
+
+**two-ways-to-one-lamp**: two people take different ways and arrive at the same place in the evening: a journey, coming home, patience
+
+![two-ways-to-one-lamp](two-ways-to-one-lamp.jpg)
+
+```json
+{"picture": "ways", "with": {"what": "journey", "end": "journey"}}
+```
+
+**they-meet-under-blossoms**: a reunion, a happy end, spring, joy after a long way *The tree waits all the time and blooms only when both are there.*
+
+![they-meet-under-blossoms](they-meet-under-blossoms.jpg)
+
+```json
+{"picture": "ways", "with": {"what": "journey", "end": "happy"}}
+```
+
+**they-meet-in-the-rain**: a sad journey, a farewell, disappointment, being together and still apart *They arrive at the same place and leave a gap between them.*
+
+![they-meet-in-the-rain](they-meet-in-the-rain.jpg)
+
+```json
+{"picture": "ways", "with": {"what": "journey", "end": "sad"}}
+```
+
+**the-moon-comes-up**: a revelation, understanding at last, awe, something great that was there all the time *The day has to go first; the moon rises from behind the hills that one has looked at all the time.*
+
+![the-moon-comes-up](the-moon-comes-up.jpg)
+
+```json
+{"picture": "ways", "with": {"what": "journey", "end": "revelation"}}
 ```
 
 ### `work`

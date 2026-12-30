@@ -1,0 +1,135 @@
+{
+ "title": "The last tree",
+ "closing": "The tree is gone. The axe is held.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "tree",
+   "with": {
+    "wrong_turn": true,
+    "root": "the last tree",
+    "good": "shade",
+    "bad": "the axe"
+   },
+   "say": "Before the story began, there was one tree at the edge of the people. [beat] It was the last tree. They looked at it, and they saw shade, and they saw what shade could hide. [beat] They also saw an axe. No one knew that seeing was already a decision.",
+   "caption": [
+    "One tree",
+    "the last shade",
+    "and the thought of an axe"
+   ],
+   "tension": 0.15,
+   "energy": 0.25,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The cut",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "tree",
+     "axe",
+     "fire"
+    ],
+    "way": "burst",
+    "motion": "turn",
+    "matter": "shards"
+   },
+   "say": "The cut began carefully. [beat] The tree became an axe. The axe became a log. The log became fire. [beat] Nothing was wasted. The cut had precision, and it had pain. The shade became wood, and wood became division, and division became fuel.",
+   "caption": [
+    "The cut",
+    "shade becomes wood",
+    "wood becomes fuel"
+   ],
+   "tension": 0.35,
+   "energy": 0.4,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The cut",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "The axe could fall. [beat] Or it could be held. [listen] One hand chose to hold.",
+   "tension": 0.45,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The hold",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   },
+   "say": "The held axe did not strike. [beat] The people heard it anyway. [beat] The air became safe.",
+   "caption": [
+    "Silent",
+    "the axe is held",
+    "no one swings it"
+   ],
+   "tension": 0.5,
+   "energy": 0.35,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The hold",
+   "picture": "remains",
+   "with": {
+    "what": "stump"
+   },
+   "exit": "fade",
+   "say": "When the work was done, the people went back. [beat] Only the stump remained, and the hand that held the axe. [beat] The stump kept its wound. The hand kept its pause. No one spoke. The end was complete, and the end was not an ending. The axe was still held, so the cut would not become a second cut.",
+   "caption": [
+    "What remains",
+    "a stump and a hand",
+    "the pause that holds"
+   ],
+   "tension": 0.55,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the last tree",
+     "the axe",
+     "the people",
+     "the cut",
+     "the stump",
+     "the hand"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "Now look at them together. [climax] They are one matter. [beat] They are the last tree, the axe, the cut, the stump, and the hand. It is a small story about one matter. The people cut down the last tree. Somebody must hold the axe. And because the axe is held, the story can end.",
+   "tension": 0.7,
+   "energy": 0.6,
+   "brightness": 0.75
+  }
+ ],
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "mood": "that of the story",
+ "seed": 8555
+}

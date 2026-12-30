@@ -1,0 +1,125 @@
+{
+ "title": "The Teacup",
+ "closing": "A cup, a song, a boat.",
+ "voice": "bf_emma",
+ "speed": 0.88,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "symbol",
+   "place": "solo",
+   "with": {
+    "thing": "cup",
+    "word": "teacup"
+   },
+   "say": "This is imaginary. The boat is filling. Somebody has a teacup. [beat] It is enough to begin.",
+   "tension": 0.08,
+   "energy": 0.18,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "The work",
+   "camera": "in",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "lift",
+     "tip",
+     "pour"
+    ]
+   },
+   "caption": [
+    "The cup",
+    "lift, tip, pour;",
+    "the work goes on"
+   ],
+   "say": "The work is not grand. It is only lift, tip, pour. [beat] The cup fills, empties, and fills again. Each small return keeps the boat afloat. The cup is small, but the hand is steady.",
+   "tension": 0.18,
+   "energy": 0.3,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The work",
+   "picture": "sound",
+   "with": {
+    "what": "ridges"
+   },
+   "caption": [
+    "The song",
+    "not a command",
+    "only rhythm"
+   ],
+   "say": "Then the singing begins. It is not a command to the sea. It is a melody carried by hand and breath. [beat] The water answers only with water, but the rhythm enters the work. The cup keeps its pace, and the body keeps the cup.",
+   "tension": 0.32,
+   "energy": 0.38,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The way",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "caption": [
+    "The way",
+    "the sea and the song",
+    "make one path"
+   ],
+   "say": "The sea has a way. The song has another. [listen] They meet in the boat, and the way is made.",
+   "tension": 0.45,
+   "energy": 0.42,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The way",
+   "picture": "shore",
+   "caption": [
+    "The shore",
+    "the boat rests",
+    "the cup is empty"
+   ],
+   "say": "The boat comes to rest. [beat] The cup is empty, and the singing is over.",
+   "tension": 0.35,
+   "energy": 0.32,
+   "brightness": 0.55
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "boat",
+     "teacup",
+     "singing",
+     "water",
+     "shore"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "Step back now, and the whole picture becomes small. [beat] There is the boat, taking on water. There is the teacup, small enough to hold in one hand. There is the singing, which does not argue with the sea but keeps going. [climax] The boat is saved by work, and by a song that makes the work bearable. [beat] What remains is not a rescue, but a picture: someone alone, refusing to let the water have the last word. The cup is empty. The shore is near. The song is still in the air.",
+   "tension": 0.55,
+   "energy": 0.48,
+   "brightness": 0.78
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4572
+}

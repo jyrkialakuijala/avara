@@ -78,7 +78,7 @@ LIGHTS = '''  // The lights of a film (avara/lights.py): each a note, its instru
   }
   // The levels of a picture (avara/levels.py), in the same rows, with -(number of the run) as the last: the chord that sounds when a run begins, moved by
   // so many semitones (1/12 octave, whatever the scale). The length is then the number of the note in the chord. The harmony stays until the run is over.
-  struct Rung { int id = 0, classes = 0; double until = -1, chord[3] = {}, shift = 0, gain = 1; } rung;
+  struct Rung { int id = 0, classes = 0; double until = -1, chord[3] = {}, shift = 0, gain = 1; int from = 0; } rung;  // (from: the note of the chord where a journey sets out)
   bool stepping() const { return plan.at < rung.until; }
   double rungHz(int note) const { return 220 * std::exp2(rung.chord[note % rung.classes] + note / rung.classes + rung.shift / 12); }
   void rungBegin(size_t at) {
@@ -93,12 +93,26 @@ LIGHTS = '''  // The lights of a film (avara/lights.py): each a note, its instru
     }
     for (int i = 0; i < rung.classes; ++i) rung.chord[i] = have[0] + (have[i] - have[0] - std::floor(have[i] - have[0]));  // (over the root, from low to high)
     std::sort(rung.chord, rung.chord + rung.classes);
+    rung.from = 0;
+    if (lit[at + 6] >= 600) {  // (avara/journey.py: it sets out from the note of the chord from which its end, too, belongs to the chord as well as it can)
+      double least = 1e9;
+      for (int i = 0; i < rung.classes; ++i) {
+        double cost = 0.01 * i;
+        for (size_t k = at; k < lit.size(); k += 8) if (int(-lit[k + 7]) == rung.id && lit[k] > rung.until - 1.01) {
+          double near = 1;
+          for (int j = 0; j < rung.classes; ++j) near = std::min(near, cyclic(rung.chord[i] + lit[k + 2] / 12 - rung.chord[j]));
+          cost += near;
+        }
+        if (cost < least) least = cost, rung.from = i;
+      }
+    }
   }
   void rungNote(const float* e) {
-    const bool wedge = e[6] >= 100;  // (avara/width.py: a voice so many semitones from the chord's root between 392 and 784 Hz, or with 200 and more an octave lower, 300 and more half an octave; the chord itself stays, and the lights with it)
+    const bool wedge = e[6] >= 100;  // (avara/width.py, swap.py and journey.py: a voice so many semitones from the chord's root between 392 and 784 Hz, or with 200 and more an octave lower, 300 and more half an octave, 400 and more from 350 Hz; the chord itself stays, and the lights with it)
     if (!wedge) rung.shift = e[2];
-    double hz = rungHz(wedge ? 0 : std::clamp(int(e[6]), 0, 11));
-    if (wedge) hz *= std::exp2(std::ceil(std::log2((e[6] >= 300 ? 277 : e[6] >= 200 ? 196 : 392) / hz)) + e[2] / 12);
+    const int place = int(e[6]) / 100 % 5;  // (500 more: from rung.from)
+    double hz = rungHz(wedge ? e[6] >= 600 ? rung.from : 0 : std::clamp(int(e[6]), 0, 11));
+    if (wedge) hz *= std::exp2(std::ceil(std::log2((place == 4 ? 350 : place == 3 ? 277 : place == 2 ? 196 : 392) / hz)) + e[2] / 12);
     const double lasts = wedge ? std::fmod(double(e[6]), 100.0) : 0;  // (s; 0: it rings out)
     double away = 9;
     const Tone* t = toneFor(std::clamp(int(e[1]), 0, int(kPlayers) - 1), hz, false, &away);

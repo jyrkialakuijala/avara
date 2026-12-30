@@ -1,0 +1,126 @@
+{
+ "title": "The empty chair",
+ "closing": "Behind the piles of newspapers.",
+ "voice": "bf_emma",
+ "speed": 0.88,
+ "soloist": 1,
+ "character": "fine",
+ "font": "Linux Libertine O",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "layers",
+   "with": {
+    "layers": [
+     "newspapers",
+     "newspapers",
+     "newspapers"
+    ]
+   },
+   "say": "Newspapers come into this room. [beat] They are not read, and not put away. They are piled, and they pile again, until the room is nothing but paper. [beat] Nobody counts them any more. They stand there, and grow, and take the light away from the far side of the room.",
+   "caption": [
+    "Newspapers",
+    "piled, until the room is paper"
+   ],
+   "tension": 0.14,
+   "energy": 0.22,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The room",
+   "picture": "cloud",
+   "with": {
+    "inside": "the newspapers",
+    "outside": "behind the piles"
+   },
+   "exit": "fade",
+   "say": "Everything the room knows comes in paper, the same, every day, in the same place. [beat] That is the known: bright, close, and small. [beat] Behind it, in the dark, something else stands. The room does not look at it, and the light does not go there.",
+   "caption": [
+    "The known",
+    "what comes every day"
+   ],
+   "tension": 0.2,
+   "energy": 0.26,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The chair",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "Behind the piles, one chair. [beat] Empty. [beat] Nobody moves it.",
+   "tension": 0.3,
+   "energy": 0.18,
+   "brightness": 0.26
+  },
+  {
+   "chapter": "The chair",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "One way goes on with the newspapers, from pile to pile, and never stops. [listen] The other way stays behind the piles, at the empty chair, and does not move.",
+   "caption": [
+    "Two ways",
+    "one stays at the chair"
+   ],
+   "tension": 0.34,
+   "energy": 0.28,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The end",
+   "camera": "in",
+   "picture": "clock",
+   "with": {
+    "what": "hourglass"
+   },
+   "exit": "fade",
+   "say": "Then one more comes. [beat] After it, none. The last newspaper lies on the top of the pile, and then the room is quiet. [beat] The piles do not fall down. They only stand there, and grow old, and are no longer news, and the chair is still behind them.",
+   "caption": [
+    "The last",
+    "one more, and then nothing"
+   ],
+   "tension": 0.42,
+   "energy": 0.3,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "newspapers",
+     "piles",
+     "behind",
+     "chair",
+     "empty",
+     "room"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "The newspapers were many. [beat] The chair was one.\n\n[climax] What stands behind the piles is what stays. [beat] The room is quiet now. The empty chair is the whole of it, and everything else is only paper.",
+   "tension": 0.5,
+   "energy": 0.46,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8296
+}

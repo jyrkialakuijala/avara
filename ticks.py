@@ -3,7 +3,8 @@
 A picture says so while it draws: v.tick(count, x, y, kind). count grows by one from element to element; each whole number that it passes is a strike, at the
 very time when it is passed, also between two frames. kind: wood, marimba, xylophone, card, stone, drum, clap, bell,
 or for a clock: clock (wood blocks), clock-agogo, clock-cowbell; or level: a generation, an iteration, played as a chord that moves by semitones (levels.py);
-or width: something narrows or widens, with count = width.COUNT * its width, 0 .. 1 (width.py). height (0 .. 1), if given, is the pitch; else y is.
+or width: something narrows or widens, with count = width.COUNT * its width, 0 .. 1 (width.py); or swap: two things change places, with count = swap.COUNT * how far, 0 .. 1 (swap.py); or question, journey, journey-happy, journey-sad,
+revelation: two set out from one place, go far and meet again, with count = journey.COUNT * how far on the way, 0 .. 1 (journey.py). height (0 .. 1), if given, is the pitch; else y is.
 
 The picture only says what happens when. Pajupilli plays it, all of it, in the ambient music: this writes the score (work/strikes.txt), and engine/strikes.mjs gives it to
 the engine, where its own models of wood blocks, agogo, cowbell, claves, triangle, congas, claps and a shaker are struck in the same room and in the chord that sounds.
@@ -25,7 +26,9 @@ import zlib
 
 import numpy as np
 
+import journey
 import levels
+import swap
 import width
 from rng import Rng
 
@@ -35,7 +38,7 @@ JUMP = 4                             # more elements than this in one frame: no 
 TIRED, REST = 7.0, 5.0               # dB lower in the end when they go on and on; s, to be fresh again
 LEVEL = -3.0                         # dB, beside a strong light
 # who plays it: an instrument of pajupilli and its strokes from low to high (engine/percussion.py), or a pitch range in Hz for those of the orchestra (their number in engine.cc)
-STEPS = "level", "width"             # not struck: they have a score of their own
+STEPS = "level", "width", "swap", *journey.KINDS      # not struck: they have a score of their own
 PLAYS = {"wood": ("wood-blocks", ("low", "high")), "stone": ("claves", ("high",)), "card": ("shaker", ("high",)), "drum": ("conga", ("low", "mid", "high")), "clap": ("hand-clap", ("high",)),
          "bell": ("triangle", ("high",)), "clock": ("wood-blocks", ("low", "high")), "clock-agogo": ("agogo", ("low", "high")), "clock-cowbell": ("cowbell", ("low", "high")),
          "marimba": (13, (240, 760)), "xylophone": (14, (620, 1900))}
@@ -144,10 +147,14 @@ def write(folder):
     some, seed = record(film), film.story.get("seed", 1)
     moving = [z[:2] for z in zooms.plan_zooms(film.story, film.plan, films.LEAVE, films.ARRIVE) if z[3] != "fade"]      # (a zoom that moves the harmony itself: no second one beside it)
     some = [x for x in some if x[4] not in STEPS or not any(a <= x[0] <= b for a, b in moving)]
-    those = lambda kind: [(*x[:6], f"{x[6]} {sum(s['start'] <= x[0] for s in film.scenes)}") for x in some if x[4] == kind]      # (each scene has its own run)
+    those = lambda *kinds: [(*x[:6], f"{x[4]} {x[6]} {sum(s['start'] <= x[0] for s in film.scenes)}") for x in some if x[4] in kinds]      # (each scene has its own run)
     climbs = levels.runs(those("level"))
-    wedges = [q for q in levels.runs(those("width")) if all(q[-1][0] + 1.5 < c[0][0] or c[-1][0] + 1.5 < q[0][0] for c in climbs)]      # (there is one harmony: the levels hold it)
-    rows = *score([x for x in some if x[4] not in STEPS], seed), sorted((up := levels.score(those("level"), seed)) + width.score(wedges, seed, len(climbs) + 1, {x[1] for x in up}))
+    beside = lambda runs, others: [q for q in runs if all(q[-1][0] + 1.5 < c[0][0] or c[-1][0] + 1.5 < q[0][0] for c in others)]      # (there is one harmony, and one of them holds it)
+    up, before = levels.score(those("level"), seed), climbs
+    for score_of, kinds in ((journey.score, journey.KINDS), (swap.score, ("swap",)), (width.score, ("width",))):
+        mine = beside(levels.runs(those(*kinds)), before)
+        up, before = up + score_of(mine, seed, len(before) + 1, {x[1] for x in up}), before + mine
+    rows = *score([x for x in some if x[4] not in STEPS], seed), sorted(up)
     for name, lines in zip(("strikes.txt", "strike-notes.txt", "levels.txt"), rows):
         path = os.path.join(work, name)
         if lines:

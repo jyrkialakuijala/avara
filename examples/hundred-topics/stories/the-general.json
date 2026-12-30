@@ -1,0 +1,128 @@
+{
+ "title": "The Strange Sum",
+ "closing": "He keeps the strange sum.",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "comb",
+   "with": {
+    "what": "rods",
+    "count": 12
+   },
+   "say": "This is an imaginary short film. [beat] A general comes to the winners. He has to count them. He walks along them, and each takes its turn in the count. [beat] The rows are plain. The task seems plain enough.",
+   "caption": [
+    "The general",
+    "a task",
+    "he counts the winners"
+   ],
+   "tension": 0.16,
+   "energy": 0.32,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "Counting",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "first count",
+     "again",
+     "same sum",
+     "open ring"
+    ]
+   },
+   "say": "He looks at the winners again. He counts again. [beat] A count should settle. It should give the same sum when the same winners stand before him. But the second count turns back to the first, and the first turns back to the second. \n\nThe more he counts, the less the sum becomes his.",
+   "caption": [
+    "The ring",
+    "the count turns back",
+    "and will not close"
+   ],
+   "tension": 0.28,
+   "energy": 0.36,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The sum",
+   "picture": "knot",
+   "with": {
+    "what": "trefoil"
+   },
+   "say": "The sum comes out strange. [beat] It cannot be pulled straight. It has no edge that he can hold.",
+   "caption": [
+    "Strange sum",
+    "it cannot be pulled straight"
+   ],
+   "tension": 0.46,
+   "energy": 0.24,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The sum",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "The count and the winners part. [listen] The strange sum is what neither can hold.",
+   "caption": [
+    "Parting",
+    "the count and the winners",
+    "the sum waits between"
+   ],
+   "tension": 0.58,
+   "energy": 0.2,
+   "brightness": 0.24
+  },
+  {
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "He does not throw the strange sum away. [beat] He lets it become a small moment, closed and bright, that he can carry. It is not a victory, and he does not ask it to be so. He keeps it, because the count has brought him here. The light is small, but it does not go out.",
+   "caption": [
+    "Kept",
+    "a small moment",
+    "closed and bright"
+   ],
+   "tension": 0.44,
+   "energy": 0.34,
+   "brightness": 0.46
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "general",
+     "winners",
+     "counting",
+     "strange sum"
+    ],
+    "groups": [
+     2,
+     2
+    ]
+   },
+   "say": "The general counts the winners. [climax] The strange sum is the matter. [beat] It is not solved, and it does not need to be. It belongs to the general, to the winners, and to the counting itself. [beat] Step back, and they become a constellation. They are the whole of the matter.",
+   "tension": 0.55,
+   "energy": 0.68,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 1974
+}

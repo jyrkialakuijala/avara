@@ -1,0 +1,127 @@
+{
+ "title": "The same half",
+ "closing": "The work is one.",
+ "voice": "bf_emma",
+ "speed": 0.92,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "globe",
+   "say": "It is an imagined story. [beat] Two scientists, on two continents, solve the same half of one question. [beat] They have never met. Neither knows that the other is working on it. The question is old. The half is small. But it is the same half, twice. Twice, in two rooms far apart, under two different skies.",
+   "caption": [
+    "The same half",
+    "an imagined story",
+    "two scientists"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The half",
+   "picture": "morph",
+   "place": "solo",
+   "with": {
+    "shapes": [
+     "key",
+     "lock"
+    ]
+   },
+   "say": "The half is a key. [beat] It fits no lock. [beat] Each of them holds the same key, in a different hand.",
+   "tension": 0.15,
+   "energy": 0.22,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The half",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "a guess",
+     "a test",
+     "a failure",
+     "again"
+    ]
+   },
+   "say": "Alone, each of them works. [beat] A guess, and a test. A failure, and the same beginning again. And again, and again, until the half gives way. [beat] Neither of them knows how long it takes, or that the other is close, or that the other solves the same half.",
+   "caption": [
+    "The work",
+    "a guess, a test",
+    "and the beginning again"
+   ],
+   "tension": 0.25,
+   "energy": 0.4,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The turn",
+   "picture": "puzzle",
+   "camera": "in",
+   "with": {
+    "word": "the same"
+   },
+   "say": "Then each of them reaches the end of their half. [beat] And the shape is the same. [beat] Neither knows that the other has it yet. The way there was different. The shape was not. But the shape was waiting for them both, all along.",
+   "caption": [
+    "The turn",
+    "the shape is the same",
+    "for both of them"
+   ],
+   "tension": 0.35,
+   "energy": 0.45,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The turn",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "say": "Two ways leave the same question, and neither traveller knows the other. [listen] They arrive at the same answer.",
+   "caption": [
+    "Two ways",
+    "they arrive at",
+    "the same answer"
+   ],
+   "tension": 0.5,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "two scientists",
+     "two continents",
+     "the same half",
+     "the work",
+     "the two ways",
+     "the same answer"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "Two strangers, on two continents. They never met.\n\n[climax] The half is solved, and the work is one. [beat] And neither of them ever knew that it was the same half. But the half was never theirs alone.",
+   "tension": 0.6,
+   "energy": 0.48,
+   "brightness": 0.8
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 81
+}

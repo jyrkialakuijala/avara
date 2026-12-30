@@ -1,0 +1,145 @@
+{
+ "title": "Time at Interest",
+ "closing": "One chair stays empty.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "blueprint",
+   "place": "solo",
+   "with": {
+    "what": "clock",
+    "name": "the lending clock",
+    "note": "it lends time"
+   },
+   "say": "The company kept one clock in its hall. [beat] It was a plain machine, until the day it began to lend time to anyone who would sign.",
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The loan",
+   "camera": "in",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the company clock"
+    ],
+    "targets": [
+     "borrowers",
+     "interest"
+    ]
+   },
+   "say": "At first the loan seemed kind. The company lent from the clock, and small minutes went out to waiting hands. [beat] Every borrower signed a promise, and the promise came back as interest. The company kept the ledger, and the clock kept the count.",
+   "caption": [
+    "The loan",
+    "time is handed over"
+   ],
+   "tension": 0.18,
+   "energy": 0.32,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The loan",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "bread",
+     "hourglass"
+    ],
+    "way": "flow",
+    "motion": "turn",
+    "matter": "dust"
+   },
+   "say": "The borrowed hours were spent like bread, and the hourglass emptied like sand. [beat] No one saw the cost. The company called it use; the borrowers called it life. They spent the morning, the afternoon, and the quiet evening after work.\n\nThen the sand stopped coming.",
+   "caption": [
+    "Spent",
+    "like bread, like sand"
+   ],
+   "tension": 0.28,
+   "energy": 0.38,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The loan",
+   "picture": "dryland",
+   "with": {
+    "what": "well"
+   },
+   "say": "Interest is quiet. It does not knock. [beat] It only drinks. The company called the well a resource, but the borrowed water ran lower each day. Bucket after bucket, the rope went down, and no one thought to stop. The well asked for nothing, which made it easy to borrow from.",
+   "caption": [
+    "Interest",
+    "it only drinks"
+   ],
+   "tension": 0.42,
+   "energy": 0.44,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The end",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "At the turn, two left the same door, each choosing a road, and the company waited with its clock. [listen] Only one road came back to the company.",
+   "caption": [
+    "Two roads",
+    "only one came back"
+   ],
+   "tension": 0.52,
+   "energy": 0.34,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The end",
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "chair"
+   },
+   "say": "When the interest was due, the chair stood empty. [beat]",
+   "tension": 0.58,
+   "energy": 0.3,
+   "brightness": 0.28
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "company",
+     "clock",
+     "borrowed time",
+     "interest",
+     "empty chair"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "The company still has its clock. [beat] Time still returns with interest. [climax] And one chair stays empty.\n\nThat is the whole story, and it is not yet finished.",
+   "tension": 0.68,
+   "energy": 0.48,
+   "brightness": 0.55
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 1881
+}

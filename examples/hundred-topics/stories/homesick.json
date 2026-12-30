@@ -1,0 +1,116 @@
+{
+ "title": "One soup",
+ "closing": "The bowl is still warm.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "globe",
+   "say": "This is an imagined short film, and nothing in it has a name. [beat] An immigrant arrives with one memory: a soup that was always right. In a new kitchen, the pot is set on the fire, and the beginning is only heat. The heat is not enough.",
+   "caption": [
+    "One soup",
+    "an imagined beginning"
+   ],
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The pot",
+   "picture": "gathering",
+   "with": {
+    "what": "soup"
+   },
+   "say": "The soup simmers, and the kitchen becomes a small country of steam. [beat] They taste it with a spoon, stir it, and taste it again. The flavor is close, but never the one. The pot does not ask why. So they begin again, because beginning is possible only while the pot is warm. The kitchen waits with them.",
+   "caption": [
+    "Not yet",
+    "the flavor is close"
+   ],
+   "tension": 0.2,
+   "energy": 0.28,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The pot",
+   "picture": "spiral",
+   "with": {
+    "now": "the new kitchen",
+    "past": "the old kitchen"
+   },
+   "say": "The old kitchen is not a place they can enter. [beat] It is a spiral of taste: the first taste at the outer light, the new taste nearer the center. Each attempt turns the same circle, and the circle grows smaller. No taste is ever finished. The ache returns.",
+   "caption": [
+    "Spiral",
+    "the circle grows smaller"
+   ],
+   "tension": 0.3,
+   "energy": 0.32,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The search",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "One night the smell leaves the pot, crosses the floor, and goes through the door into the dark. [listen] Two ways appear, the old way and the new way, and the soup waits for them to choose while the door stays open. Nothing is tasted yet.",
+   "caption": [
+    "Two ways",
+    "the old way and the new way"
+   ],
+   "tension": 0.42,
+   "energy": 0.38,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The search",
+   "place": "solo",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "At the table, one chair is drawn out.\n\n[beat] They set the bowl down, and no one calls.",
+   "tension": 0.25,
+   "energy": 0.2,
+   "brightness": 0.32
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "soup",
+     "pot",
+     "spoon",
+     "chair",
+     "kitchen",
+     "home"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "The soup was never the missing thing. [climax] It was the table around it. [beat] The light remains.",
+   "tension": 0.45,
+   "energy": 0.49,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 6673
+}

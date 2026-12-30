@@ -1,0 +1,123 @@
+{
+ "title": "The old address",
+ "closing": "Nothing restored. Everything kept.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "machine",
+   "with": {
+    "which": "68000"
+   },
+   "say": "The house is quiet. [beat] The hacker sits down at a machine they still know by heart, and types an address from a room they have not seen in years. [beat] Nothing happens for a long time. Then the archive answers, and lets them in.",
+   "caption": [
+    "An old address",
+    "typed after many years"
+   ],
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.2
+  },
+  {
+   "chapter": "Inside",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "Inside, they expected everything at once. [beat] What they found was one small moment, held in amber. It was safe there. It was also stuck, and they had no way to lift it out.",
+   "caption": [
+    "One moment",
+    "held in amber",
+    "safe, and stuck"
+   ],
+   "tension": 0.15,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Inside",
+   "picture": "overwrite",
+   "with": {
+    "old": "what it remembered",
+    "new": "who they had to be"
+   },
+   "say": "But the rest of the archive was not empty. [beat] It had been written over, cell by cell, by their own hands, years ago, when they needed to be someone else. [beat] The old pattern is still underneath. It does not come back, and it does not ask to be found, and it does not blame them.",
+   "caption": [
+    "Overwritten",
+    "by their own hands",
+    "years ago"
+   ],
+   "exit": "fade",
+   "tension": 0.35,
+   "energy": 0.35,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "Halfway",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   },
+   "say": "The child comes up the rope. [beat] The adult goes down. [listen] They meet halfway, and the stone opens in their hands.",
+   "caption": [
+    "Halfway",
+    "the two of them",
+    "meet"
+   ],
+   "tension": 0.45,
+   "energy": 0.4,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "Halfway",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "A small room. [beat] A chair, and no one in it. [beat] They leave it as it is.",
+   "place": "solo",
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.25,
+   "brightness": 0.35
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the hacker",
+     "the child",
+     "the archive",
+     "the amber",
+     "the room",
+     "the chair"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "A hacker, a child, a room, a chair, a piece of amber, one night. [beat] They were never separate things. [climax] The archive was never closed. It was only waiting.\n\nAnd the hacker, at last, leaves the light on, for the child, and for anyone who remembers.",
+   "tension": 0.4,
+   "energy": 0.6,
+   "brightness": 0.65
+  }
+ ],
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "mood": "that of the story",
+ "seed": 9153
+}

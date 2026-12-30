@@ -1,0 +1,121 @@
+{
+ "title": "Almost a Sun",
+ "closing": "A cloud of gas, and the light it almost became.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "field",
+   "with": {
+    "what": "clouds"
+   },
+   "place": "solo",
+   "say": "At the beginning, a cloud of gas. [beat] It is imaginary, alone, and not yet a sun.",
+   "tension": 0.08,
+   "energy": 0.12,
+   "brightness": 0.1
+  },
+  {
+   "chapter": "The almost sun",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "cloud",
+     "hourglass",
+     "sun"
+    ],
+    "way": "whirl",
+    "motion": "turn",
+    "matter": "dust"
+   },
+   "caption": [
+    "Almost a sun",
+    "the cloud gathers",
+    "for one held breath"
+   ],
+   "say": "Then the cloud begins to gather. [beat] It turns inward, cloud becoming hourglass, hourglass becoming a small sun. [beat] The gas tightens as if it has remembered a plan. For one held breath, it is almost a sun. The dark steps back, but does not leave.",
+   "tension": 0.2,
+   "energy": 0.25,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The almost sun",
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   },
+   "caption": [
+    "Two ways",
+    "one rises, one falls",
+    "the cloud cannot hold both"
+   ],
+   "say": "Two ways open from the almost sun. [listen] One rises and becomes a sun, the other falls back to cloud.",
+   "tension": 0.35,
+   "energy": 0.18,
+   "brightness": 0.2
+  },
+  {
+   "chapter": "The almost sun",
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "caption": [
+    "Borrowed light",
+    "a candle instead",
+    "of the sun it almost was"
+   ],
+   "say": "The cloud cannot hold the whole sun. [beat] So it keeps a candle instead. [beat] A thin flame, a borrowed light, small enough to carry and warm enough to remember. It is not the sun it almost was, but it is real in the dark. The candle does not compete with the sun; it only answers the cold. It does not shout. It does not prove anything. It only makes a small room of light around itself, and the cloud rests there.",
+   "tension": 0.28,
+   "energy": 0.15,
+   "brightness": 0.18
+  },
+  {
+   "chapter": "The trace",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then the flame goes out. [beat] The dark closes over the trace.",
+   "tension": 0.4,
+   "energy": 0.2,
+   "brightness": 0.12
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "cloud",
+     "gas",
+     "sun"
+    ],
+    "groups": [
+     3
+    ]
+   },
+   "say": "It was never a sun. [climax] It was the cloud that almost became one. [beat] And the dark kept the shape of missing it. [beat] This is the whole story: a cloud of gas, an imaginary sun, and the light that stayed almost enough. No one comes to finish it. No hand names it. But the picture remains, and the music carries what the cloud could not.",
+   "tension": 0.5,
+   "energy": 0.65,
+   "brightness": 0.7
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 1550
+}

@@ -1,0 +1,121 @@
+{
+ "title": "The keeper",
+ "closing": "Anger kept and fed.",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "cage"
+   },
+   "say": "It is only imagined. A person has anger. [beat] They do not cast it out, and they do not let it run wild. They look at it, and it looks back. They make a place for it. They call it theirs, and they keep it close.",
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The feeding",
+   "camera": "in",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "offer",
+     "take",
+     "swallow",
+     "want"
+    ]
+   },
+   "say": "Then comes the feeding. [beat] At first it seems kind, almost gentle. A little is given, and the animal takes it quietly. But waiting teaches the hand to return. What was once a choice becomes a habit. The person feeds it because it expects.",
+   "caption": [
+    "Feed",
+    "a routine that returns"
+   ],
+   "tension": 0.22,
+   "energy": 0.34,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The feeding",
+   "picture": "dryland",
+   "place": "solo",
+   "with": {
+    "what": "well"
+   },
+   "say": "The feeding has a cost. [beat] The person gives from what they have. At first there is plenty. Then the supply is lower. The well within them sinks, bucket by bucket. They still draw. They still pour. They do not stop.",
+   "tension": 0.38,
+   "energy": 0.28,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The feeding",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "snail",
+     "owl"
+    ],
+    "way": "flow",
+    "motion": "stretch",
+    "matter": "threads"
+   },
+   "say": "Fed, the animal changes.\n\nWhat began as a snail wakes as an owl.\n\nIt is larger now, and it expects. Its eyes are open in the dark. The person must keep offering, because the shape will not return to a smaller shape.",
+   "caption": [
+    "Change",
+    "what is fed grows"
+   ],
+   "tension": 0.46,
+   "energy": 0.42,
+   "brightness": 0.38
+  },
+  {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "Now two ways open. [listen] One way feeds the animal, and the other opens the cage.",
+   "tension": 0.4,
+   "energy": 0.18,
+   "brightness": 0.35
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "person",
+     "anger",
+     "animal",
+     "cage",
+     "food",
+     "way"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "The imagined person remains. [climax] They keep their anger like an animal, and feed it. The cage is not gone. The hand is still its keeper. In the end, nothing is solved. There is only the feeding, and the animal that waits.",
+   "tension": 0.58,
+   "energy": 0.62,
+   "brightness": 0.68
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 908
+}

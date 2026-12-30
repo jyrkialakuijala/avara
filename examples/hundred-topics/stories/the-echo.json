@@ -1,0 +1,118 @@
+{
+ "title": "The valley answers",
+ "closing": "A word goes in, and comes back older.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 4,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "field",
+   "with": {
+    "what": "clouds"
+   },
+   "place": "solo",
+   "say": "This valley is imaginary. [beat] She walks into it and says one word, to hear whether the place is empty.",
+   "tension": 0.1,
+   "energy": 0.18,
+   "brightness": 0.26
+  },
+  {
+   "chapter": "The answer",
+   "picture": "waves",
+   "say": "The valley answers. [beat] It is not an echo, and it does not come from behind her. The voice is a little older than hers, and it gives the word back as if it had been waiting to hear it again.",
+   "caption": [
+    "The answer",
+    "not an echo,",
+    "a voice a little older"
+   ],
+   "tension": 0.24,
+   "energy": 0.3,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The answer",
+   "picture": "spiral",
+   "with": {
+    "now": "the word she said",
+    "past": "all the words before"
+   },
+   "say": "She asks whether it is she who is speaking. [beat] The valley keeps what is said in it, and now and then something old is called back. That is why the answer is older than hers: it was said further in, where the years go down.",
+   "caption": [
+    "The long record",
+    "everything said in it,",
+    "and called back"
+   ],
+   "tension": 0.34,
+   "energy": 0.36,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The giving",
+   "picture": "ways",
+   "camera": "in",
+   "with": {
+    "what": "funicular"
+   },
+   "say": "She lets her word go down, and takes an older one up. [listen] Each of them ends where the other began.",
+   "caption": [
+    "The exchange",
+    "her word down,",
+    "an older one up"
+   ],
+   "tension": 0.42,
+   "energy": 0.28,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The giving",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "She walks out of the valley, and does not look back. [beat] The word stays where she put it. [beat] Whoever comes later will hear it a little older, and will think the valley spoke to them first, before they had anything to say.",
+   "caption": [
+    "What stays",
+    "the word she left",
+    "in the valley"
+   ],
+   "tension": 0.34,
+   "energy": 0.3,
+   "brightness": 0.34
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the valley",
+     "the voice",
+     "the word",
+     "the one who asks",
+     "what stays behind"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "One word went into the valley, and came back older. [beat] She was not the first to speak here, and she will not be the last. [climax] The valley keeps them all, and answers with one voice.\n\nWhat is said in a place does not stay where it was said. It goes down, and comes back older, and it is still the same word.",
+   "tension": 0.48,
+   "energy": 0.46,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 1201
+}

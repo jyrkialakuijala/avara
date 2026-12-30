@@ -1,0 +1,122 @@
+{
+ "title": "Sleepless Meeting",
+ "closing": "They meet without knowing it.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "modern",
+   "place": "solo",
+   "with": {
+    "what": "homes",
+    "names": false
+   },
+   "say": "The city does not close its eyes. [beat] In many windows, sleepless people keep their lights.",
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.18
+  },
+  {
+   "chapter": "Night",
+   "camera": "in",
+   "picture": "network",
+   "with": {
+    "trace": true,
+    "label": "a sleepless route"
+   },
+   "say": "Under the streets, the city is a circuit. [beat] A light travels from one awake window to another. [beat] It finds a room, a stair, a bridge, a quiet shop, but it never finds the person. The sleepless are connected before they know it, and the city carries them like current through a wire. It never stops, and it never asks why.",
+   "caption": [
+    "Circuit",
+    "the city under the streets",
+    "lights without faces"
+   ],
+   "tension": 0.18,
+   "energy": 0.32,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "Night",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "Two sleepless people leave the same block, each carrying a light that the city cannot see. [listen] They take different ways, and the city draws them toward each other without telling either of them, while the night makes room between them.",
+   "caption": [
+    "Ways",
+    "two sleepless people",
+    "the city draws them together"
+   ],
+   "tension": 0.32,
+   "energy": 0.28,
+   "brightness": 0.2
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "door"
+   },
+   "say": "A door opens. [beat] Two shadows pass through it without seeing each other.",
+   "tension": 0.45,
+   "energy": 0.38,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The turn",
+   "picture": "season",
+   "with": {
+    "what": "sunrise"
+   },
+   "say": "Then the sky turns gray. [beat] Morning comes to the city, and the sleepless hour is over. [beat] The doors close. The streets become ordinary. Cars begin, windows darken, and the city pretends nothing happened. The meeting leaves no mark. Nobody remembers it, because it happened without knowing.",
+   "caption": [
+    "Morning",
+    "the city wakes",
+    "the meeting leaves no mark"
+   ],
+   "tension": 0.55,
+   "energy": 0.42,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "city",
+     "sleepless people",
+     "meeting",
+     "without knowing",
+     "night",
+     "light"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "The city keeps its secret. [beat] The lights have touched. [climax] They meet without knowing it. [beat] A city is only people, and people are only lights, until the night joins them. Morning will make them strangers again, but the meeting was real. The city will carry it, and not say its name. It is the city's sleepless people, meeting in the dark.",
+   "tension": 0.72,
+   "energy": 0.48,
+   "brightness": 0.65
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2473
+}

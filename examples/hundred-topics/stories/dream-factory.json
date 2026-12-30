@@ -1,0 +1,117 @@
+{
+ "title": "Factory of Dreams",
+ "closing": "They sleep badly, and the dream goes on.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "blueprint",
+   "with": {
+    "what": "engine",
+    "name": "factory of dreams",
+    "note": "night shift"
+   },
+   "say": "An imaginary short film begins in a factory of dreams. [beat] It is not a place you can visit. It is made while the night shift works. The machines run because the dream has to be made. They turn small lights into rooms, and rooms into sleep. [beat] But the factory does not know how to rest. It only makes more. The night shift keeps working, and the dream keeps coming. There is no morning in it. There is only the next thing made.",
+   "caption": [
+    "Dreams",
+    "a factory of dreams runs"
+   ],
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.28
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "factory"
+    ],
+    "way": "flow",
+    "motion": "sway",
+    "matter": "dust"
+   },
+   "say": "The workers sleep badly. [beat] They lie down among the machines, but rest does not come. The factory of dreams folds into beds, and the beds are too loud inside. Their eyes stay open while the dream moves. Sleep is near, but it is badly made. A body lies down, and the night keeps working. The workers are tired, yet they do not arrive at rest. The noise of making becomes the noise of not sleeping.",
+   "caption": [
+    "Beds",
+    "sleep is badly made"
+   ],
+   "tension": 0.22,
+   "energy": 0.32,
+   "brightness": 0.25
+  },
+  {
+   "picture": "dryland",
+   "place": "solo",
+   "with": {
+    "what": "well"
+   },
+   "say": "The workers give more than they take back. [beat]",
+   "tension": 0.18,
+   "energy": 0.18,
+   "brightness": 0.15
+  },
+  {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "At the gate, ways open. [listen] Sleep takes a road, and the factory takes another.",
+   "caption": [
+    "Ways",
+    "sleep or the factory"
+   ],
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "candle"
+   },
+   "say": "The night leaves them a little warmth. [beat] It passes on, and the workers sleep.",
+   "tension": 0.25,
+   "energy": 0.22,
+   "brightness": 0.3
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "factory of dreams",
+     "workers",
+     "bad sleep",
+     "night shift",
+     "small flame"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "The factory of dreams remains. [climax] The workers sleep badly, and the night holds them.\n\nStep back, and the whole film is a small light. The dream, the bed, the flame, and the workers belong together. They are not solved. They are only kept.",
+   "tension": 0.45,
+   "energy": 0.45,
+   "brightness": 0.5
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8540
+}

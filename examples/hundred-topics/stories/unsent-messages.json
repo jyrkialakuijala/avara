@@ -1,0 +1,127 @@
+{
+ "title": "Typed and deleted",
+ "closing": "Nothing was wasted.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "modern",
+   "with": {
+    "what": "homes",
+    "names": true
+   },
+   "say": "Late in the evening, when the house is quiet, somebody opens a message. [beat] They have meant to write it for a long time. [beat] The first line comes easily, and it is not what they mean.",
+   "caption": [
+    "A message",
+    "begins late at night"
+   ],
+   "tension": 0.12,
+   "energy": 0.24,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "Versions",
+   "picture": "comb",
+   "with": {
+    "what": "rods",
+    "count": 12
+   },
+   "say": "Then the lines come, one after another. [beat] Some are clever, some are almost true, and each is typed, read back, and taken away. [beat] The screen forgets as quickly as the hands can make them. Nothing is kept, and nothing is sent.",
+   "caption": [
+    "Deleted",
+    "typed, read back, and taken away"
+   ],
+   "tension": 0.2,
+   "energy": 0.34,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Versions",
+   "picture": "room",
+   "with": {
+    "what": "stairs"
+   },
+   "say": "And then it starts again. [beat] Every version begins at the same place, and is deleted before it is finished. [beat] The words grow shorter, but the message does not come any nearer. The night grows older around them.",
+   "caption": [
+    "Again",
+    "every version starts over"
+   ],
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.28,
+   "brightness": 0.26
+  },
+  {
+   "chapter": "The first line",
+   "camera": "in",
+   "picture": "spiral",
+   "with": {
+    "now": "the last version",
+    "past": "the first line"
+   },
+   "say": "Everything they wrote is behind them now.\n\nAnd then a line comes back. The first one, the one that was deleted first. [beat] It was the true one from the beginning. Everything else was a way of finding it.",
+   "caption": [
+    "The first line",
+    "comes back"
+   ],
+   "exit": "fade",
+   "tension": 0.45,
+   "energy": 0.4,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The first line",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "say": "Now the sentence has somewhere to go. [listen] It is short, and it is heard.",
+   "caption": [
+    "Heard",
+    "a short sentence arrives"
+   ],
+   "tension": 0.4,
+   "energy": 0.44,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the person",
+     "the night",
+     "the first line",
+     "the deleted lines",
+     "the short sentence",
+     "the one that arrived"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "Step back, and they are all one message. [beat] None of them was wasted, and none of them was lost. [climax] Every deleted line was a step towards the sentence that was finally heard. [beat] That is how a message finds its length, and how it is kept.",
+   "tension": 0.35,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2434
+}

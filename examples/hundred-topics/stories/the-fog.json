@@ -1,0 +1,128 @@
+{
+ "title": "The Year the Fog Stayed",
+ "closing": "The fog stayed. The town learned its lights.",
+ "character": "fine",
+ "font": "Linux Libertine O",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bf_emma",
+ "speed": 0.88,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "field",
+   "with": {
+    "what": "clouds"
+   },
+   "say": "A town under fog.\n\nFor a year, the fog has not lifted.",
+   "place": "solo",
+   "exit": "fade",
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The grey",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "At the crossroads, one goes to the market. [listen] One goes to the fields.",
+   "caption": [
+    "Crossroads",
+    "two ways",
+    "one fog"
+   ],
+   "tension": 0.24,
+   "energy": 0.28,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The grey",
+   "picture": "insects",
+   "with": {
+    "what": "bees"
+   },
+   "say": "The bees do not need the fog to lift. [beat] Inside the hive, they keep their small order, a small city of order, and carry what the damp has hidden. The town watches from its doors, and learns that work can continue without seeing. A little honey is made in the grey. The grey does not stop them.",
+   "caption": [
+    "The hive",
+    "work without seeing",
+    "in the grey"
+   ],
+   "tension": 0.34,
+   "energy": 0.38,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The answer",
+   "camera": "in",
+   "picture": "gathering",
+   "with": {
+    "what": "soup"
+   },
+   "say": "At night, the people bring what remains from the market and the fields. [beat] They make soup over an open fire. The pot is small, but many hands gather around it. Steam rises, and the damp clings to wool. No one sees the sky, but each bowl is warm. The town becomes one pot, and the fog stays outside the rim.",
+   "caption": [
+    "Soup",
+    "what remains",
+    "a town warmed"
+   ],
+   "tension": 0.46,
+   "energy": 0.42,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The answer",
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "say": "When the evening is longest, someone lights a candle. [beat] Its flame is given to many others, until the square is full of small lights. Children carry them to the windows. No one asks where the sun has gone. They hold the light close. The fog does not disappear. It becomes a room the town can move through, if it knows the walls by touch.",
+   "caption": [
+    "A candle",
+    "given to many",
+    "lights in the fog"
+   ],
+   "exit": "fade",
+   "tension": 0.56,
+   "energy": 0.45,
+   "brightness": 0.48
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "town",
+     "fog",
+     "year",
+     "market",
+     "fields",
+     "bees",
+     "soup",
+     "candle"
+    ],
+    "groups": [
+     3,
+     3,
+     2
+    ]
+   },
+   "say": "After a year, the fog has not lifted. [climax] The town remains, and now it can be counted by its lights.",
+   "tension": 0.68,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4059
+}

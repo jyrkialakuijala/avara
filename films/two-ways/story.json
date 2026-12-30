@@ -1,0 +1,70 @@
+{
+ "title": "Two ways",
+ "closing": "avara",
+ "mood": "calm, curious, warm",
+ "character": "light",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette",
+ "voice": "bf_emma",
+ "speed": 0.96,
+ "seed": 41,
+ "scenes": [
+  {
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   },
+   "say": "Two cars hang on one rope. [listen] Now each of them stands where the other one stood.",
+   "caption": [
+    "One rope",
+    "two cars",
+    "each ends where the other began"
+   ],
+   "tension": 0.2,
+   "energy": 0.45,
+   "brightness": 0.6
+  },
+  {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "Two people leave one house, on two ways. [listen] They meet again, higher up. [beat] And which way now?",
+   "caption": [
+    "Two ways",
+    "from one house",
+    "and which one now?"
+   ],
+   "tension": 0.4,
+   "energy": 0.4,
+   "brightness": 0.5
+  },
+  {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "say": "On another day, they set out again. [listen] In the evening they stand side by side. [climax] And behind the hills, the moon comes up.",
+   "caption": [
+    "Another day",
+    "the same two ways",
+    "and then the moon"
+   ],
+   "tension": 0.25,
+   "energy": 0.5,
+   "brightness": 0.5
+  }
+ ]
+}

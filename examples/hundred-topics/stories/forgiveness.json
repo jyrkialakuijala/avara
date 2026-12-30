@@ -1,0 +1,131 @@
+{
+ "title": "The visit",
+ "closing": "She comes back, and comes back.",
+ "character": "serious",
+ "font": "PT Serif",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "hourglass",
+     "road"
+    ]
+   },
+   "say": "It is only an imaginary film. [beat] An hourglass, and snow falling on a road. [beat] Someone drove a car along it. What came after the car, I imagine as well.",
+   "caption": [
+    "A winter road",
+    "an imaginary film",
+    "and a car on it"
+   ],
+   "exit": "fade",
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The visit",
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "chair"
+   },
+   "say": "She comes every week, and takes the same chair. [beat] She never asks what she ought to say.",
+   "exit": "fade",
+   "tension": 0.2,
+   "energy": 0.25,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The visit",
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "say": "The one who drove the car cannot lift her right arm. [beat] In the mirror she meets a stranger. [beat] It takes a long while to look at herself again, and on the quiet days, to go on looking.",
+   "caption": [
+    "A stranger",
+    "the mirror keeps",
+    "someone she used to be"
+   ],
+   "exit": "fade",
+   "tension": 0.45,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The way back",
+   "picture": "ways",
+   "camera": "in",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "say": "For a long while they went their own ways: one over the ridge, one along the water. [listen] When they met again, each of them knew what the other had been carrying.",
+   "caption": [
+    "Two ways",
+    "one over the ridge,",
+    "one along the water"
+   ],
+   "exit": "fade white",
+   "tension": 0.4,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The way back",
+   "picture": "cell",
+   "with": {
+    "what": "walker"
+   },
+   "say": "Inside a body the smallest motors carry a load, step by step, and never hurry. [beat] That is how her hand comes back: first a spoon, then a button, then the handle of a door. [beat] And outside, the yard turns black and wet.",
+   "caption": [
+    "The thaw",
+    "step by step,",
+    "without hurrying"
+   ],
+   "exit": "fade",
+   "tension": 0.35,
+   "energy": 0.45,
+   "brightness": 0.62
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "a winter road",
+     "a car",
+     "a chair",
+     "a mirror",
+     "two ways",
+     "a small motor",
+     "the thaw"
+    ],
+    "groups": [
+     3,
+     4
+    ]
+   },
+   "say": "None of this happened. [beat] It is a film I imagined.\n\nBut it leaves things behind, and they are easy to hold: a road, a car, a chair, a mirror, two ways, a small motor that carries. [climax] And then the thaw. [beat] A mother visits. She does not explain, and she does not hurry. She comes back, and she comes back, until coming back is simply what the two of them do.",
+   "tension": 0.3,
+   "energy": 0.55,
+   "brightness": 0.75
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 3670
+}

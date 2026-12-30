@@ -16,7 +16,7 @@ import numpy as np
 
 from rng import Rng
 
-SCALES = dict(chromatic=(1,), whole=(2,), octatonic=(1, 2), hijaz=(1, 3, 1, 2), augmented=(3, 1), fifths=(7, 5))      # semitones from step to step, over and over
+SCALES = dict(chromatic=(1,), whole=(2,), octatonic=(1, 2), hijaz=(1, 3, 1, 2), augmented=(3, 1), fifths=(7, 5), open=(2, 3, 2, 2))      # semitones from step to step, over and over
 # (ratio, amplitude) of the partials: bars tuned to 1 : 4 : 10, strings and pipes
 BARS, XYLO = ((1, 1), (3.98, .25), (9.9, .06)), ((1, 1), (3.0, .35), (6.1, .12))
 STRING, PIPE = tuple((k, k ** -1.2) for k in range(1, 9)), tuple((k, k ** -2.0) for k in range(1, 6))
@@ -132,15 +132,15 @@ PAIRS = [("vibraphone", "flute", 2, 100), ("harp", "flute", 1, 100), ("clarinet"
 HOLDS = {"flute", "clarinet", "altoflute", "oboe", "cello", "bassoon", "horn", "bassflute"}      # (the others are struck or plucked, and ring)
 TRIM = dict(harp=4, xylophone=4, pizzicato=6, altoflute=3, cello=6, bassoon=8, oboe=9, horn=-2, bassflute=-2, kalimba=-2)      # dB: measured in a film's music, about half the way to the vibraphone's and the flute's clearness
 FEW = 2                                         # so many pairs in one film, by turns: the variety is between the films
-ROOTS = {100: 392, 200: 196, 300: 277}          # Hz, the lowest place of the middle (as in engine/patch.py)
+ROOTS = {100: 392, 200: 196, 300: 277, 400: 350}          # Hz, the lowest place of the middle (as in engine/patch.py)
 WAYS = ("octatonic", "whole", "chromatic")      # one of them for each run
 
 
-def pairs(count, r, taken=()):
-    """Who plays each of the runs. taken: the engine's numbers of those that play other effects of the film: rather not them"""
+def pairs(count, r, taken=(), some=None):
+    """Who plays each of the runs. taken: the engine's numbers of those that play other effects of the film: rather not them; some: out of these (PAIRS)"""
     out = []
     for _ in range(FEW):
-        free = [p for p in PAIRS if not any(set(p[:2]) & set(q[:2]) for q in out)]      # (no instrument in both)
+        free = [p for p in some or PAIRS if not any(set(p[:2]) & set(q[:2]) for q in out)]      # (no instrument in both)
         weights = [p[2] * (.25 if {WHO[w][0] for w in p[:2]} & set(taken) else 1) for p in free]
         at = r.uniform(0, sum(weights))
         for p, w in zip(free, weights):

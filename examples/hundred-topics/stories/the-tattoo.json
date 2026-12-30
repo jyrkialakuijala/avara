@@ -1,0 +1,123 @@
+{
+ "title": "The name on the skin",
+ "closing": "The face went, and the name went on.",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "place": "solo",
+   "say": "In the morning, the face was gone. [beat] The name was still there, on the inside of the wrist.",
+   "tension": 0.12,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Waiting",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "exit": "fade",
+   "say": "The year went round, and the face did not come back. [beat] So the name had to do. It was written on the skin, and it would not wash off. [beat] It was not a face, and it never tried to be one. It only stayed, in the morning, where the face had been, and it was not going anywhere.",
+   "caption": [
+    "The name",
+    "written on the skin,",
+    "and it would not wash off"
+   ],
+   "tension": 0.22,
+   "energy": 0.3,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "Waiting",
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   },
+   "say": "One evening, the name was said out loud, for the first time. It was not a question, and it was not a plea.\n\nIt went further than the wrist it was written on. Nobody knew the face, and nobody had to. [beat] But the name was answered, and the answer did not ask for a face.",
+   "caption": [
+    "A call",
+    "the name, said out loud",
+    "and it was answered"
+   ],
+   "tension": 0.34,
+   "energy": 0.42,
+   "brightness": 0.48
+  },
+  {
+   "chapter": "The way",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   },
+   "say": "Now there were two ways. [beat] The face, or the name. [listen] After that, there was only the name.",
+   "caption": [
+    "Two ways",
+    "the face, or the name"
+   ],
+   "tension": 0.44,
+   "energy": 0.44,
+   "brightness": 0.46
+  },
+  {
+   "chapter": "The way",
+   "picture": "room",
+   "with": {
+    "what": "cage"
+   },
+   "exit": "fade",
+   "say": "The face never came back. [beat] And it did not hurt. What was left was small enough to carry, and it went where it was carried. [beat] That was all there was, and it was enough.",
+   "caption": [
+    "Light",
+    "what was left",
+    "was small enough to carry"
+   ],
+   "tension": 0.28,
+   "energy": 0.52,
+   "brightness": 0.6
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the face",
+     "the name",
+     "the skin",
+     "the mirror",
+     "the answer",
+     "freedom"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "Now look at them together. [beat] The face, and the name, and the skin that held them. [climax] What was forgotten was not the person. It was only the face.\n\nThe name went on, and the person went on with it. [beat] And that was not a loss. It was a beginning.",
+   "tension": 0.18,
+   "energy": 0.72,
+   "brightness": 0.76
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 1521
+}

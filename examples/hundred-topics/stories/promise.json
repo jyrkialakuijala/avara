@@ -1,0 +1,138 @@
+{
+ "title": "A Promise Kept",
+ "closing": "A promise, a seed, eighty years.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "grass"
+    ]
+   },
+   "say": "Two children on a hill make a promise. [beat] They shake on it, and they put a seed into the ground. They say they will meet again under it, when it is grown. [beat] It is a small thing to keep. Neither of them knows that yet.",
+   "caption": [
+    "A promise",
+    "two children, a hill,",
+    "and a seed in the ground"
+   ],
+   "tension": 0.1,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "Waiting",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "One of them is taken away, far from the hill. The letters stop coming. [beat] The other stays, and waits.",
+   "tension": 0.3,
+   "energy": 0.2,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "Waiting",
+   "picture": "year",
+   "with": {
+    "span": 80,
+    "names": [
+     "a promise made",
+     "a promise kept"
+    ],
+    "ago": [
+     80,
+     0
+    ]
+   },
+   "say": "Eighty years go by over the hill. [beat] A childhood, a life, a house full of other things. [beat] And one promise that never moved. It waits through ordinary years, and through years nobody counts.",
+   "caption": [
+    "Eighty years",
+    "a childhood, a life,",
+    "and a promise that never moved"
+   ],
+   "tension": 0.32,
+   "energy": 0.28,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The way back",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "happy"
+   },
+   "exit": "fade",
+   "say": "And then, after all those years, somebody starts back along the old way. [listen] And the way is long, and it is not the way of childhood.",
+   "caption": [
+    "The way back",
+    "eighty years later,",
+    "one starts walking again"
+   ],
+   "tension": 0.45,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The way back",
+   "picture": "harvest",
+   "with": {
+    "what": "apple"
+   },
+   "say": "What they put in the ground is a tree now. [beat] It has carried fruit for eighty years, and nobody ever came for it. [beat] Then somebody comes, and stands under it, and looks up, and knows the place.",
+   "caption": [
+    "The tree",
+    "eighty years of fruit",
+    "and then somebody comes"
+   ],
+   "tension": 0.4,
+   "energy": 0.5,
+   "brightness": 0.6
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "two children",
+     "a promise",
+     "a seed",
+     "the hill",
+     "eighty years",
+     "the way back",
+     "the tree"
+    ],
+    "groups": [
+     3,
+     2,
+     2
+    ]
+   },
+   "say": "Two children, a promise, and a seed in the ground. [beat] One of them keeps it, and one comes back for it. [beat] Eighty years later the seed is a tree, and two old people stand under it, and neither of them says much. The tree is taller than they are.\n\nIt is only imagined. [climax] A small thing, kept. [beat] And it held.",
+   "tension": 0.5,
+   "energy": 0.65,
+   "brightness": 0.75
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 5150
+}

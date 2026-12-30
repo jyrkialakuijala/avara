@@ -1,0 +1,131 @@
+{
+ "title": "Two kinds of silence",
+ "closing": "One person. Two silences. Both are true.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bf_emma",
+ "speed": 0.88,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "house",
+     "key",
+     "door"
+    ]
+   },
+   "say": "Imagine a person with two families. [beat] Two houses, and two keys, one for each door. And no key that opens both. This is not a riddle. It is a life, and it has two kinds of silence.",
+   "caption": [
+    "Two keys",
+    "no key opens both"
+   ],
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Two silences",
+   "camera": "in",
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "say": "In one house, the silence is full. [beat] The day ends, and everybody is still near. Nobody needs a word. The quiet asks for nothing. You can sit, and say nothing, and be held. Nothing is asked of you, and nothing is taken from you. This is the silence that holds.",
+   "caption": [
+    "Full silence",
+    "nobody needs a word"
+   ],
+   "tension": 0.18,
+   "energy": 0.32,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Two silences",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "In the other house, the silence is empty. [beat] A word was said, and nobody took it back.",
+   "tension": 0.3,
+   "energy": 0.22,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The between",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   },
+   "say": "One family rises as the other sinks. [listen] The person is between them.",
+   "caption": [
+    "Between",
+    "one rises, one sinks"
+   ],
+   "tension": 0.4,
+   "energy": 0.35,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The between",
+   "picture": "polarity",
+   "with": {
+    "left": "the full silence",
+    "right": "the empty silence",
+    "shapes": [
+     "candle",
+     "chair"
+    ],
+    "lead": [
+     0.0,
+     0.0
+    ]
+   },
+   "say": "In the end, the person stops choosing. [beat] No key opens both doors. But the person belongs to both houses. Both silences are true, and the person holds them, and does not let go of either. This is not a solving. It is a carrying, and it goes on.",
+   "caption": [
+    "Two silences",
+    "one person, both held"
+   ],
+   "tension": 0.42,
+   "energy": 0.42,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "one person",
+     "two houses",
+     "two keys",
+     "the full silence",
+     "the empty silence"
+    ],
+    "groups": [
+     1,
+     2,
+     2
+    ]
+   },
+   "say": "A person. Two families. Two silences. [beat] One life to hold them all. [climax] That is the whole story, and it goes on.",
+   "tension": 0.38,
+   "energy": 0.48,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 6661
+}

@@ -1,0 +1,152 @@
+{
+ "title": "The river under the town",
+ "closing": "The river runs again.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "layers",
+   "with": {
+    "layers": [
+     "the street",
+     "concrete",
+     "the river"
+    ]
+   },
+   "say": "A town grew over its river, and the river went under. [beat] They poured concrete over the water, and built a street on the roof of it.\n\nFrom above, there is no river at all. Only a sound, going away under the stone, where nobody goes down.",
+   "caption": [
+    "The roof",
+    "a town poured concrete",
+    "over its river"
+   ],
+   "tension": 0.15,
+   "energy": 0.25,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Under",
+   "picture": "spiral",
+   "with": {
+    "now": "the town",
+    "past": "the river"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "The years go by. [beat] Children are born who never saw the water. [beat] The town forgets what runs below it.",
+   "tension": 0.18,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Under",
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   },
+   "say": "Then a winter comes, and the water finds a seam. [beat] It is quiet at first, and then it is not. [beat] After all those years, the river speaks, and people stop in the street without knowing why they stop.",
+   "caption": [
+    "The seam",
+    "after all those years,",
+    "the river speaks"
+   ],
+   "tension": 0.32,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Open",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   },
+   "say": "Then the town decides. [beat] What it took away, it can take back. [beat] Nothing that is buried stays buried, so the work begins, and the town comes to watch it, and nobody says a word for a long time.",
+   "caption": [
+    "Undone",
+    "what was taken",
+    "can be taken back"
+   ],
+   "tension": 0.42,
+   "energy": 0.38,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "Open",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "journey"
+   },
+   "exit": "fade",
+   "say": "The water stands in the open air, and two ways lie before it. [listen] It takes the old way.",
+   "caption": [
+    "The way",
+    "the water takes",
+    "the old one"
+   ],
+   "tension": 0.38,
+   "energy": 0.32,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "Open",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "flower",
+     "grass"
+    ]
+   },
+   "weather": [
+    "winter",
+    "spring"
+   ],
+   "say": "Winter goes, and spring comes. [beat] The town walks beside its river now, instead of over it. [beat] The children hear it run, and the old ones remember the sound, and are glad.",
+   "caption": [
+    "Spring",
+    "the town beside",
+    "its open river"
+   ],
+   "tension": 0.3,
+   "energy": 0.42,
+   "brightness": 0.6
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the river",
+     "the town",
+     "the street",
+     "the concrete",
+     "the sound"
+    ],
+    "groups": [
+     3,
+     2
+    ]
+   },
+   "say": "Step back, and see them together. [beat] The water, the town, the stone, the sound. [climax] They belong to one another. [beat] The river runs again, and the town has its river back.",
+   "tension": 0.4,
+   "energy": 0.48,
+   "brightness": 0.75
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8564
+}

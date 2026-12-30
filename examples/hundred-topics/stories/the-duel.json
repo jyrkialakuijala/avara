@@ -1,0 +1,133 @@
+{
+ "title": "The Yearly Meeting",
+ "closing": "They came back because the year did.",
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   },
+   "say": "Two old enemies agreed to meet once a year. [listen] They had been enemies so long that the reason had grown old in their hands, but the custom remained, and each year they set out by another road, and the road asked why they came, though neither would say it aloud.",
+   "caption": [
+    "Enemies",
+    "they meet once a year",
+    "the road asks why"
+   ],
+   "tension": 0.22,
+   "energy": 0.35,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "Years",
+   "camera": "in",
+   "picture": "season",
+   "place": "background",
+   "points": [
+    "winter",
+    "spring",
+    "summer",
+    "autumn"
+   ],
+   "with": {
+    "what": "year"
+   },
+   "say": "The meeting became a kind of weather. [beat] Winter came, then spring. Summer followed, and autumn took the light. The year closed, and opened, and brought them back to the same place, though the place had changed in their eyes, and the seasons did not ask them to explain.",
+   "caption": [
+    "Year",
+    "winter, spring, summer, autumn"
+   ],
+   "tension": 0.28,
+   "energy": 0.42,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "Years",
+   "picture": "morph",
+   "place": "solo",
+   "with": {
+    "shapes": [
+     "hourglass",
+     "sand"
+    ],
+    "way": "wind",
+    "motion": "sway",
+    "matter": "dust"
+   },
+   "say": "The reason wore thin. [beat] It became an hourglass, and the wind took the sand.",
+   "tension": 0.38,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The return",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   },
+   "say": "One year they stood on either side of the old wall.\n\nNeither knew what the wall had been for, or who had set the first stone. Still, they began to take it down, one stone at a time, because coming had become easier than leaving, and the stones did not answer.",
+   "caption": [
+    "Wall",
+    "neither knew why it stood"
+   ],
+   "tension": 0.5,
+   "energy": 0.46,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The return",
+   "picture": "gathering",
+   "with": {
+    "what": "soup"
+   },
+   "say": "In the cold hour they did not speak of old wrongs. [beat] They shared what the year had left: bread, a little heat, and the silence that no longer cut. It was not a treaty, and it was not forgetting. It was enough to come back next year.",
+   "caption": [
+    "Enough",
+    "what the year had left"
+   ],
+   "tension": 0.46,
+   "energy": 0.4,
+   "brightness": 0.48
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "two enemies",
+     "yearly meeting",
+     "forgotten reason",
+     "taken-down wall",
+     "shared meal"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "Two enemies. Every year. [climax] A reason worn away. A wall taken down. A meal shared. What is left is the meeting, and the courage to come again, when the year turns and the old road opens.",
+   "tension": 0.36,
+   "energy": 0.64,
+   "brightness": 0.66
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4275
+}

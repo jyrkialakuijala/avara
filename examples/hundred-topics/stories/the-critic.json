@@ -1,0 +1,127 @@
+{
+ "title": "The Critic's One Thing",
+ "closing": "The critic made one thing.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "chair"
+   },
+   "say": "A critic lived among finished works. He could name their flaws. He had never made anything. [beat] Beside him, an empty chair waited.",
+   "tension": 0.12,
+   "energy": 0.2,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The request",
+   "picture": "symbol",
+   "with": {
+    "thing": "envelope",
+    "word": "one thing"
+   },
+   "caption": [
+    "One thing",
+    "a request to make"
+   ],
+   "say": "Then a request came to him. Someone asked the critic to make one thing. Not a judgment, not a review, but a thing. [beat] The note was small, and it seemed to enlarge the room. No one expected it, perhaps not even him. He read it again, and did not put it away.",
+   "tension": 0.2,
+   "energy": 0.32,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The request",
+   "picture": "arm",
+   "with": {
+    "word": "make"
+   },
+   "caption": [
+    "Make",
+    "the word asks for a hand"
+   ],
+   "say": "He tried to begin. The word make stood before him, heavy and plain. It was not the kind of word he used to cut apart. [beat] It asked for a hand, a material, and time. He had handled words as if they were glass, never clay.",
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The choice",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "journey"
+   },
+   "caption": [
+    "The way",
+    "he chose the other way"
+   ],
+   "say": "One way led back to judgment. [listen] He chose the other way, and made it.",
+   "tension": 0.5,
+   "energy": 0.45,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The thing",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "page",
+     "candle",
+     "lantern"
+    ],
+    "way": "flow",
+    "motion": "pulse",
+    "matter": "threads"
+   },
+   "caption": [
+    "One thing",
+    "a page became a lantern"
+   ],
+   "say": "Imagination came quietly. It gave him a page. From the page, a candle grew. Then the candle became a lantern, small enough to hold. [beat] It was not great. He did not know why it mattered. That was the one thing he had made.",
+   "tension": 0.6,
+   "energy": 0.6,
+   "brightness": 0.58
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "critic",
+     "request",
+     "judgment",
+     "imagination",
+     "one thing"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "The critic had never made anything. Then he was asked, and he chose. [beat] He made one thing. [climax] It was small, and it was real to him. It was enough.\n\nThe imaginary short film ended where beginning lives. What remained was not judgment, but a thing made by hand, and held in the light.",
+   "tension": 0.8,
+   "energy": 0.75,
+   "brightness": 0.78
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 3724
+}

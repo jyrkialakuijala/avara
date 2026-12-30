@@ -1,0 +1,123 @@
+{
+ "title": "The perfect image",
+ "closing": "She made it perfect. And it kept her.",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "hummingbird",
+   "with": {
+    "what": "gestalt"
+   },
+   "say": "There was a teenager in a small room, with one light.\n\nShe was not yet the person she wanted to be, and she knew it every morning, in every glass she passed. [beat] So one night she began to make an image of herself, and she wanted it to be perfect.",
+   "caption": [
+    "The first image",
+    "made by a teenager",
+    "who was not yet herself"
+   ],
+   "tension": 0.12,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The making",
+   "camera": "in",
+   "exit": "fade",
+   "picture": "absorbed",
+   "with": {
+    "what": "bonsai"
+   },
+   "say": "She worked on it every evening, and on the next, and on the next after that. A little more here, a little less there, and then the whole thing again. [beat] The picture grew more perfect, and she grew less seen, and the room grew quieter, and the evenings longer.",
+   "caption": [
+    "Never finished",
+    "a little every evening,",
+    "and then all over again"
+   ],
+   "tension": 0.22,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The making",
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   },
+   "say": "Then one evening the picture was brighter than she was. [beat] She stepped aside, and let it stand in her place.",
+   "caption": [
+    "The turn",
+    "one rises,",
+    "the other sinks"
+   ],
+   "tension": 0.34,
+   "energy": 0.36,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "Behind it",
+   "camera": "in",
+   "exit": "fade",
+   "picture": "remains",
+   "with": {
+    "what": "bottle"
+   },
+   "say": "One night she stepped behind the picture, and she stayed there. It was warmer in there, and safer, and nobody asked her to come out. [beat] After a while, she stopped expecting anybody to ask, and the picture never asked her anything.",
+   "caption": [
+    "Behind it",
+    "warmer, and safer,",
+    "and nobody asked her out"
+   ],
+   "tension": 0.45,
+   "energy": 0.42,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Behind it",
+   "place": "solo",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "The room kept her place. [beat] The picture stayed perfect, and nobody came to look behind it.",
+   "tension": 0.3,
+   "energy": 0.24,
+   "brightness": 0.26
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the teenager",
+     "the image",
+     "the light",
+     "the room",
+     "the years"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "A teenager in a small room, with one light. A perfect image, made every evening, until nothing could be improved. [beat] A light that stayed on, and a room, and the years. [climax] And the girl behind the picture never came out.",
+   "tension": 0.5,
+   "energy": 0.48,
+   "brightness": 0.55
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 5380
+}

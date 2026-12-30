@@ -3,7 +3,8 @@
 A pause of at least LONG s invites one player to a phrase: it begins just after the last word and has ended before the next one. The longer
 the pause, the more notes. Lengths and pitches wander as pink noise (1/f), so that a phrase has both small steps and a larger line; the engine
 moves each note to the chord that sounds. So that it does not become a habit: another instrument each time, now and then none, and each
-solo leaves the ear a little tired (a leaky integrator), which makes the next ones softer and sparser. None at the great moment, nor after the last word.
+solo leaves the ear a little tired (a leaky integrator), which makes the next ones softer and sparser. None at the great moment, nor after the last word,
+nor in a [listen]: that belongs to the two instruments of the picture.
 The rows are those of lights.py.
 """
 import json
@@ -27,9 +28,10 @@ WHO = dict(clarinet=(3, 200, 800, .42, True), oboe=(4, 290, 800, .46, True), flu
 
 
 def pauses(plan):
-    """[(begin, end, scene after it)], without the great moment"""
-    q = plan["pieces"]
-    return [(a["end"], b["start"], b["scene"]) for a, b in zip(q, q[1:]) if b["start"] - a["end"] >= LONG and not a["end"] - .1 <= plan["peak"] <= b["start"]]
+    """[(begin, end, scene after it)], without the great moment and the silences that belong to a picture ([listen])"""
+    q, own = plan["pieces"], [s["listen"] for s in plan.get("scenes", []) if "listen" in s]
+    return [(a["end"], b["start"], b["scene"]) for a, b in zip(q, q[1:]) if b["start"] - a["end"] >= LONG and not a["end"] - .1 <= plan["peak"] <= b["start"]
+            and not any(x < b["start"] and a["end"] < y for x, y in own)]
 
 
 def pink(r, n):
@@ -106,6 +108,9 @@ def test():
     story, plan = dict(seed=3, scenes=[{}] * 24), dict(pieces=q, peak=q[9]["end"] + 1.3)
     rows, played = plan_solos(story, plan)
     assert (rows, played) == plan_solos(story, plan)
+    a, b = q[2]["end"], q[3]["start"]
+    quiet = plan_solos(story, dict(plan, scenes=[dict(listen=[a, b])]))
+    assert any(a < x[0] < b for x in rows) and quiet[0] and not any(a < x[0] < b for x in quiet[0]), "a [listen] has no soloist"
     names = [w for *_, w in played]
     assert all(a != b for a, b in zip(names, names[1:])) and len(set(names) - {None}) >= 5, names
     for x in rows:                                                    # no note while somebody speaks, none at the great moment

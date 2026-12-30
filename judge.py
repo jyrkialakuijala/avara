@@ -3,7 +3,8 @@
   python3 judge.py films/NAME [words] [levels] [speech]      without any: all three
 
   words    no words of the pictures and captions leave the screen or cover each other, at 5 places in each scene
-  levels   the music: is its loudest second at the great moment, how far is it below the speech while somebody speaks
+  levels   the music: is its loudest second at the great moment, how far is it below the speech while somebody speaks; and a note (not a mistake) if the voice
+           covers a sound that means something: levels, a widening, a swap, a journey (ticks.py)
   speech   a check only, the voice is Kokoro's: Whisper listens to the speech alone and to the mix: the part of the words that it gets wrong, in both.
            Without faster-whisper or its model this check is left out
 """
@@ -16,6 +17,7 @@ import wave
 import numpy as np
 
 WHISPER = "small"
+HEARD = .4                           # s that a note needs to be heard before somebody speaks
 
 
 def say_words(folder, work):
@@ -58,6 +60,19 @@ def read(path):
         return x, f.getframerate()
 
 
+def covered(rows, pieces):
+    """Notes about the runs of work/levels.txt that nobody can hear, since somebody speaks: all music is far below the voice then"""
+    out, runs = [], {}
+    for x in rows:
+        runs.setdefault(x[7], set()).add(x[0])
+    spoken = lambda t: any(p["start"] - .1 < t + HEARD and t < p["end"] for p in pieces)
+    for times in sorted(map(sorted, runs.values())):
+        n = sum(map(spoken, times))
+        if n > len(times) / 2 or spoken(times[-1]):
+            out.append(f"the voice covers {n} of {len(times)} steps of the sound at {times[0]:.1f} .. {times[-1]:.1f} s{', and its end' if spoken(times[-1]) else ''}: a [listen] in the story makes room")
+    return out
+
+
 def levels(folder, work):
     plan = json.load(open(os.path.join(work, "timeline.json")))
     music, rate = read(os.path.join(work, "music.wav"))
@@ -80,6 +95,10 @@ def levels(folder, work):
     db = lambda x: 10 * np.log10((x ** 2).mean() + 1e-12)
     under, pause = db(out[spoken]) - db(rest[spoken]), db(rest[~spoken]) - db(rest[spoken])
     print(f"levels: the music is {under:.1f} dB below the speech while somebody speaks, and {pause:+.1f} dB louder in the pauses; peak of the mix {20 * np.log10(np.abs(out).max()):.1f} dB")
+    path = os.path.join(work, "levels.txt")
+    rows = [list(map(float, x.split())) for x in open(path)] if os.path.exists(path) else []
+    for x in covered(rows, plan["pieces"]):
+        print("NOTE " + x)
     if under < 14:
         bad.append(f"the music is only {under:.1f} dB below the speech")
     return bad

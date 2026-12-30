@@ -37,7 +37,7 @@ Turn the SOURCE into a story as JSON. Be flexible: it is a narration to listen t
 - Only facts from the source; add no numbers, names or claims. Use the exact technical terms of the source, and make each understandable by its context.
 - One idea in each scene. Every idea gets the picture that shows it best. Do not use a picture twice (those with "what": not the same "what" twice), except "morph": use it for at most a third of the scenes, each time with other shapes. "bars" and "events" only with data from the source.
 - "[beat]" is a short pause: 1 or 2 in a scene, never more than 3, only where the listener needs a moment. Sentences follow each other without it. An empty line (\\n\\n) a longer one. Exactly one "[climax]" in the whole film, in the last scene, between two sentences: there the
-  narrator is silent for 5 s and the music culminates.
+  narrator is silent for 5 s and the music culminates. "[listen]" is a silence of 9 s in which a picture is heard: only where the description of that picture below asks for it.
 - THE LAST SCENE ends this story and no other: the thing or the place of the beginning, changed by what happened, or what is left, or what begins now. Choose its picture by that. "constellation" (many subjects
   that become one figure) is only for an overview of at least five subjects; a story about people, a place or one thing ends with that person, place or thing.
 - "caption": a big text (at most 16 characters) and 1 or 2 small lines (at most 34 characters each) that go on from it. No caption for constellation.

@@ -1,0 +1,123 @@
+{
+ "title": "Before Their Birth",
+ "closing": "The file is kept, and the name is understood.",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "gathering",
+   "with": {
+    "what": "library"
+   },
+   "say": "An archivist works among files. [beat] They know the smell of paper and the order of shelves. They work quietly, because the files are not loud. A file is older than the birth it names.",
+   "caption": [
+    "Before birth",
+    "the file is older"
+   ],
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The file",
+   "camera": "in",
+   "exit": "fade",
+   "picture": "spiral",
+   "with": {
+    "now": "now",
+    "past": "long ago"
+   },
+   "say": "The file belongs to a long record. [beat] Its paper comes from a time before their birth. It was written when the life that will read it has not begun. The record does not know them. It only keeps what happened.",
+   "caption": [
+    "Old paper",
+    "a time before their birth"
+   ],
+   "tension": 0.22,
+   "energy": 0.32,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The file",
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "They open it. [beat] Inside is a name, and the name is theirs. The letters are calm, as if they had waited. The room does not change. The archivist reads their own name in a place that was made before they existed.",
+   "caption": [
+    "A name",
+    "inside the file"
+   ],
+   "tension": 0.35,
+   "energy": 0.38,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "say": "The file points a way. [listen] The birth points another, and they meet in a name.",
+   "caption": [
+    "The ways",
+    "the file and the birth"
+   ],
+   "tension": 0.5,
+   "energy": 0.45,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The turn",
+   "exit": "fade",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "The archivist closes the file. [beat] What was found is kept. They do not put it away. They understand that a name can be older than the life it names.",
+   "caption": [
+    "Kept",
+    "a moment from before"
+   ],
+   "tension": 0.42,
+   "energy": 0.5,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the archivist",
+     "the file",
+     "the name",
+     "the time before birth",
+     "the story"
+    ],
+    "groups": [
+     5
+    ]
+   },
+   "say": "The archivist, the file, the name, the time before birth, and the story. [beat] They were never separate. [climax] The file is a story, and the story is a person. No one else saw it. The shelf keeps the file, and the file keeps the name.\n\nWhat begins in a file can end in understanding. [beat] The archivist leaves the shelf as it was, but the air has changed.",
+   "tension": 0.55,
+   "energy": 0.7,
+   "brightness": 0.75
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 9014
+}

@@ -5259,6 +5259,173 @@
    0.97
   ]
  },
+ "each-takes-the-others-place": {
+  "says": "two cars on one rope trade places: an exchange, a swap, roles reversed, give and take, balance",
+  "why": "Both hang on the same rope, so neither can move without the other; the two instruments cross at the very moment when the cars do.",
+  "scene": {
+   "picture": "ways",
+   "with": {
+    "what": "funicular"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.28,
+   0.45,
+   0.84
+  ]
+ },
+ "two-ways-and-a-signpost": {
+  "says": "they part, meet again higher up, and do not know which way to go: a question, doubt, a decision, a search",
+  "why": "The way ends higher than it began, and so does the music, which stays open.",
+  "scene": {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "question"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.2,
+   0.46,
+   0.92
+  ]
+ },
+ "two-ways-to-one-lamp": {
+  "says": "two people take different ways and arrive at the same place in the evening: a journey, coming home, patience",
+  "why": "",
+  "scene": {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "journey"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.2,
+   0.46,
+   0.95
+  ]
+ },
+ "they-meet-under-blossoms": {
+  "says": "a reunion, a happy end, spring, joy after a long way",
+  "why": "The tree waits all the time and blooms only when both are there.",
+  "scene": {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "happy"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.2,
+   0.46,
+   0.95
+  ]
+ },
+ "they-meet-in-the-rain": {
+  "says": "a sad journey, a farewell, disappointment, being together and still apart",
+  "why": "They arrive at the same place and leave a gap between them.",
+  "scene": {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "sad"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.2,
+   0.46,
+   0.95
+  ]
+ },
+ "the-moon-comes-up": {
+  "says": "a revelation, understanding at last, awe, something great that was there all the time",
+  "why": "The day has to go first; the moon rises from behind the hills that one has looked at all the time.",
+  "scene": {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.2,
+   0.82,
+   0.97
+  ]
+ },
  "flowers-kept-in-a-book": {
   "says": "sad ownership, love that takes, collecting, to have and to lose",
   "why": "Each flower that is kept loses its color, and the bee finds nothing in the end.",

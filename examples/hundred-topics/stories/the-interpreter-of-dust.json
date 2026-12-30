@@ -1,0 +1,118 @@
+{
+ "title": "The Cleaner Knows",
+ "closing": "She knows what visitors leave behind.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "af_heart",
+ "speed": 0.88,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "shut"
+   },
+   "say": "The museum closes. [beat] The visitors go out, and the doors are quiet. The cleaner comes in with her small things. Her work begins when the day is finished. She is alone with the museum, and with what the visitors leave behind. She does not hurry. The building is waiting for her.",
+   "caption": [
+    "Museum",
+    "after the visitors are gone"
+   ],
+   "tension": 0.08,
+   "energy": 0.16,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "Behind",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "say": "They leave behind more than dust. Small traces of having been here. The cleaner walks over them and knows what they leave behind.\n\nShe does not clean away what they leave behind. She reads it as a record of the day. The rooms are empty, but they are not blank.",
+   "caption": [
+    "Traces",
+    "what visitors leave behind"
+   ],
+   "tension": 0.12,
+   "energy": 0.2,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "Behind",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "What they leave behind is small. [beat] It is kept. A moment does not stay where it was. The cleaner knows that some things remain after the visitors are gone. They are held quietly, and they are not lost. What they leave behind has a kind of weight. It anchors the day to the museum.",
+   "caption": [
+    "Kept",
+    "what remains with the cleaner"
+   ],
+   "tension": 0.16,
+   "energy": 0.24,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "revelation"
+   },
+   "say": "At the turn, she stops. [listen] She walks the way that stays behind.",
+   "caption": [
+    "The turn",
+    "the way that stays behind"
+   ],
+   "tension": 0.3,
+   "energy": 0.3,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The turn",
+   "place": "solo",
+   "picture": "season",
+   "with": {
+    "what": "sunset"
+   },
+   "say": "The work is done. [beat]\n\nShe leaves with what she knows, and the museum is quiet.",
+   "tension": 0.22,
+   "energy": 0.26,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "cleaner",
+     "museum",
+     "visitors",
+     "what is left behind",
+     "imaginary short film"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "A cleaner, a museum, visitors, and what they leave behind. [climax] She knows what they leave behind. This is an imaginary short film. It keeps the day after the visitors are gone. What is left behind is not empty. The cleaner knows the traces, and the museum knows its quiet.",
+   "tension": 0.38,
+   "energy": 0.46,
+   "brightness": 0.58
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4382
+}
