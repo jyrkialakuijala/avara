@@ -1,0 +1,124 @@
+{
+ "title": "The island that was not there",
+ "closing": "A place that was only his.",
+ "look": "paper",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "globe",
+   "say": "Once there was a map maker. [beat] He knew every coast by heart, and none of them was his. [beat] He was proud, and he wanted a place that belonged to him alone. He looked at the whole world, and it had nothing for him.",
+   "caption": [
+    "A map maker",
+    "he knew every coast,",
+    "and none was his"
+   ],
+   "tension": 0.12,
+   "energy": 0.2,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The island",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "coral",
+     "island"
+    ]
+   },
+   "say": "So he began with a curl of ink. [beat] It became a coral, and the coral became an island. He gave it a bay, a hill, and a light that shone for nobody. [beat] No ship had ever touched it, and it was his.",
+   "caption": [
+    "The island",
+    "a bay, a hill,",
+    "and a light for nobody"
+   ],
+   "tension": 0.2,
+   "energy": 0.26,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The island",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "one table"
+    ],
+    "targets": [
+     "every harbor"
+    ]
+   },
+   "say": "The chart went out of his room. [beat] It was copied in every harbor, and believed in every harbor. Ships read where the island was, and they packed their things and sailed for it. [beat] Nobody asked whether it was true. They trusted a drawing more than the sea.",
+   "caption": [
+    "The chart",
+    "copied in every harbor,",
+    "believed in every harbor"
+   ],
+   "tension": 0.3,
+   "energy": 0.34,
+   "brightness": 0.58
+  },
+  {
+   "chapter": "The sea",
+   "camera": "in",
+   "picture": "shore",
+   "place": "solo",
+   "exit": "fade",
+   "say": "The ships went out. [beat] They looked for a long time. [beat] The sea gave them nothing but water.",
+   "tension": 0.42,
+   "energy": 0.22,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The sea",
+   "picture": "remains",
+   "with": {
+    "what": "bottle"
+   },
+   "say": "He stayed with his chart. [beat] The island lay on the table, small and safe, and it never sailed.",
+   "caption": [
+    "The island",
+    "small and safe,",
+    "and never sailed"
+   ],
+   "tension": 0.34,
+   "energy": 0.28,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "map maker",
+     "island",
+     "chart",
+     "ships",
+     "sea"
+    ],
+    "groups": [
+     3,
+     2
+    ]
+   },
+   "say": "The ships came back, and nobody landed. [beat] He was the only one who had ever been there. [climax] The island went on waiting for a harbor that would never come.\n\nIt was small, and it was safe, and it was his. [beat] And the sea went on saying nothing.",
+   "tension": 0.5,
+   "energy": 0.44,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 5734
+}

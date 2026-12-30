@@ -1,0 +1,124 @@
+{
+ "title": "One Lit Window",
+ "closing": "The town has one light.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "tale",
+   "with": {
+    "what": "book"
+   },
+   "say": "This is an imaginary short film. It is a film, and it is imaginary. [beat] An artist builds a town of matchsticks. The town has one lit window. That is the matter. A small matter, and a whole film. There is one town. The artist begins. The artist has a town in mind.",
+   "caption": [
+    "Imaginary",
+    "a short film",
+    "an artist and a town"
+   ],
+   "tension": 0.18,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The building",
+   "camera": "in",
+   "picture": "globe",
+   "say": "The artist takes matchsticks. The artist places matchsticks. [beat] The matchsticks are the matter. The town will be made from them. Piece by piece. Matchstick by matchstick. The artist works with the matter. The matter is matchsticks. The matter is enough for a beginning.",
+   "caption": [
+    "Matter",
+    "matchsticks",
+    "for one town"
+   ],
+   "tension": 0.22,
+   "energy": 0.32,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The building",
+   "picture": "network",
+   "with": {
+    "trace": true,
+    "label": "one town"
+   },
+   "say": "The artist builds. One matchstick becomes a line. Another line joins it. [beat] The lines become edges. The edges become a town of matchsticks. The town is small, but it is a town. The town is one. The town grows from the lines. Line after line, the artist keeps building.",
+   "caption": [
+    "Builds",
+    "lines become",
+    "a town of matchsticks"
+   ],
+   "tension": 0.3,
+   "energy": 0.36,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The building",
+   "picture": "puzzle",
+   "with": {
+    "shape": "square",
+    "cut": "squares",
+    "word": "town"
+   },
+   "say": "The pieces are many. The town is one. [beat] The artist does not add anything else. The town is a town of matchsticks. The work goes on. The town becomes complete. One window is not yet lit. Nothing more is needed. The artist waits.",
+   "caption": [
+    "Complete",
+    "the town is complete",
+    "one window is not yet lit"
+   ],
+   "tension": 0.38,
+   "energy": 0.42,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The window",
+   "camera": "in",
+   "picture": "symbol",
+   "with": {
+    "thing": "house",
+    "word": "one lit window"
+   },
+   "say": "One window is lit. [beat] The town has one light.",
+   "caption": [
+    "One light",
+    "the window is lit",
+    "the town has one light"
+   ],
+   "tension": 0.42,
+   "energy": 0.38,
+   "brightness": 0.58
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "artist",
+     "matchsticks",
+     "town",
+     "one lit window"
+    ],
+    "groups": [
+     4
+    ]
+   },
+   "say": "The artist. The matchsticks. The town. One lit window. [climax] The light remains. [beat] The artist has built a town. The town has one lit window. The artist builds. The window is lit. The imaginary short film ends with one light.",
+   "tension": 0.55,
+   "energy": 0.48,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 514
+}

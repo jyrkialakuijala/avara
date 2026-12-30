@@ -1,0 +1,133 @@
+{
+ "title": "One kind thing",
+ "closing": "She made a light. They sold a weapon.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "place": "solo",
+   "say": "An inventor worked alone at night. [beat] She made one kind thing. A small light, to carry.",
+   "tension": 0.1,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The light",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "her room"
+    ],
+    "targets": [
+     "a table",
+     "a street",
+     "a long road"
+    ]
+   },
+   "caption": [
+    "Given away",
+    "one light became",
+    "many lights"
+   ],
+   "say": "She gave it away, and gave it away. [beat] One light became many lights, on a table, in a street, on a long road. [beat] And not one of them grew dim. It asked nothing, and it never ran out.",
+   "tension": 0.15,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The sale",
+   "camera": "in",
+   "picture": "symbol",
+   "with": {
+    "thing": "parcel",
+    "word": "for sale"
+   },
+   "caption": [
+    "The price",
+    "she said a small number",
+    "he said a bigger one"
+   ],
+   "exit": "fade",
+   "say": "Then a stranger came, and asked what it would sell for. [beat] She said a small number. He said a bigger one, and did not look at it. [beat] The light went into a box, and the box went away. Nobody looked inside.",
+   "tension": 0.3,
+   "energy": 0.42,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The sale",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "candle",
+     "torch",
+     "rocket"
+    ]
+   },
+   "caption": [
+    "A weapon",
+    "the same flame",
+    "from a candle to a rocket"
+   ],
+   "exit": "fade",
+   "say": "It was sold as a weapon. [beat] The same flame, from a candle, to a torch, to a rocket. [beat] Nothing in it turned cold. It only turned toward whoever paid for it. It was still the flame that she had made, in her own small room.",
+   "tension": 0.6,
+   "energy": 0.55,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "What is left",
+   "camera": "in",
+   "picture": "remains",
+   "with": {
+    "what": "house"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "The workshop stood empty after her. [beat] The ivy took the windows. [beat] The light never came back.",
+   "tension": 0.35,
+   "energy": 0.22,
+   "brightness": 0.28
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the inventor",
+     "the kind thing",
+     "the price",
+     "the weapon",
+     "the empty workshop"
+    ],
+    "groups": [
+     2,
+     1,
+     2
+    ]
+   },
+   "say": "One inventor, in a small warm room. [beat] One kind thing, and she gave it away. [beat] Then a price. Then a weapon. [climax] And now an empty workshop, with ivy in the windows.\n\nStep back, and look at them together, and the flame is the same flame.\n\nIt was never anything else. [beat] It only ever went toward the hand that carried it, or paid for it.",
+   "tension": 0.5,
+   "energy": 0.6,
+   "brightness": 0.62
+  }
+ ],
+ "character": "serious",
+ "font": "Roboto Slab",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "mood": "that of the story",
+ "seed": 3711
+}

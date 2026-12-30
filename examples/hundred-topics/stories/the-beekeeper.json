@@ -1,0 +1,137 @@
+{
+ "title": "The beekeeper",
+ "closing": "The work remained.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "insects",
+   "with": {
+    "what": "bees"
+   },
+   "say": "In summer, the hives were full. The beekeeper opened them, and the light came out with the bees. He worked slowly, because the season asked for his hands. Every morning he checked the combs. Every evening he listened. [beat] Nothing was missing then.",
+   "caption": [
+    "Summer",
+    "the hives were full"
+   ],
+   "tension": 0.15,
+   "energy": 0.25,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The empty season",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "Then autumn came. The bees did not return. [beat] The hives stayed open, and the air stayed still.",
+   "place": "solo",
+   "exit": "fade",
+   "tension": 0.2,
+   "energy": 0.15,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The keeping",
+   "camera": "in",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "flower",
+     "grass",
+     "fern"
+    ]
+   },
+   "weather": [
+    "rain",
+    "winter",
+    "spring"
+   ],
+   "say": "He kept the hives anyway. [beat] He planted flowers along the wall, and carried water to them. There were no bees to take the honey, but he kept the routine of the yard. He did not know whether they would come back. He kept the yard as if they would. Rain came. Winter came. Spring came.",
+   "caption": [
+    "Keeping",
+    "flowers where bees should be"
+   ],
+   "tension": 0.3,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The keeping",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "hourglass",
+     "candle",
+     "road"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "\n\nAn hourglass ran out. He lit a candle. He walked the road between the hives. [beat] The candle burned down. The road stayed. He carried the empty boxes, and set them in the same place.",
+   "caption": [
+    "Still",
+    "the same road after the bees"
+   ],
+   "exit": "fade",
+   "tension": 0.35,
+   "energy": 0.28,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "What remains",
+   "camera": "in",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "In the last drawer he kept one old frame. [beat] It held no honey, only wax and the shape of summer. The light went through it like amber. [beat] That was the harvest he had left.",
+   "caption": [
+    "One frame",
+    "held the summer still"
+   ],
+   "tension": 0.45,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "beekeeper",
+     "bees",
+     "honey",
+     "pollination",
+     "harvest",
+     "flower"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "He kept the hives after the bees were gone. [climax] The work remained. [beat] Not honey only, but pollination, harvest, flower, and the hand that returns. [beat] The hives stood in the field. The work was complete, and not finished.",
+   "tension": 0.65,
+   "energy": 0.48,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8406
+}

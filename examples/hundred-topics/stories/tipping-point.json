@@ -1,0 +1,136 @@
+{
+ "title": "Held",
+ "closing": "Everything held, until one leaf fell on it.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "field",
+   "with": {
+    "what": "glass"
+   },
+   "place": "solo",
+   "say": "Everything was held. [beat] It was one, and it was whole. [beat] Nothing held it, and it never had to be careful.",
+   "tension": 0.08,
+   "energy": 0.18,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Held",
+   "picture": "knot",
+   "with": {
+    "what": "trefoil"
+   },
+   "say": "One small thing held all of it. [beat] It was never seen, and it was never thanked. [beat] It held quietly, and without ever being asked, and it never once slipped. Everything rested on it, and nothing showed.",
+   "caption": [
+    "One thing",
+    "held everything,",
+    "and was never seen"
+   ],
+   "tension": 0.1,
+   "energy": 0.22,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Held",
+   "picture": "spiral",
+   "with": {
+    "now": "now",
+    "past": "a long time"
+   },
+   "exit": "fade",
+   "say": "It had been held for a long time. [beat] Longer than anything could remember. [beat] And nothing ever came to check on it, and nothing ever came to see.",
+   "caption": [
+    "A long time",
+    "longer than",
+    "anything remembered"
+   ],
+   "tension": 0.08,
+   "energy": 0.16,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The leaf",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "autumn"
+   },
+   "say": "Then, in autumn, a leaf let go. [beat] It was not angry. It was only its time. [beat] It was small, and green, and it meant nothing at all. It turned once in the air, the way leaves do, and it fell on the one thing.",
+   "caption": [
+    "One leaf",
+    "it let go,",
+    "and fell on it"
+   ],
+   "tension": 0.25,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The leaf",
+   "picture": "collapse",
+   "with": {
+    "what": "dominoes"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "One leaf. One touch. [beat] And everything went, all at once, and it did not stop.",
+   "tension": 0.5,
+   "energy": 0.45,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "After",
+   "camera": "in",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "And then it was quiet. [beat] Nothing was lost. Everything lay in one place, and the leaf lay on top of it. [beat] It was kept, and it was enough, and it did not move.",
+   "caption": [
+    "Kept",
+    "everything lay",
+    "in one place"
+   ],
+   "tension": 0.28,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "everything",
+     "one thing",
+     "one leaf",
+     "the fall",
+     "the quiet"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "There was everything. [beat] There was one small thing. And there was one leaf. [climax] And all of it, lying together, was held again. That is all that happened.",
+   "tension": 0.38,
+   "energy": 0.58,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8560
+}

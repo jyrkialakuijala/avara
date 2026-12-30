@@ -1,0 +1,124 @@
+{
+ "title": "The last tour",
+ "closing": "The guide stays with the ice.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "season",
+   "with": {
+    "what": "sunrise"
+   },
+   "say": "The guide wakes before the light. [beat] Today is the last tour over the glacier. [beat] Nobody says so aloud.",
+   "caption": [
+    "The last tour",
+    "over the glacier",
+    "one more time"
+   ],
+   "tension": 0.12,
+   "energy": 0.24,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The glacier",
+   "picture": "spiral",
+   "with": {
+    "now": "the last tour",
+    "past": "childhood"
+   },
+   "say": "The guide grew up with this ice. [beat] As a child they learned its hollows, and where the blue is thin, and where it will hold. [beat] They learned it by walking it in the dark, the way you learn a house. The glacier was longer then. Those years are long now, and the guide remembers the sound of it.",
+   "caption": [
+    "Childhood",
+    "the guide grew up",
+    "with this glacier"
+   ],
+   "tension": 0.16,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The glacier",
+   "picture": "remains",
+   "with": {
+    "what": "rope"
+   },
+   "say": "Up on the ice the guide walks first. [beat] The rope goes from hand to hand, as it has always gone. [beat] The others follow, and they trust the rope. The guide knows where to step, and keeps them safe, and the ice is quiet under them.",
+   "caption": [
+    "The rope",
+    "the guide walks first",
+    "and the others follow"
+   ],
+   "tension": 0.2,
+   "energy": 0.34,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The edge",
+   "camera": "in",
+   "picture": "field",
+   "with": {
+    "what": "melting"
+   },
+   "say": "At the edge the guide stops. [beat] Here the ice used to reach farther down, and the guide crossed it as a child, and knew every stone of it. [beat] Now there is only rock, and water where the ice was. The guide asks the others to go down alone. The guide does not look back.",
+   "caption": [
+    "The edge",
+    "where the ice",
+    "used to be"
+   ],
+   "exit": "fade",
+   "tension": 0.34,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The edge",
+   "place": "solo",
+   "picture": "remains",
+   "with": {
+    "what": "lighthouse"
+   },
+   "say": "The guide stays above them. [beat] Somebody has to keep the way.",
+   "tension": 0.3,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the guide",
+     "the rope",
+     "the glacier",
+     "the last tour",
+     "the way down",
+     "the light"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "A guide. A glacier. A last tour. [beat] They belong together. [climax] The others walk down into the light, and they carry what the guide showed them. [beat] And the guide stays with the ice.",
+   "tension": 0.42,
+   "energy": 0.46,
+   "brightness": 0.55
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 9536
+}

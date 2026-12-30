@@ -1,0 +1,132 @@
+{
+ "title": "The Orchard He Will Not Taste",
+ "closing": "What is planted for another morning.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree"
+    ]
+   },
+   "place": "solo",
+   "say": "An imaginary grandfather plants an orchard. [beat] The fruit will never be his. He puts the young tree into the ground anyway.",
+   "tension": 0.08,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The waiting",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "say": "Then the waiting begins, and the years go by as one year. [beat] Spring opens. Summer fills. Autumn lets go. Winter closes. He keeps his place in it, and the orchard keeps its own time. He counts them not in fruit, but in seasons. There is no hurry in it.",
+   "caption": [
+    "Waiting",
+    "one year,",
+    "and his place in it"
+   ],
+   "tension": 0.14,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The waiting",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "apple"
+    ],
+    "way": "flow",
+    "motion": "stretch"
+   },
+   "say": "An apple ripens. [beat] It falls, and its seed goes into the ground. A sprout comes up. The seed does not know his name. What he cannot taste becomes what he tends. Not for pride, not for reward. For the growing.",
+   "caption": [
+    "Seed",
+    "what he cannot taste",
+    "becomes what he tends"
+   ],
+   "tension": 0.2,
+   "energy": 0.38,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The chair",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "Later, there is an empty chair. [beat] The fruit ripens under it, and nobody comes for it.",
+   "tension": 0.26,
+   "energy": 0.24,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The circle",
+   "camera": "in",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "blossom",
+     "fruit",
+     "seed",
+     "tree",
+     "blossom"
+    ]
+   },
+   "say": "And yet the orchard is not finished with him. [beat] Blossom becomes fruit. Fruit becomes seed. Seed becomes another tree. He planted a beginning, not a meal. The difference is the whole story. He was never the owner of it; he was its beginning. The circle turns without his hand.",
+   "caption": [
+    "Beyond him",
+    "the circle turns",
+    "without his hand"
+   ],
+   "tension": 0.38,
+   "energy": 0.44,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "grandfather",
+     "orchard",
+     "waiting",
+     "empty chair",
+     "apple",
+     "seed",
+     "sprout"
+    ],
+    "groups": [
+     3,
+     4
+    ]
+   },
+   "say": "Step back, and the whole orchard is one light. [beat] The grandfather, the waiting, the empty chair, the apple, the seed, the sprout. They are not separate. What he planted lives by not being his. [climax] The fruit keeps a morning he will never taste.\n\nAnd the tree goes on, for nobody, and for everybody.",
+   "tension": 0.42,
+   "energy": 0.55,
+   "brightness": 0.68
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8401
+}

@@ -1,0 +1,136 @@
+{
+ "title": "The new professor",
+ "closing": "He waits. And he teaches.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "A new professor comes to a new university. [beat] They give him a post, and a class, and a room to himself. [beat] He is the newest of them, and the one they know least. He waits for the day they find him out.",
+   "caption": [
+    "New professor",
+    "a new university,",
+    "and he waits"
+   ],
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Alone",
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "place": "solo",
+   "say": "He practices. [beat] He is afraid they will see through him.",
+   "tension": 0.35,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Alone",
+   "picture": "absorbed",
+   "with": {
+    "what": "reading"
+   },
+   "say": "In the evening, he reads. [beat] He reads until the lamp is low. [beat] He learns the answers he will need, and a few he does not know. And the fear stays with him, in the quiet of the room.",
+   "caption": [
+    "The evening",
+    "he reads for the lecture"
+   ],
+   "tension": 0.3,
+   "energy": 0.35,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The hall",
+   "picture": "gathering",
+   "with": {
+    "what": "university"
+   },
+   "camera": "in",
+   "say": "Then the first lecture. [beat] The hall is full. [beat] He teaches what he knows, and they follow him from one idea to the next. For a moment, he is only a teacher, and the wait is quiet behind him.",
+   "caption": [
+    "The lecture",
+    "he teaches,",
+    "and they follow"
+   ],
+   "tension": 0.35,
+   "energy": 0.45,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The hall",
+   "picture": "puzzle",
+   "with": {
+    "shape": "any",
+    "cut": "any",
+    "word": ""
+   },
+   "say": "But then a hand rises. [beat] A question he cannot answer. [beat] The hall goes quiet.",
+   "caption": [
+    "A question",
+    "he cannot answer"
+   ],
+   "tension": 0.55,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The hall",
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "say": "He answers. [beat] He says that he does not know, and he does not look away. [beat] The class writes it down, and no one calls it a failure. The day does not end; he goes on teaching, and the fear stays, but it is only his.",
+   "caption": [
+    "I do not know",
+    "and he goes on"
+   ],
+   "tension": 0.45,
+   "energy": 0.4,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "professor",
+     "university",
+     "class",
+     "question",
+     "fear",
+     "answer"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "There is a new professor. [beat] There is a new university. [beat] A class waits for him. [climax] And a fear that no one else knows. He keeps his post, and he keeps waiting, and that is the whole story.",
+   "tension": 0.5,
+   "energy": 0.65,
+   "brightness": 0.65
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 9352
+}

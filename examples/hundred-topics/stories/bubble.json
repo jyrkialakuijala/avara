@@ -1,0 +1,125 @@
+{
+ "title": "The speculator",
+ "closing": "He owned everything, and could hold nothing.",
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "voice": "bf_emma",
+ "speed": 0.9,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "globe",
+   "say": "Once, a speculator set out to buy everything. [beat] He began where the ground was.",
+   "caption": [
+    "The speculator",
+    "he sets out to buy everything"
+   ],
+   "tension": 0.1,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "What he bought",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "flower",
+     "grass"
+    ]
+   },
+   "weather": [
+    "spring",
+    "autumn"
+   ],
+   "say": "He bought the tulips first. [beat] Spring came, and the whole field bloomed at once. All that colour belonged to him. [beat] He counted the rows, and counted them again, and paid for every one. Then autumn came, and the bulbs slept under the ground, and he waited.",
+   "caption": [
+    "Tulips",
+    "he buys the field",
+    "and the season is his"
+   ],
+   "tension": 0.2,
+   "energy": 0.45,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "What he bought",
+   "picture": "modern",
+   "with": {
+    "what": "homes",
+    "names": true
+   },
+   "say": "Then he bought the houses. [beat] He owned the walls, the roofs, the doors, and the ground beneath them, and the light that came through them. [beat] He stood in the street, looked up, and counted them again. The whole street was his, and it was quiet, and he wanted more.",
+   "caption": [
+    "Houses",
+    "he buys the walls",
+    "and the street is his"
+   ],
+   "tension": 0.3,
+   "energy": 0.55,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "What he bought",
+   "picture": "field",
+   "with": {
+    "what": "smoke"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then he bought the air. [beat] He closed his hands, and it was gone.",
+   "tension": 0.45,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "What is left",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "exit": "fade",
+   "say": "In the end, he kept the room. [beat] The wind came in through the window he had bought, and moved through everything he owned, and through the rooms he had never entered. [beat] He sat down in the chair, and listened to the house, and to the street, and to himself, and to the air.",
+   "caption": [
+    "The room",
+    "he keeps the chair",
+    "and the wind comes in"
+   ],
+   "tension": 0.35,
+   "energy": 0.25,
+   "brightness": 0.25
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "tulips",
+     "houses",
+     "air",
+     "the speculator"
+    ],
+    "groups": [
+     2,
+     2
+    ]
+   },
+   "say": "Tulips. Houses. Air.\n\nHe had bought them all, and held them all, and called it complete. [climax] And the wind went on, and none of it was his, and it went on without him. [beat] That was the one thing he could never own, and the only thing he could never buy.",
+   "tension": 0.5,
+   "energy": 0.6,
+   "brightness": 0.7
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 7514
+}

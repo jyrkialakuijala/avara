@@ -1,0 +1,118 @@
+{
+ "title": "A bridge from one side",
+ "closing": "It takes both banks.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "blueprint",
+   "with": {
+    "what": "arch",
+    "name": "the bridge",
+    "note": "the shape that stands"
+   },
+   "say": "The work began on one bank, with stone from their own hill, close at hand. [beat] It was easy work, while it stayed on their own ground. No one doubted that it would reach the other side, and no one thought to ask who waited there.",
+   "caption": [
+    "One bank",
+    "the work begins"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The half bridge",
+   "picture": "cloud",
+   "with": {
+    "inside": "his own bank",
+    "outside": "the far bank"
+   },
+   "say": "Then the bridge went out over the water, stone by stone. [beat] It stopped in the air, above nothing, and there was no stone left to lay. He knew his own bank by heart, every stone of it. Across the water, there was only the dark, and no one at all.",
+   "caption": [
+    "The end",
+    "in the air above the water"
+   ],
+   "tension": 0.3,
+   "energy": 0.35,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The half bridge",
+   "picture": "shore",
+   "place": "solo",
+   "exit": "fade",
+   "say": "He waited. [beat] The water came, and went. The sun, the stars, the dawn again.",
+   "tension": 0.2,
+   "energy": 0.15,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "The other side",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   },
+   "say": "He could not finish it alone. [beat] So he rang a call across the water. He did not know who was on the other side, or whether anyone was there at all. [beat] For a long time, the water was still, and he thought of turning back.",
+   "caption": [
+    "The call",
+    "across the water"
+   ],
+   "tension": 0.45,
+   "energy": 0.4,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The other side",
+   "picture": "work",
+   "with": {
+    "what": "bridge"
+   },
+   "say": "Then the far bank answered with stone. [beat] And the work began there too, and reached across the water.",
+   "caption": [
+    "The answer",
+    "of stone"
+   ],
+   "tension": 0.5,
+   "energy": 0.55,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "one bank",
+     "the other bank",
+     "the water",
+     "the waiting",
+     "the call",
+     "the meeting"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "He had built from one side only. [beat] And it was never his to finish. [climax] A bridge needs both banks, and both hands, and the will to ask. [beat] What one side begins, the other must carry on. [beat] And then it is a bridge, and anyone may cross, and none of it is his alone.",
+   "tension": 0.55,
+   "energy": 0.7,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4395
+}

@@ -1,0 +1,112 @@
+{
+ "title": "The shared window",
+ "closing": "What one watches becomes what one paints.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "say": "Two painters shared a window. The morning light fell between them, and made one light of two. Each had a canvas. Each had a brush. They worked in silence, and the room was quiet, and the hours were good, and the light was theirs together.",
+   "caption": [
+    "The window",
+    "two painters shared the light"
+   ],
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "owl",
+    "word": ""
+   },
+   "say": "But one painter's eyes moved. Not to their own canvas, which waited white and patient. Not to the window. To the other. To the steady hand. To the brush that knew where it went, and never hesitated. The watching began, and it did not stop.",
+   "caption": [
+    "The watching",
+    "eyes moved from their own canvas"
+   ],
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   },
+   "say": "The days went by, and the watcher painted what they saw. Not the world outside the window. Only the other, and the way the other held the brush, and the tilt of the head. Their own canvas stayed white. The brush hung still. The paint dried on it, and cracked.",
+   "caption": [
+    "White canvas",
+    "the brush hung still"
+   ],
+   "tension": 0.3,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then one morning, the other painter did not come. [beat] The watcher kept watching. But there was nothing to see.",
+   "tension": 0.4,
+   "energy": 0.15,
+   "brightness": 0.2
+  },
+  {
+   "picture": "remains",
+   "with": {
+    "what": "stump"
+   },
+   "say": "At last, the watcher turned to their own canvas. The paint was dry and cracked, and the brush was stiff. They picked it up. They painted. Not the other. Not the world outside. They painted the empty chair, and the space where the light had been.",
+   "caption": [
+    "The turn",
+    "the brush touched its own canvas"
+   ],
+   "tension": 0.5,
+   "energy": 0.35,
+   "brightness": 0.4
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "two painters",
+     "a window",
+     "watching",
+     "a white canvas",
+     "an empty chair"
+    ],
+    "groups": [
+     5
+    ]
+   },
+   "say": "Two painters. One window. [beat] A white canvas. An empty chair. [climax] What one watches becomes what one paints.",
+   "tension": 0.7,
+   "energy": 0.45,
+   "brightness": 0.7
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 9749
+}

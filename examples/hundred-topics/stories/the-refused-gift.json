@@ -1,0 +1,150 @@
+{
+ "title": "The unopened gift",
+ "closing": "Nobody has seen inside.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "parcel",
+    "word": "the gift"
+   },
+   "place": "solo",
+   "say": "None of this happened. It is only a parcel, and a family. [beat] It comes one winter, and it stays.",
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The winter table",
+   "camera": "in",
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "caption": [
+    "The parcel",
+    "goes from hand to hand",
+    "and nobody opens it"
+   ],
+   "say": "It is wrapped in brown paper, with no name on it. Somebody puts it on the table, and it stays there. [beat] Then it goes from hand to hand, every winter, and nobody wants to be the first to open it.",
+   "tension": 0.18,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The years",
+   "camera": "in",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "flower",
+     "grass"
+    ]
+   },
+   "weather": [
+    "winter",
+    "rain",
+    "spring"
+   ],
+   "caption": [
+    "The years",
+    "the paper goes yellow"
+   ],
+   "say": "Winter, rain, and spring again. The paper goes yellow, and the string stays the same. [beat] Outside, the years go on, and the room stays warm. The gift does not.",
+   "tension": 0.26,
+   "energy": 0.33,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The years",
+   "picture": "layers",
+   "with": {
+    "layers": [
+     "brown paper",
+     "string",
+     "brown paper",
+     "string",
+     "brown paper"
+    ]
+   },
+   "caption": [
+    "Paper over paper",
+    "they wrap it again"
+   ],
+   "say": "Every winter they wrap it again. Paper over paper, and string over string, until it is too thick to see through. [beat] It is heavier than it was, and nobody remembers the paper it came in, or who brought it.",
+   "tension": 0.34,
+   "energy": 0.36,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The years",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "One winter, some of them do not come back. [beat] The parcel goes on with fewer hands.",
+   "tension": 0.45,
+   "energy": 0.26,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The ribbon",
+   "camera": "in",
+   "picture": "gesture",
+   "with": {
+    "what": "grandparent"
+   },
+   "caption": [
+    "The ribbon",
+    "tied in a new knot",
+    "for small hands"
+   ],
+   "say": "A child asks what is inside. Nobody can tell her. [beat] She is old now, and she ties the ribbon in a new knot, and puts the parcel in the small hands of her own.",
+   "tension": 0.4,
+   "energy": 0.36,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the parcel",
+     "the ribbon",
+     "the hands",
+     "the years",
+     "the winter",
+     "the family"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "The parcel goes on. Nobody has seen inside. [beat] It is not the box they kept. [climax] It is the winter, and the ribbon, and the hands, and the years, and the table it comes to. \n\nAnd next winter it will go on again, in the same paper, with the same knot.",
+   "tension": 0.5,
+   "energy": 0.48,
+   "brightness": 0.58
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2098
+}

@@ -1,0 +1,138 @@
+{
+ "title": "The keeper stays",
+ "closing": "The light turns. The keeper stays.",
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "remains",
+   "with": {
+    "what": "lighthouse"
+   },
+   "place": "solo",
+   "say": "A lighthouse on a rock. [beat] One man keeps it. [beat] He lights it, he watches it, and he stays.",
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "picture": "blueprint",
+   "with": {
+    "what": "clock",
+    "name": "the turning lamp",
+    "note": "it never tires"
+   },
+   "chapter": "The machine",
+   "say": "Then the lighthouse was automated. [beat] A machine took the turning: the lamp, the lens, the long turn through the night. It does not sleep, and it does not ask what the light is for. [beat] The keeper watched it work.",
+   "caption": [
+    "The machine",
+    "takes the turning",
+    "of the light"
+   ],
+   "tension": 0.25,
+   "energy": 0.4,
+   "brightness": 0.35
+  },
+  {
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "dusk",
+     "the climb",
+     "the lamp",
+     "morning"
+    ]
+   },
+   "chapter": "The staying",
+   "camera": "in",
+   "say": "The machine did not need him. [beat] He stayed anyway. [beat] The same climb at dusk, the same lamp, the same sea in the morning. Round and round, the way the light goes, whether or not anyone watches. It was only a lamp now, and only a man.",
+   "caption": [
+    "The rounds",
+    "the same climb,",
+    "the same lamp"
+   ],
+   "tension": 0.3,
+   "energy": 0.45,
+   "brightness": 0.4
+  },
+  {
+   "picture": "shore",
+   "place": "background",
+   "points": [
+    "fog",
+    "a small boat",
+    "the light turned"
+   ],
+   "chapter": "The staying",
+   "exit": "fade",
+   "say": "Then came a night of fog. [beat] A small boat came in, slow, unsure of the rocks. The light turned for it, as it always turns, and brought it home.\n\nThe keeper stood at the glass, and did nothing at all.",
+   "tension": 0.45,
+   "energy": 0.32,
+   "brightness": 0.28
+  },
+  {
+   "picture": "polarity",
+   "with": {
+    "left": "the machine",
+    "right": "the keeper",
+    "shapes": [
+     "gear",
+     "hand"
+    ],
+    "lead": [
+     1,
+     0
+    ]
+   },
+   "chapter": "The staying",
+   "say": "In the morning the light was still burning, and so was he. [beat] No one had asked him to stay. [beat] Two things make one light now. A machine that never tires. A keeper who never leaves. Neither one is the light alone.",
+   "caption": [
+    "One light",
+    "a machine that turns,",
+    "a keeper who waits"
+   ],
+   "tension": 0.38,
+   "energy": 0.5,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "lighthouse",
+     "keeper",
+     "light",
+     "machine",
+     "boat",
+     "sea",
+     "night"
+    ],
+    "groups": [
+     3,
+     2,
+     2
+    ]
+   },
+   "say": "A lighthouse. A keeper. A light. [beat] Each one alone is only a part. [climax] Together they are a way through the dark.\n\nThe machine turns. The keeper stays. The boat comes in. The sea goes on. And the light goes on.",
+   "tension": 0.3,
+   "energy": 0.68,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2407
+}

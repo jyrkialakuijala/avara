@@ -1,0 +1,130 @@
+{
+ "title": "One sentence, ten thousand stones",
+ "closing": "A word, and a way out.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "sound",
+   "with": {
+    "what": "mandala"
+   },
+   "say": "One sentence was spoken. [beat] It was small. The town heard it as law.",
+   "caption": [
+    "One sentence",
+    "small, but heard",
+    "as law"
+   ],
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The stones",
+   "picture": "field",
+   "with": {
+    "what": "endless"
+   },
+   "place": "background",
+   "points": [
+    "the law",
+    "ten thousand stones",
+    "the wall",
+    "one sentence"
+   ],
+   "say": "The law named a price. [beat] Ten thousand stones, they said. Not to break, but to carry. A wall must be raised around one sentence, and every stone carried by hand, from the river to the square, and back again.",
+   "tension": 0.25,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The stones",
+   "picture": "room",
+   "with": {
+    "what": "stairs"
+   },
+   "say": "So they carried. The stones went up, and up, and always came back to the beginning. [beat] One step, then another, then the same step again. The weight did not grow smaller, and the way did not end. They began to doubt the sentence they had spoken.",
+   "caption": [
+    "The weight",
+    "effort that ends",
+    "where it began"
+   ],
+   "tension": 0.4,
+   "energy": 0.25,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The road",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "stones",
+     "road"
+    ]
+   },
+   "say": "Then, one evening, they saw it differently. [beat] The stones were not a wall. Set in a line, they were a road. They put them down, one by one, and the road grew toward the gate. What had been a prison became a way out.",
+   "caption": [
+    "The way",
+    "the stones were",
+    "never a wall"
+   ],
+   "tension": 0.45,
+   "energy": 0.35,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The road",
+   "picture": "season",
+   "with": {
+    "what": "sunset"
+   },
+   "say": "At the end of the road, the sentence was spoken once more. [beat] It was no longer a law. Only a word, said out loud, and a way to walk away into the evening. The town did not answer, and the road was theirs.",
+   "caption": [
+    "The way out",
+    "a word, no longer",
+    "a law"
+   ],
+   "tension": 0.5,
+   "energy": 0.4,
+   "brightness": 0.6
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "one sentence",
+     "ten thousand stones",
+     "the burden",
+     "the road",
+     "the end"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "Step back, and see them together.\n\n[climax] One sentence. Ten thousand stones. And the road between them.",
+   "tension": 0.5,
+   "energy": 0.48,
+   "brightness": 0.8
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4094
+}

@@ -1,0 +1,116 @@
+{
+ "title": "The loan",
+ "closing": "The decision stands. The question stays.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the request"
+    ],
+    "targets": [
+     "the program"
+    ]
+   },
+   "say": "A person wants a loan. [beat] They have a plan, and they have written it down carefully: what they own, what they owe, and what they hope to become. [beat] They have asked people before. People have looked at them, and have said no, and have looked away.\n\nNow they wait for what comes.",
+   "caption": [
+    "The loan",
+    "what they own, what they hope for"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "picture": "neuralnet",
+   "with": {
+    "what": "forward"
+   },
+   "say": "The program decides. [beat] It does not argue, and it does not hesitate. [beat] Yes, or no.",
+   "caption": [
+    "The answer",
+    "yes, or no"
+   ],
+   "tension": 0.2,
+   "energy": 0.38,
+   "brightness": 0.4
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "stairs"
+   },
+   "say": "The person asks why. [beat] They ask the people around them, and even those who made the program. [beat] Nobody can tell them. The answer is there, and the reason is not.\n\nThe question has no one to answer it, and no place to go, and it stays.",
+   "caption": [
+    "Why",
+    "nobody can tell them"
+   ],
+   "tension": 0.32,
+   "energy": 0.45,
+   "brightness": 0.42
+  },
+  {
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "place": "solo",
+   "say": "They look for the reason. [beat] It leaves no trace.",
+   "tension": 0.45,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "picture": "remains",
+   "with": {
+    "what": "bottle"
+   },
+   "say": "The decision stands. [beat] The loan is given, or it is refused. [beat] The person goes on with their life, as people do. The hope stays small, and it goes with them, and they do not put it down.",
+   "caption": [
+    "What stays",
+    "the hope stays small"
+   ],
+   "tension": 0.42,
+   "energy": 0.42,
+   "brightness": 0.48
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the person",
+     "the loan",
+     "the program",
+     "the answer",
+     "the question"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "Step back, and look at them together. [beat] The person, the loan, the program, the answer, the question. [climax] They belong together, and none of them can explain the others. [beat] That is the whole story. [beat] And the story goes on, as long as there are people who ask, and programs that do not answer, and questions that stay.",
+   "tension": 0.5,
+   "energy": 0.65,
+   "brightness": 0.7
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 7307
+}

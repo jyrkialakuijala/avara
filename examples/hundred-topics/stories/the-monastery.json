@@ -1,0 +1,129 @@
+{
+ "title": "The first page",
+ "closing": "He writes it again.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "gathering",
+   "with": {
+    "what": "library"
+   },
+   "say": "In the library, a monk takes a book to copy. [beat] The first page is empty. He writes one line, and looks at it a long time. It is not the line he wants. [beat] So he writes it again. And that is how thirty years begin, one line at a time.",
+   "caption": [
+    "One line",
+    "written twice,",
+    "and thirty years begin"
+   ],
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Thirty years",
+   "picture": "comb",
+   "with": {
+    "what": "rods"
+   },
+   "say": "Line by line, the pen goes over the page. [beat] Each line answers a little differently.",
+   "caption": [
+    "Line by line",
+    "one after another,",
+    "each one different"
+   ],
+   "tension": 0.18,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Thirty years",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "place": "background",
+   "points": [
+    "one line",
+    "the same line",
+    "winter and spring",
+    "summer and autumn",
+    "thirty years"
+   ],
+   "exit": "fade",
+   "say": "One line, and a year goes by. [beat] The same line, and another year after it. Winter, and the room is cold. Spring, and the ink runs again. Summer, and the page is full. Autumn, and he turns to the next one. [beat] Thirty years, and the book grows. He never sees the whole of it.",
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Page one",
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "place": "solo",
+   "camera": "in",
+   "say": "Then he turns back to the first page. [beat] The mistake is there. [beat] He knows that hand.",
+   "tension": 0.5,
+   "energy": 0.28,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "Page one",
+   "picture": "remains",
+   "with": {
+    "what": "stump"
+   },
+   "exit": "fade",
+   "say": "He does not close the book. [beat] He takes page one, and writes it again. Slowly, as if it were the first day.\n\nOutside, the year goes on. He does not know whether the book will ever be finished. He only knows how it must begin.",
+   "caption": [
+    "Again",
+    "the book begins",
+    "at the beginning"
+   ],
+   "tension": 0.4,
+   "energy": 0.38,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the monk",
+     "the book",
+     "one line",
+     "page one",
+     "a mistake",
+     "his own hand",
+     "thirty years",
+     "the beginning"
+    ],
+    "groups": [
+     3,
+     3,
+     2
+    ]
+   },
+   "say": "A monk. A book. One line, written twice. [beat] Thirty years, and a mistake on the first page. [climax] And still the hand goes on. [beat] The book is not finished. Neither is the hand. Everything he wrote, he wrote from that one page.",
+   "tension": 0.45,
+   "energy": 0.48,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 996
+}

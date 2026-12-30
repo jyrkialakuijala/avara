@@ -1,0 +1,131 @@
+{
+ "title": "The rumour walks",
+ "closing": "A rumour walks through a town faster than its victim.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "market"
+    ],
+    "targets": [
+     "the stall"
+    ]
+   },
+   "say": "It begins in the market. A basket falls, and no one knows why. The woman at the stall looks up too late. [beat] Before she knows anything, the rumour has a sentence. It is small, and it is already walking. No one means harm. That is how it walks. It has no owner.",
+   "caption": [
+    "A sentence",
+    "begins in the market",
+    "and starts walking"
+   ],
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The walk",
+   "camera": "in",
+   "picture": "network",
+   "place": "background",
+   "with": {
+    "trace": true,
+    "label": "the town"
+   },
+   "points": [
+    "market",
+    "square",
+    "lane",
+    "window"
+   ],
+   "say": "It leaves the market, crosses the square, slips down the lane, and stops at a window. [beat] Every ear makes it truer. Every mouth makes it faster. The town does not decide; it repeats. The places are only places. The rumour makes them routes.",
+   "caption": [
+    "The town",
+    "makes it truer",
+    "and faster"
+   ],
+   "tension": 0.22,
+   "energy": 0.42,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The walk",
+   "picture": "room",
+   "place": "solo",
+   "with": {
+    "what": "chair"
+   },
+   "say": "The woman is not there. [beat] The room keeps saying her name, but softer.",
+   "tension": 0.3,
+   "energy": 0.24,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   },
+   "say": "By the time she returns, it is already built. [beat] Everyone points at it. No one remembers laying a stone. It is made of words that no one owns.",
+   "caption": [
+    "A wall",
+    "made of repeated words"
+   ],
+   "tension": 0.4,
+   "energy": 0.5,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The turn",
+   "picture": "shore",
+   "say": "The rumour does not stop. [beat] It walks on after the woman has gone. The town calls that memory, and keeps the shape of her in its mouth. But the shape is empty. No hand can hold it. What remains is not the woman, but the path.",
+   "caption": [
+    "After",
+    "the rumour keeps walking"
+   ],
+   "tension": 0.5,
+   "energy": 0.56,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "market",
+     "rumour",
+     "town",
+     "woman",
+     "chair",
+     "wall"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "The beginning was a market. [beat] The end is a town that believes its own echo. [climax] The woman is gone. The chair is empty. The wall remains. Only the rumour remains, walking from light to light. Step back, and the matter becomes a shape. No name is left.",
+   "tension": 0.62,
+   "energy": 0.68,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 3043
+}

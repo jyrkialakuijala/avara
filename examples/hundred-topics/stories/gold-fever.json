@@ -1,0 +1,133 @@
+{
+ "title": "Gold in the riverbed",
+ "closing": "The gold stayed. The water did not.",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "first light",
+     "the crossing",
+     "the market",
+     "the lamps",
+     "sleep"
+    ]
+   },
+   "say": "This is not true. It is imagined.\n\nThere was a town where the river turned. [beat] Its day began with water, and ended with water. Whatever the town needed, the water carried to the door. [beat] The boats, the washing, the songs at night, all of it moved with the water. Nobody in the town thought of the water as a thing.",
+   "caption": [
+    "River town",
+    "the day went round",
+    "with the water"
+   ],
+   "tension": 0.1,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Gold",
+   "camera": "in",
+   "picture": "symbol",
+   "with": {
+    "thing": "gem",
+    "word": "gold"
+   },
+   "place": "solo",
+   "say": "One morning the water gave up a shine. [beat] Gold, lying in the riverbed.",
+   "tension": 0.15,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "Gold",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the river"
+    ],
+    "targets": [
+     "the gold",
+     "the sand"
+    ]
+   },
+   "say": "And the river became a tool. [beat] It was pushed, and turned, and made to carry what was heavy, and everyone dug. The digging grew, and the water was only a way to move the sand. [beat] The town grew rich, and nobody looked at the water any more.",
+   "caption": [
+    "Turned",
+    "the river became",
+    "a tool for the gold"
+   ],
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.5,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "What is left",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   },
+   "place": "solo",
+   "say": "Then the water went somewhere else. [beat] The town woke in the morning, and heard nothing at all.",
+   "exit": "fade",
+   "tension": 0.5,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "What is left",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "They kept the shine. [beat] The water went on without them. [beat] It is still going somewhere, and has never come back.",
+   "caption": [
+    "Kept",
+    "the shine stayed",
+    "the water went on"
+   ],
+   "tension": 0.45,
+   "energy": 0.35,
+   "brightness": 0.35
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the river",
+     "the town",
+     "the gold",
+     "the dry bed",
+     "the sound of water"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "A town, a river, and a shine in the water. [beat] Step back now, and look at them all together. [climax] The river was the town, and the town was the river. [beat] Take the water away, and all that is left is a hole in the ground, where the water used to be. And a story that people tell, about the town that found gold, and lost its river.",
+   "tension": 0.4,
+   "energy": 0.6,
+   "brightness": 0.65
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 9891
+}

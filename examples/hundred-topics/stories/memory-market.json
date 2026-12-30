@@ -1,0 +1,131 @@
+{
+ "title": "The Memory Market",
+ "closing": "The poor forget first.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "memories"
+    ],
+    "targets": [
+     "the market"
+    ]
+   },
+   "say": "In this town, in a story, memories could be sold. [beat] They were carried to the market as small warm things. [beat] A person could bring one, and the market would pay. The market did not ask what the memory was. It only asked that it could be carried away.",
+   "caption": [
+    "Market",
+    "memory could be sold"
+   ],
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The market",
+   "picture": "few",
+   "place": "solo",
+   "with": {
+    "few": 5,
+    "few_label": "the poor",
+    "many_label": "what the market bought"
+   },
+   "say": "The poor came first. [beat] They sold what they could not keep, and the market paid before the rich had anything to offer.",
+   "tension": 0.18,
+   "energy": 0.32,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The market",
+   "picture": "room",
+   "exit": "fade",
+   "with": {
+    "what": "chair"
+   },
+   "say": "One morning, a person sold a warm memory. [beat] It was gone from the market in a moment. [beat] No one saw it leave. The buyer only closed a hand. But the place where it had lived stayed empty, and the days kept passing over it.",
+   "caption": [
+    "Empty",
+    "the place where",
+    "the memory lived"
+   ],
+   "tension": 0.35,
+   "energy": 0.4,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The price",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "candle",
+     "hourglass"
+    ]
+   },
+   "say": "And the poor forgot first. [beat] A candle became an hourglass. [beat] Then the hourglass ran out.",
+   "caption": [
+    "Forgot first",
+    "a candle becomes",
+    "an hourglass"
+   ],
+   "tension": 0.45,
+   "energy": 0.48,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The price",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "The buyers kept what they bought. [beat] Some held a moment like amber, safe and bright, while the seller walked away with less. [beat] They stacked the bright moments where no one could take them. No one asked where the memories came from. The rich had more behind them, and the poor had less behind them.",
+   "caption": [
+    "Amber",
+    "bought moments kept",
+    "where no one can take them"
+   ],
+   "tension": 0.55,
+   "energy": 0.52,
+   "brightness": 0.36
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "memory",
+     "market",
+     "poor",
+     "buyers",
+     "forgetting",
+     "town"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "The market stayed open. [beat] Some bought back what the town had sold. No one knows what was sold first.\n\n[climax] The poor still forgot first. [beat] And the town did not close. The town kept its price for keeping.",
+   "tension": 0.7,
+   "energy": 0.75,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2517
+}

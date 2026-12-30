@@ -39,3 +39,24 @@ A trial with the first four topics (`stories-before/`), written by the same loca
 - All four stories were valid at the first attempt, and each has one or two of the metaphors, as the task asks.
 - They fit: the abandoned house and the empty chair for two sisters who do not speak, the suitcase for a village that is flooded.
 - **`morph` with words that are not things is weak.** The writer asks for "dementia", "purpose", "disappearance", and what is drawn is a sign that nobody can read; for "water" an anchor came.
+
+## All hundred
+
+`python3 examples/hundred-topics/land.py films` then wrote the stories (`stories/`) with a changed writer: `morph` takes only things that one can draw, and the words of the topic bring associations from `idea_generator/`.
+99 of 100 became a valid story, most at the first attempt; `the-translator` failed four times. They have 605 scenes and use 53 pictures; 24 were never chosen.
+
+| Picture | Stories of 99 | |
+|---|---|---|
+| `constellation` | 99 | always the last scene: the task demands it |
+| `room` chair | 42 | whoever is gone left a chair |
+| `ways` | 34 | 33 of the 58 stories that were begun after the task had named it as an example, 1 of the 41 before |
+| `relic` amber | 25 | the end of a story that wants to keep something |
+| `garden` | 22 | the years go by |
+
+- **The writer takes what its task names.** `constellation` and `ways` show it. A picture that is named as an example is no longer a choice.
+- **It likes a chair and a piece of amber too much.** Each is right in its story, but not in every second film of a series.
+- **The metaphors fit where the topic has things**: the light a nurse gives away until the well is dry (`burnout`), a last tour over the ice (`the-glacier`), rowing over one's own roofs (`village-under-water`).
+- **They do not fit where a thing has no picture**: the last speaker of a language talks to the birds, and we see waves (`the-last-speaker`); a ring becomes a pepper (`the-diver`).
+- **29 stories begin by saying that they are imagined**, because the task of this experiment said so. That is a mistake of the task, not of the writer.
+
+The 34 stories with `ways` are not here yet: they need a picture that is not finished.

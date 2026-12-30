@@ -1,0 +1,126 @@
+{
+ "title": "The last speaker",
+ "closing": "One voice. Many wings.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "One woman was left, the last speaker of her language. [beat] There was nobody to answer her.",
+   "caption": [
+    "The last speaker",
+    "of a language",
+    "and no one to answer"
+   ],
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "Talking",
+   "picture": "waves",
+   "say": "There was no one left to answer her, so she talked to the birds. [beat] She went out into the field and said the old words slowly, the way you say them to a child. [beat] And the field answered, from many throats at once.",
+   "caption": [
+    "The birds",
+    "she said the old words",
+    "and the field answered"
+   ],
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Talking",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "envelope",
+     "owl"
+    ]
+   },
+   "weather": [
+    "calm"
+   ],
+   "place": "solo",
+   "say": "Every word she kept, she folded into an envelope. [beat] One calm evening, an owl carried it away.",
+   "tension": 0.18,
+   "energy": 0.22,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The years",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "exit": "fade",
+   "say": "The years went round the house. [beat] She grew older, and slower, and said the words less often. The birds came back each spring, and said them in the right order, and taught them to the young ones that had never heard a person speak. The house grew quiet. The fields did not.",
+   "caption": [
+    "The years",
+    "went round the house",
+    "and the birds came back"
+   ],
+   "tension": 0.3,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The years",
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "exit": "fade",
+   "say": "In the end she spoke her last word into the cold air. [beat]\n\nAfter her, the birds said it. The young ones learned it from the old ones, and carried it over the field, and over the roofs, and over the water.",
+   "caption": [
+    "The last word",
+    "spoken into the cold",
+    "kept by wings"
+   ],
+   "tension": 0.38,
+   "energy": 0.4,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the last speaker",
+     "the language",
+     "the empty chair",
+     "the birds",
+     "the field",
+     "the last word"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "One woman. One language. And a field of birds that still say her words. [beat] She was the last speaker. [climax] She was not the last voice. [beat] Step back, and listen. The language did not end with her. It only learned to fly, from one throat into many.",
+   "tension": 0.45,
+   "energy": 0.48,
+   "brightness": 0.7
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 2905
+}

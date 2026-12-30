@@ -1,0 +1,129 @@
+{
+ "title": "Half a street",
+ "closing": "It is half, and it is yours.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "spiral",
+   "with": {
+    "now": "now",
+    "past": "childhood"
+   },
+   "say": "You go back to the street where you grew up. You have been away a long time. You remember every turn of it, and every light in the windows, and the smell of the rain on the pavement. You have kept it safe, the way you keep a thing you are afraid to lose. [beat] You have walked away from it, and now you are back.",
+   "caption": [
+    "The return",
+    "to the street",
+    "of childhood"
+   ],
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The street",
+   "picture": "scales",
+   "with": {
+    "names": [
+     "the remembered street",
+     "the found street"
+    ],
+    "sizes": [
+     40,
+     20
+    ],
+    "shapes": []
+   },
+   "say": "You walk it. It is half the size you remember. The houses are half. The gardens are half. The doors are half. You stop and look. [beat] Everything you knew is half. And it is still the street. You walk on, and the lights are the same, and the air is the same. [beat] You are the same.",
+   "caption": [
+    "Half",
+    "the street",
+    "you remember"
+   ],
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The street",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "You look for the child you were. You wait by the door. You call out. [beat] Nobody comes.",
+   "caption": [
+    "Waiting",
+    "the child you were",
+    "does not come"
+   ],
+   "tension": 0.3,
+   "energy": 0.25,
+   "brightness": 0.2
+  },
+  {
+   "chapter": "The keeping",
+   "camera": "in",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "place": "solo",
+   "say": "You kneel. The mark is down at your knee. You touch it. [beat] It is still there.",
+   "tension": 0.25,
+   "energy": 0.2,
+   "brightness": 0.35
+  },
+  {
+   "picture": "remains",
+   "with": {
+    "what": "suitcase"
+   },
+   "say": "The evening comes. You stand up and look at the street. It is small, and it is still yours. You put your hand on the wall. [beat] The wall is warm, the way it was. You take one last look. You breathe the air. [beat] You leave the way you came.",
+   "caption": [
+    "Carried",
+    "the street goes",
+    "with you"
+   ],
+   "tension": 0.3,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the street",
+     "the child",
+     "the half",
+     "the mark",
+     "the carrying"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "You carried it all this time. [climax] It is half, and it is yours. You walk on, and the street goes with you. Small, and lit, and yours. And you do not let go. [beat] It is enough.",
+   "tension": 0.4,
+   "energy": 0.45,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8652
+}

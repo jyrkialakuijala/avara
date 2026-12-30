@@ -1,0 +1,139 @@
+{
+ "title": "The seed bank in the ice",
+ "closing": "The seed bank remains.",
+ "character": "serious",
+ "font": "Inter",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "soloist": 1,
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "crystal",
+   "place": "background",
+   "with": {
+    "what": "freezing"
+   },
+   "points": [
+    "a seed bank",
+    "the ice",
+    "the guard"
+   ],
+   "say": "This is an invented story. [beat] A seed bank lies in the ice. People guard it in a bad year. Seeds go into the cold, and the ice has all of them. Nothing inside moves. [beat] The ice is not a guard. It only makes the way hard, and slows every step. The guard keeps what the ice holds.",
+   "caption": [
+    "Seed bank",
+    "in the ice",
+    "guarded in a bad year"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The bad year",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "road",
+     "candle"
+    ],
+    "way": "wind",
+    "motion": "sway",
+    "matter": "shards"
+   },
+   "say": "Then a bad year comes. Wind takes the road. [beat] A candle stays lit. And under the ice, a seed waits.",
+   "caption": [
+    "The bad year",
+    "wind takes the road",
+    "a candle stays lit"
+   ],
+   "tension": 0.34,
+   "energy": 0.44,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "The bad year",
+   "picture": "layers",
+   "with": {
+    "layers": [
+     "ice",
+     "seeds",
+     "the guard"
+    ]
+   },
+   "say": "Inside, the bank is kept in order. [beat] Above, the ice. Below, the seeds. Between them, the guard. The guard does not own the seeds. The guard keeps the order that lets them remain. Nothing here is clever. It is only kept.",
+   "caption": [
+    "Order",
+    "ice above, seeds below",
+    "the guard between"
+   ],
+   "tension": 0.26,
+   "energy": 0.34,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The turning",
+   "camera": "in",
+   "place": "solo",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "The watch ends. [beat] The chair stays empty. The guard is out in the ice.",
+   "tension": 0.2,
+   "energy": 0.2,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The turning",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "say": "When the year turns, the ice changes its mind. [beat] It cracks along its whole length. Then it holds. The seed bank does not open. It only waits, until the year is done.\n\nWhat is kept does not hurry.",
+   "caption": [
+    "The year",
+    "it cracks",
+    "then it holds"
+   ],
+   "tension": 0.5,
+   "energy": 0.42,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "seed bank",
+     "the ice",
+     "the guard",
+     "the bad year",
+     "the candle",
+     "the seed"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "The bad year is over. The ice still holds. [climax] The seeds are cold. The bank remains. And the people who guard it remain.",
+   "tension": 0.35,
+   "energy": 0.65,
+   "brightness": 0.7
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4769
+}

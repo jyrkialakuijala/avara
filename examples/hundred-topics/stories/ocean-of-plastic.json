@@ -1,0 +1,135 @@
+{
+ "title": "Longer than an empire",
+ "closing": "Glass, water, time.",
+ "voice": "bm_george",
+ "speed": 0.87,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "candle",
+     "road"
+    ],
+    "way": "wind",
+    "motion": "sway",
+    "matter": "shards"
+   },
+   "say": "An empire stood above the sea, and it was thirsty. Its wells were low. [beat] Somebody wrote a few words, sealed them in glass, and pushed them out past the rocks, where the water took them. [beat] A candle in a room. A road with no end.",
+   "caption": [
+    "Glass",
+    "a few words, and the sea"
+   ],
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The empire",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the empire"
+    ],
+    "targets": [
+     "war",
+     "a treaty",
+     "refugees"
+    ]
+   },
+   "say": "The empire that made the bottle was never still. [beat] It fought a war, and then it signed a treaty. Then its people walked out of it, thirsty like everyone else. The borders closed behind them. [beat] Nobody remembered the bottle, and the sea did.",
+   "caption": [
+    "The empire",
+    "war, a treaty, and leaving"
+   ],
+   "tension": 0.22,
+   "energy": 0.4,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The empire",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "In the end there was sand. [beat] The wind walked over what was left of the empire, and filled it in.",
+   "tension": 0.3,
+   "energy": 0.3,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The sea",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "snail",
+     "hourglass"
+    ],
+    "way": "flow",
+    "motion": "turn",
+    "matter": "dust"
+   },
+   "say": "The bottle went on without it. The sea did not know whose it was, and it did not ask. [beat] Slower than a snail. The years fell through an hourglass, grain by grain, and the water kept its own time. [beat] It had outlasted the empire that made it.",
+   "caption": [
+    "Longer",
+    "than the empire that made it"
+   ],
+   "tension": 0.38,
+   "energy": 0.42,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The sea",
+   "picture": "shore",
+   "exit": "fade",
+   "say": "At last the water gave it back. [beat] A stranger opened the glass on the sand.\n\nThe words were gone.",
+   "caption": [
+    "The sea",
+    "gave it back"
+   ],
+   "tension": 0.45,
+   "energy": 0.4,
+   "brightness": 0.46
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "bottle",
+     "sea",
+     "empire",
+     "words",
+     "shore",
+     "years"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "Nothing here was meant to last. [beat] A bottle, a sea, an empire, a few words. [climax] And still the water carried them, all of them together, for longer than anyone meant. [beat] Longer than the empire. Longer than its words.",
+   "tension": 0.52,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 1726
+}

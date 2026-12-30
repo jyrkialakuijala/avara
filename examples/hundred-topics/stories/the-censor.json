@@ -1,0 +1,139 @@
+{
+ "title": "The Crossed-Out Lines",
+ "closing": "One line was left standing.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "read",
+     "cross out",
+     "send back"
+    ]
+   },
+   "say": "Once, in an imaginary town, there was a censor whose whole life was crossing out lines. [beat] He read the pages. He crossed out whatever was too free. He sent every page back. [beat] He had never seen a face behind the words, and he did not want to. The town was grey, and the office quieter.",
+   "caption": [
+    "The censor",
+    "his whole life",
+    "was crossing out lines"
+   ],
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The poems",
+   "camera": "in",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the poet"
+    ],
+    "targets": [
+     "the censor"
+    ]
+   },
+   "say": "Then one day the poems began to come, from a hand he had never seen. [beat] He read every line, even the ones he meant to end. [beat] He read them twice, and began to wait for them.",
+   "caption": [
+    "The poems",
+    "from a hand",
+    "he had never seen"
+   ],
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The poems",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "tree",
+     "flower",
+     "grass"
+    ]
+   },
+   "weather": [
+    "winter",
+    "spring"
+   ],
+   "say": "For years the lines were only lines to end. [beat] Then winter came. [beat] And spring came after it. The voice behind the crossed-out lines began to grow, and would not leave him. He began to know the voice by heart.",
+   "caption": [
+    "Spring",
+    "the voice began",
+    "to grow"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The line",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "place": "solo",
+   "say": "One line, he could not cross out. [beat] His hand stopped over it. [beat] The line stood.",
+   "tension": 0.3,
+   "energy": 0.28,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The line",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "The page went back, with one line still standing. [beat] The poet read it. [beat] The poet kept it, and did not cross it out. It was the first page that came back whole, and the first line that was not ended.",
+   "caption": [
+    "Kept",
+    "one line",
+    "still standing"
+   ],
+   "tension": 0.25,
+   "energy": 0.38,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the censor",
+     "the poet",
+     "the crossed-out lines",
+     "the line that stood",
+     "the page",
+     "the hand"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "A censor, a poet, and the lines between them. [climax] What began as crossed-out lines became the way the two wrote to each other. [beat] Neither of them was ever alone again. The grey town was a little brighter.",
+   "tension": 0.4,
+   "energy": 0.45,
+   "brightness": 0.65
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 6372
+}

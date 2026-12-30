@@ -1,0 +1,120 @@
+{
+ "title": "The stairs that do not go up",
+ "closing": "One small step, every evening.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "stairs"
+   },
+   "place": "solo",
+   "say": "Every evening, when the light went out, she came to the stairs. [beat] She never asked where they led.",
+   "tension": 0.1,
+   "energy": 0.24,
+   "brightness": 0.26
+  },
+  {
+   "chapter": "Going down",
+   "picture": "comb",
+   "with": {
+    "what": "rods"
+   },
+   "say": "One step down, and then the next. [beat] The evenings came, and each one took her a little further. [beat] She never counted them, and she never stopped. The stairs went on, and she went with them, and that was her evening.",
+   "caption": [
+    "One step",
+    "and then the next",
+    "evening after evening"
+   ],
+   "tension": 0.14,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Going down",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "exit": "fade",
+   "say": "Then one evening she stopped and looked back. [beat] The stairs did not go up.\n\nShe went on down anyway.",
+   "caption": [
+    "No way up",
+    "only the way down"
+   ],
+   "tension": 0.34,
+   "energy": 0.2,
+   "brightness": 0.24
+  },
+  {
+   "chapter": "The bottom",
+   "camera": "in",
+   "picture": "shore",
+   "place": "background",
+   "points": [
+    "a last step",
+    "quiet",
+    "nothing to climb"
+   ],
+   "say": "At the bottom the stairs ended. [beat] There was a last step, and quiet, and nothing to climb. [beat] She sat down, and let the evening come over her. For the first time she did not have to go anywhere, and she did not know what to do with her hands.",
+   "tension": 0.26,
+   "energy": 0.32,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The bottom",
+   "picture": "season",
+   "with": {
+    "what": "sunset"
+   },
+   "exit": "fade",
+   "say": "The evening came on, and she did not move. [beat] She was at rest. [beat] She had come a long way to sit at the bottom of stairs, and it was enough. Nobody called her, and nobody asked her to come back up.",
+   "caption": [
+    "At rest",
+    "nobody called her",
+    "nobody asked her up"
+   ],
+   "tension": 0.2,
+   "energy": 0.38,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the first step",
+     "the stairs",
+     "the evening",
+     "the quiet",
+     "the way down"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "Every evening, one small step down. [beat] The stairs did not go up. [climax] And she was not lost. She had a way to go, and a place to rest, and the evening was long enough for both. [beat] That was all the stairs had ever asked of her.",
+   "tension": 0.3,
+   "energy": 0.55,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 544
+}

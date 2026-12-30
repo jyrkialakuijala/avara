@@ -1,0 +1,131 @@
+{
+ "title": "The Third Year",
+ "closing": "The third year ends with enough.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "say": "In an imagined valley, the third dry year begins. The fields are brown. The wells are low. The road is a line of dust. The people do not speak of luck. [beat] They speak of rain, and wait for it.",
+   "caption": [
+    "Third year",
+    "brown fields, low wells"
+   ],
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "Waiting",
+   "picture": "insects",
+   "with": {
+    "what": "ants"
+   },
+   "say": "They do not only wait. They sow what they have, mend what is broken, and carry water from far places. [beat] Hope becomes a small task, done again and again, until the hands remember how to work. [beat] The day ends with the same question.",
+   "caption": [
+    "Work",
+    "hands that do not stop"
+   ],
+   "tension": 0.18,
+   "energy": 0.3,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "Waiting",
+   "picture": "remains",
+   "with": {
+    "what": "stump"
+   },
+   "say": "Then, in a field that looked finished, a green shoot appears. [beat] It is small. It is enough to begin again. Not enough to feed anyone, but enough to change the waiting. The valley looks at it as a promise.",
+   "caption": [
+    "One shoot",
+    "small enough to begin"
+   ],
+   "tension": 0.26,
+   "energy": 0.36,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "Rain",
+   "camera": "in",
+   "place": "solo",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "grass"
+    ]
+   },
+   "weather": [
+    "wind",
+    "rain"
+   ],
+   "say": "Then wind. Then rain. [beat] The dry ground drinks.",
+   "tension": 0.38,
+   "energy": 0.44,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "Rain",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "the rain"
+    ],
+    "targets": [
+     "the soil",
+     "the roots",
+     "the hands"
+    ]
+   },
+   "say": "The rain does not finish the story by falling. [beat] A valley is complete when what it waited for has entered its days, its work, and its bread. The people taste the change in the air. [beat] Even the stones seem to breathe. There is enough.",
+   "caption": [
+    "Enough",
+    "what the valley waited for"
+   ],
+   "tension": 0.48,
+   "energy": 0.47,
+   "brightness": 0.56
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the valley",
+     "the third year",
+     "the waiting",
+     "the work",
+     "a green shoot",
+     "the rain",
+     "enough"
+    ],
+    "groups": [
+     4,
+     3
+    ]
+   },
+   "say": "The valley had waited. [beat] Then the rain came. [climax] And what had been dry was open again. [beat] The people did not own the rain. They only learned to meet it. In the third year, the waiting ends, and the green begins. The rain may return, and so may the waiting, but this evening is enough.",
+   "tension": 0.6,
+   "energy": 0.49,
+   "brightness": 0.7
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 9686
+}

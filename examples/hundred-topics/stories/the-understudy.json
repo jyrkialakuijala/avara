@@ -1,0 +1,121 @@
+{
+ "title": "The understudy",
+ "closing": "The life they had not learned.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "comb",
+   "with": {
+    "what": "rods",
+    "count": 12
+   },
+   "say": "The understudy had learned every part. [beat] A walk, a cough, a grief, a farewell. They knew the entrance, the pause, the turn of the head. [beat] Each was learned by heart, until the parts were almost a whole person. They could enter any room, and belong to it for a moment. They had no room of their own.",
+   "caption": [
+    "Every part",
+    "learned by heart"
+   ],
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The parts",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "But the part they could not learn was their own life. [beat] It had no body to sit in. No one had written it, and no one could cast it. [beat] The seat stayed cold, and the call came anyway.",
+   "caption": [
+    "The life",
+    "unplayed"
+   ],
+   "tension": 0.18,
+   "energy": 0.32,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "relic",
+   "place": "solo",
+   "with": {
+    "what": "mirror"
+   },
+   "say": "Then the line they had not learned was given. [beat] Be yourself. The face gave no answer.",
+   "tension": 0.28,
+   "energy": 0.22,
+   "brightness": 0.2
+  },
+  {
+   "chapter": "The turn",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "snail",
+     "shell"
+    ]
+   },
+   "say": "They played the part anyway. [beat] A snail, and its shell. [beat] The voice was right, but the person inside was nowhere they could reach. The house did not notice. They bowed to a voice that was not theirs.",
+   "caption": [
+    "The part",
+    "played anyway",
+    "with no life in it"
+   ],
+   "tension": 0.36,
+   "energy": 0.4,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The end",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "key"
+   },
+   "say": "At the end, they stopped playing a part. [beat] They found what fit their own life, and turned it slowly. [beat] The lock gave way, and for the first time the door was not a stage door. It opened on an ordinary day. No one spoke. For once, the quiet was theirs.",
+   "caption": [
+    "The key",
+    "fit their own life"
+   ],
+   "tension": 0.44,
+   "energy": 0.45,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the understudy",
+     "the parts",
+     "the life",
+     "the stage"
+    ],
+    "groups": [
+     4
+    ]
+   },
+   "say": "The parts were learned. [climax] The life was not. [beat] The understudy stepped into the light, and the stage became a name. [beat] They carried it out with them. It did not need applause.",
+   "tension": 0.5,
+   "energy": 0.55,
+   "brightness": 0.65
+  }
+ ],
+ "character": "fine",
+ "font": "Linux Libertine O",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 3754
+}

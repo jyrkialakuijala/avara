@@ -1,0 +1,132 @@
+{
+ "title": "One honest report",
+ "closing": "And the light still goes through it.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "serious",
+ "font": "PT Serif",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "envelope",
+    "word": ""
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "One person saw something that should not stay hidden. [beat] So they wrote an honest report. [beat] It said what they saw.",
+   "tension": 0.1,
+   "energy": 0.22,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The company",
+   "picture": "gathering",
+   "with": {
+    "what": "round_table"
+   },
+   "caption": [
+    "Listened to",
+    "the report is read aloud",
+    "and everybody is heard"
+   ],
+   "say": "The report was read aloud. [beat] Everybody sat down as equals, and each one was heard. [beat] For a while, honesty still meant something there. They believed the person who had written it, and they wanted to understand what they had seen, and what to do about it.",
+   "tension": 0.18,
+   "energy": 0.34,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The company",
+   "picture": "room",
+   "with": {
+    "what": "shut"
+   },
+   "exit": "fade",
+   "caption": [
+    "Silence",
+    "no one is blamed",
+    "the work goes on"
+   ],
+   "say": "Then the company answered. [beat] Its answer was silence. [beat] No one was blamed, and no one was punished. No one wrote back, and no one explained. The report was set aside, and the work went on as before. The silence was enough for everyone.",
+   "tension": 0.3,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Stone",
+   "camera": "in",
+   "picture": "crystal",
+   "with": {
+    "what": "freezing"
+   },
+   "place": "background",
+   "points": [
+    "the halls",
+    "the desks",
+    "the answers",
+    "the people"
+   ],
+   "caption": [
+    "Stone",
+    "the company turns to stone",
+    "nothing falls down"
+   ],
+   "say": "Then the company began to turn to stone. [beat] Nothing fell down. Everything only stopped moving, and no one noticed at first.\n\nThe halls went first, then the desks, then the answers, then the people, and the stone kept them all inside it.",
+   "tension": 0.45,
+   "energy": 0.45,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Stone",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "caption": [
+    "Kept",
+    "the stone closes",
+    "around the report"
+   ],
+   "say": "The stone closed around the report. [beat] It kept it safe. [beat] And no one could reach it.",
+   "tension": 0.42,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "one person",
+     "one report",
+     "the company",
+     "the silence",
+     "the stone",
+     "the light"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "One person wrote what they saw. [beat] A company could not hear it.\n\nThe stone closed around the report, and kept it. [climax] And the light still goes through it. [beat] That is the whole story: one honest report, and a company that turned to stone around it.",
+   "tension": 0.55,
+   "energy": 0.62,
+   "brightness": 0.7
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 6605
+}

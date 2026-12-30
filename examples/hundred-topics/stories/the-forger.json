@@ -1,0 +1,109 @@
+{
+ "title": "Nobody may know",
+ "closing": "Nobody may know.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "say": "In a room with no light but a lamp, a painter learned to imitate. [beat] He could make the masters' strokes breathe, and their colors answer his hand. But the rule stood over the easel like a law, nobody may know. [beat] So he practiced being no one. When he lifted the brush, he lifted no name.",
+   "caption": [
+    "No one",
+    "the rule nobody may know",
+    "he practiced being no one"
+   ],
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.25
+  },
+  {
+   "picture": "field",
+   "with": {
+    "what": "marble"
+   },
+   "say": "He mixed their colors until his own vanished. [beat] Then he painted not beside them, but beyond them. The false hand grew truer than the true. [beat] It was not imitation anymore. It was the masters' own skill, done better. The eye could not tell where the master ended and the forger began.",
+   "caption": [
+    "Beyond",
+    "the false hand grew truer",
+    "not beside them, but beyond"
+   ],
+   "tension": 0.18,
+   "energy": 0.3,
+   "brightness": 0.3
+  },
+  {
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   },
+   "place": "solo",
+   "say": "A visitor stood too close. [beat] The secret rang like a bell.",
+   "tension": 0.32,
+   "energy": 0.16,
+   "brightness": 0.2
+  },
+  {
+   "picture": "remains",
+   "with": {
+    "what": "bottle"
+   },
+   "say": "He did not show it. [beat] He chose the bottle. The best work stayed small, bright, and out of reach, with its own storm inside the glass. [beat] The masters kept their place in the light. He carried the proof, and said nothing. No eye found the cork; no hand lifted it.",
+   "caption": [
+    "Hidden",
+    "small, bright, out of reach",
+    "he carried the proof"
+   ],
+   "tension": 0.42,
+   "energy": 0.34,
+   "brightness": 0.32
+  },
+  {
+   "picture": "shore",
+   "place": "solo",
+   "say": "Time passed. [beat] The painting was never shown. [beat] Nobody knew, and the forger went on being no one.",
+   "tension": 0.3,
+   "energy": 0.2,
+   "brightness": 0.4
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the painter",
+     "the masters",
+     "the painting",
+     "the secret",
+     "the rule"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "Step back, and the little story is whole. [beat] There was the painter who painted better. There were the masters, still in the light. [climax] There was the painting, and the secret. [beat] Nobody may know. [beat] That was the end, and it was enough.",
+   "tension": 0.55,
+   "energy": 0.48,
+   "brightness": 0.65
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 6961
+}

@@ -1,0 +1,137 @@
+{
+ "title": "The garden in the wreck",
+ "closing": "The sea keeps what it takes.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "af_heart",
+ "speed": 0.88,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "waves",
+   "say": "The sea keeps what it takes. [beat] Long ago, somebody lost a ring in this wreck, and the water kept it. [beat]\n\nShe goes down alone, with one small lamp. Above her the daylight is already leaving, and below her nothing moves.",
+   "caption": [
+    "The ring",
+    "lost long ago in the wreck"
+   ],
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The wreck",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "ring",
+     "pepper"
+    ],
+    "way": "wind"
+   },
+   "say": "She goes into the hold by hand, where the lamp reaches nothing far, and the cold is older than the ship. [beat] The ring is not where it fell, and not in the silt. [beat]\n\nWhat is left of it is pepper, drifting in the lamp light, and the water that takes it away.",
+   "caption": [
+    "Gone",
+    "the ring, and the water",
+    "that took it away"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The wreck",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "The ring was not hers. [beat] It was for the one who does not come. [beat]\n\nShe keeps searching anyway.",
+   "caption": [
+    "Whose ring",
+    "the one who does not come"
+   ],
+   "tension": 0.2,
+   "energy": 0.22,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The garden",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "place": "solo",
+   "say": "Then a door, where the hull had been. [beat]\n\nShe does not look for the ring now. She goes through.",
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The garden",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "fern",
+     "flower",
+     "grass"
+    ]
+   },
+   "weather": [
+    "calm",
+    "spring"
+   ],
+   "place": "solo",
+   "say": "Inside is a garden. [beat]\n\nA calm, slow spring, where nothing should grow. Nobody tends it, and it asks nothing back. It only grows. [beat]\n\nShe stays a long time, and does not take anything.",
+   "tension": 0.3,
+   "energy": 0.45,
+   "brightness": 0.62
+  },
+  {
+   "chapter": "The garden",
+   "picture": "shore",
+   "say": "She comes up with empty hands. [beat]\n\nThe water takes her footprints, one after another. The garden stays below, and goes on growing without her.",
+   "caption": [
+    "Empty hands",
+    "and that is enough"
+   ],
+   "tension": 0.28,
+   "energy": 0.38,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the diver",
+     "the wreck",
+     "the ring",
+     "the chair",
+     "the garden",
+     "the light"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "She came down for one small ring. [beat] She came up with nothing at all. [climax] And the garden goes on without her, and that is enough.\n\nThe sea keeps what it takes. And it grows what it keeps, slowly, in the dark, for nobody.",
+   "tension": 0.4,
+   "energy": 0.62,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8237
+}

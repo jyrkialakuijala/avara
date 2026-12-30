@@ -1,0 +1,137 @@
+{
+ "title": "Breakfast",
+ "closing": "The small things were never small.",
+ "voice": "af_heart",
+ "speed": 0.88,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "cup",
+    "word": "breakfast"
+   },
+   "place": "solo",
+   "say": "Morning. [beat] The window is still grey. Two cups on the table, and the two of them, as always.",
+   "tension": 0.1,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The table",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "the kettle",
+     "the toast",
+     "the weather",
+     "the door"
+    ]
+   },
+   "caption": [
+    "Imagined",
+    "what two people",
+    "say at breakfast"
+   ],
+   "say": "They say the small things first. The weather, the bread, how much time is left. [beat] Every morning it comes around again: the kettle, the toast, the door. [beat] The words are not much. But they hold the day up, the way a table holds two cups. And they know by heart what the other will say, and say it first.",
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The table",
+   "picture": "room",
+   "with": {
+    "what": "shut"
+   },
+   "exit": "fade",
+   "caption": [
+    "The door",
+    "a thing to say",
+    "that does not come out"
+   ],
+   "say": "One morning, one of them stops at the door with the key in the hand. [beat] There is a thing to say. [beat] It is in the room with them, and it does not come out.\n\nOutside, it is still winter, and the street is still blue.",
+   "tension": 0.35,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The unsaid",
+   "camera": "in",
+   "picture": "polarity",
+   "with": {
+    "left": "what they say",
+    "right": "what they keep",
+    "shapes": [
+     "bread",
+     "hourglass"
+    ],
+    "lead": [
+     0,
+     0
+    ]
+   },
+   "exit": "fade",
+   "caption": [
+    "The unsaid",
+    "it stands between",
+    "the two cups"
+   ],
+   "say": "Everything they say is bread. [beat] Everything they keep is an hourglass nobody turns. [beat] It stands between the two cups, and neither of them reaches for it. So they say the weather again, and the bread, and the time, and the light outside.",
+   "tension": 0.3,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "After",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "The next morning the cup is still set. [beat] The chair is empty. [beat] The bread goes cold in its place.",
+   "tension": 0.2,
+   "energy": 0.12,
+   "brightness": 0.25
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "two cups",
+     "the bread",
+     "the weather",
+     "the door",
+     "the key",
+     "the morning"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "Two cups. The bread. The weather. The door. The key. [beat] One morning, one table, and everything they did not say was sitting with them. [climax] The small things were never small. [beat] They were the only things there were, and in the end they were enough.",
+   "tension": 0.45,
+   "energy": 0.45,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 9904
+}

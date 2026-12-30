@@ -1,0 +1,118 @@
+{
+ "title": "The night of her life",
+ "closing": "The voice is gone. The night stays.",
+ "character": "fine",
+ "font": "Linux Libertine O",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "Tonight is the night of her life. [beat] She has waited for it a long time, and she knows the song by heart, every note and every breath. Behind a dark door, the whole hall is waiting too, in the dark, holding its breath. She is ready, and the night is ready.",
+   "caption": [
+    "The night",
+    "of her life"
+   ],
+   "tension": 0.15,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The song",
+   "camera": "in",
+   "picture": "sound",
+   "with": {
+    "what": "ridges"
+   },
+   "say": "She steps into the light. [beat] The hall grows quiet, and every face turns to her. The first note rises, and the song fills the room, over every seat, from wall to wall. For a moment, everything is as she had dreamed it, and the night is hers.",
+   "caption": [
+    "The song",
+    "rises over the hall"
+   ],
+   "tension": 0.25,
+   "energy": 0.4,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The silence",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "well"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "The song goes on. She reaches for the last note. [beat]\n\nAnd then the voice is gone.",
+   "tension": 0.5,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The silence",
+   "picture": "shore",
+   "say": "The hall is quiet. [beat] The silence goes on, and nobody moves. She stands in the light, and the light stays on her. The night waits with her, and does not end. It is the longest moment of the night.",
+   "caption": [
+    "The silence",
+    "goes on, and nobody moves"
+   ],
+   "tension": 0.35,
+   "energy": 0.15,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "What remains",
+   "camera": "in",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "exit": "fade",
+   "say": "The song is over. [beat] But the night stays. It stays the way it was, kept and whole, and it will not change. She lost the voice on that night. She kept the night, and the night keeps her.",
+   "caption": [
+    "The night",
+    "stays, the way it was"
+   ],
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the singer",
+     "the voice",
+     "the song",
+     "the night",
+     "the silence",
+     "the light"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "One night. One voice. One song. [beat]\n\nAnd the silence that came after. [climax] They are kept together, and they stay. The night of her life is over. And it is not over.",
+   "tension": 0.5,
+   "energy": 0.45,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 9311
+}

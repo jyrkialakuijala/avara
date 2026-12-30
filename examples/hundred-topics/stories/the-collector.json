@@ -1,0 +1,132 @@
+{
+ "title": "The collector's dream",
+ "closing": "To be kept, and to fly.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "hourglass",
+     "butterfly"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "A man lived at the edge of a meadow, and spent his whole life with a net. [beat] The years fell like sand through an hourglass, and his glass cases filled with butterflies. He knew every flower, and every path. [beat] He loved them best when they were still.",
+   "caption": [
+    "The collector",
+    "a life with a net",
+    "the cases filled"
+   ],
+   "tension": 0.1,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The wish",
+   "camera": "in",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "One night, he wished to be kept too. [beat] Pinned in the glass, perfect, and never lost again. It seemed to him the safest thing in the world, and the most complete. [beat] So he slept, and dreamed of being the specimen.",
+   "caption": [
+    "Kept",
+    "the wish to be kept",
+    "still, and complete"
+   ],
+   "exit": "fade",
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The dream",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "cage"
+   },
+   "place": "solo",
+   "say": "In the dream, the case stood open before him. [beat] The light was warm. [beat] He stayed.",
+   "tension": 0.3,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The dream",
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   },
+   "say": "But the stillness he had wished for was an ending. [beat] Pinned, the wings could not carry him anywhere. The meadow went on without him. [beat] He lay in the glass, and could not fly.",
+   "caption": [
+    "Still",
+    "wings that cannot fly",
+    "are only wings"
+   ],
+   "exit": "fade",
+   "tension": 0.45,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The morning",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "sunrise"
+   },
+   "say": "\n\nHe woke in the morning. [beat] The room was quiet, and the light was new. He walked to the case, and opened the glass. [beat] The butterflies rose into the light, one after another, and the room filled with wings. He did not close it again. He watched them until they were small.",
+   "caption": [
+    "Morning",
+    "he opened the glass",
+    "and let them go"
+   ],
+   "tension": 0.3,
+   "energy": 0.55,
+   "brightness": 0.65
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the collector",
+     "the butterfly",
+     "the pin",
+     "the glass",
+     "the dream",
+     "flight"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "Look at them together. [beat] The collector, the case, the wings, the dream. [beat] He wished to be kept, and learned that what he loved was flight. [climax] The glass stands open, and the wonder goes on.",
+   "tension": 0.35,
+   "energy": 0.7,
+   "brightness": 0.8
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8735
+}

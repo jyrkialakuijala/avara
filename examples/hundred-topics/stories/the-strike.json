@@ -1,0 +1,130 @@
+{
+ "title": "The first birds",
+ "closing": "The stroke stopped. The birds came.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "light",
+ "font": "Cabin",
+ "colors": {
+  "background": "F5F8FC",
+  "text": "1B1C22",
+  "silver": "5E5148",
+  "steel": "B08D70",
+  "field": "DDE6F2",
+  "main": "3F7BDB",
+  "light": "1F4FA8",
+  "accent": "B84E08"
+ },
+ "colors_why": "the creator's own palette for the character 'light'",
+ "scenes": [
+  {
+   "picture": "blueprint",
+   "with": {
+    "what": "engine",
+    "name": "the factory",
+    "note": "one stroke, always"
+   },
+   "say": "There was a town below the hill, and a factory in it. [beat] It never stopped. The stroke went on, night after night, and day after day. [beat] The people were born under it, and grew old under it, and never once asked what the sound was.",
+   "caption": [
+    "The factory",
+    "the same stroke",
+    "night after night"
+   ],
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The noise",
+   "camera": "in",
+   "picture": "comb",
+   "with": {
+    "what": "rods",
+    "count": 24
+   },
+   "say": "The knock went through the walls, through the floors, into sleep. [beat] It was so near that nobody heard it anymore. [beat] The town called it the weather. Children were born into it, and grew up never learning the difference.",
+   "caption": [
+    "The knock",
+    "so near that nobody",
+    "heard it any more"
+   ],
+   "tension": 0.25,
+   "energy": 0.45,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The noise",
+   "picture": "room",
+   "with": {
+    "what": "shut"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then one morning the stroke stopped. [beat] The great door closed, and the yard stood open.",
+   "tension": 0.3,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The birds",
+   "camera": "in",
+   "picture": "sound",
+   "with": {
+    "what": "ridges"
+   },
+   "place": "solo",
+   "say": "And into the quiet came something thin and sure. [beat] A bird sang.",
+   "tension": 0.2,
+   "energy": 0.28,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The birds",
+   "picture": "garden",
+   "with": {
+    "plants": [
+     "grass",
+     "flower",
+     "tree"
+    ]
+   },
+   "weather": [
+    "spring",
+    "sun"
+   ],
+   "say": "Then another bird answered, and another, until the morning was full of them. [beat] The town came out into the yard and stood still, and listened. Green went up through the cracks. Spring came, and then the sun stayed longer. [beat] The birds built in the old pipes, and the children grew up knowing that sound instead.",
+   "caption": [
+    "The yard",
+    "green through the cracks",
+    "and birds in it"
+   ],
+   "tension": 0.25,
+   "energy": 0.42,
+   "brightness": 0.72
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the factory",
+     "the stroke",
+     "the quiet",
+     "the bird",
+     "the town"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "The factory went on standing. The quiet went on staying. [climax] And the town heard the birds for the first time. It had not known there was such a sound, and it had never thought to listen. Now it listens every morning.",
+   "tension": 0.32,
+   "energy": 0.6,
+   "brightness": 0.85
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 4056
+}

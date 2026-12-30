@@ -1,0 +1,128 @@
+{
+ "title": "The first quiet morning",
+ "closing": "An imaginary morning.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "say": "The war has passed. The morning is wide and empty. [beat] It is the first quiet morning after a war. [beat] Nobody trusts it. The quiet feels like something held too carefully.",
+   "caption": [
+    "After",
+    "the first quiet morning",
+    "nobody trusts it"
+   ],
+   "exit": "fade",
+   "tension": 0.18,
+   "energy": 0.25,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "The morning",
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   },
+   "say": "Between them stands what the war left. [beat] Each waits for the other to move first. Neither crosses. The quiet is not trust. It is only the absence of noise, and that is not enough. The morning does not ask permission.",
+   "caption": [
+    "The wall",
+    "night on one side",
+    "day on the other"
+   ],
+   "exit": "fade",
+   "tension": 0.25,
+   "energy": 0.3,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The morning",
+   "picture": "gesture",
+   "with": {
+    "what": "tea"
+   },
+   "say": "Then somebody makes tea. A cup is set on the sill, facing the wall. [beat] It is not an answer. It is only an offer. An offer can be refused, and no one says so.",
+   "caption": [
+    "Tea",
+    "a cup facing the wall",
+    "an offer, not an answer"
+   ],
+   "exit": "fade",
+   "tension": 0.22,
+   "energy": 0.35,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Trust",
+   "picture": "remains",
+   "with": {
+    "what": "rope"
+   },
+   "say": "Trust is thin. It breaks in the hands. [beat] The last part holds, if no one pulls. Nobody wants to be the first to pull. Trust cannot be ordered, and it cannot be borrowed. So the morning passes without either hand.",
+   "caption": [
+    "Trust",
+    "a thin rope",
+    "the last part holds"
+   ],
+   "exit": "fade",
+   "camera": "in",
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "Trust",
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "No one steps through. [beat] But the way stays open, and the morning stays quiet. That is almost more than anyone can bear. It is not peace, but it is enough to begin.",
+   "caption": [
+    "Open",
+    "the way stays open",
+    "no one steps through"
+   ],
+   "exit": "fade",
+   "tension": 0.42,
+   "energy": 0.5,
+   "brightness": 0.52
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "morning",
+     "war",
+     "quiet",
+     "trust"
+    ],
+    "groups": [
+     2,
+     2
+    ]
+   },
+   "say": "Morning. War. Quiet. Trust. [climax] It is an imaginary morning, not a memory. Yet it stands here, small enough to hold, and quiet enough to hear. If a cup is enough, the day may begin, and nobody need call it peace.",
+   "tension": 0.5,
+   "energy": 0.7,
+   "brightness": 0.75
+  }
+ ],
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "mood": "that of the story",
+ "seed": 1400
+}

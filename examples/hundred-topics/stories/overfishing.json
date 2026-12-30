@@ -1,0 +1,116 @@
+{
+ "title": "The Nets Grow Larger",
+ "closing": "The nets grow larger and the sea grows quieter.",
+ "voice": "bf_emma",
+ "speed": 0.88,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "waves",
+   "say": "Imagine a sea at the hour when light is thin. [beat] There are nets on it, small enough to be missed, yet part of the matter. At the beginning, the sea is only itself, and the nets are only nets. Nothing has happened yet, except that they are there.",
+   "caption": [
+    "Sea",
+    "and nets at the beginning"
+   ],
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.28
+  },
+  {
+   "picture": "field",
+   "with": {
+    "what": "endless"
+   },
+   "place": "solo",
+   "say": "Then the nets grow larger. [beat] The pattern goes beyond the edge of the water.",
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "picture": "shore",
+   "say": "And with the larger nets, the sea grows quieter. [beat] The waves still move, but they no longer argue with the shore. The water keeps its distance from the sound. What was busy becomes still, not because the sea has ended, but because the nets are larger.",
+   "caption": [
+    "Quieter",
+    "the sea grows quieter"
+   ],
+   "tension": 0.28,
+   "energy": 0.35,
+   "brightness": 0.3
+  },
+  {
+   "picture": "polarity",
+   "with": {
+    "left": "nets",
+    "right": "quiet",
+    "shapes": [
+     "",
+     ""
+    ],
+    "lead": [
+     0.0,
+     0.0
+    ]
+   },
+   "say": "The quiet is not empty. [beat] It is the other pole of the same matter. Nets on this side, quiet on the other. They turn together, because they belong together, and the sea keeps its quiet.",
+   "caption": [
+    "Poles",
+    "nets and quiet"
+   ],
+   "tension": 0.35,
+   "energy": 0.32,
+   "brightness": 0.34
+  },
+  {
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "beginning",
+     "larger nets",
+     "quieter sea",
+     "end"
+    ]
+   },
+   "say": "It has a beginning, and it has an end. [beat] The nets grow larger. The sea grows quieter. The ring closes, and the matter is complete. What seemed like separate changes was only a movement, seen from different sides.",
+   "caption": [
+    "Complete",
+    "the matter is complete"
+   ],
+   "tension": 0.42,
+   "energy": 0.4,
+   "brightness": 0.38
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "nets",
+     "sea",
+     "quiet"
+    ],
+    "groups": [
+     3
+    ]
+   },
+   "say": "Step back now, and look at the whole. [beat] Nets, larger and larger. [climax] And a sea, quieter and quieter. They are not separate things. They are the same matter, seen together. The nets grow larger. The sea grows quieter. And in that quiet, the matter is complete.",
+   "tension": 0.5,
+   "energy": 0.48,
+   "brightness": 0.55
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8154
+}

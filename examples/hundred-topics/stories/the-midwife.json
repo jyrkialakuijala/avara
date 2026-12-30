@@ -1,0 +1,116 @@
+{
+ "title": "The first minute",
+ "closing": "The first minute of a whole valley.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "arm",
+   "with": {
+    "word": "valley"
+   },
+   "say": "It is imagined. [beat] A sentence is all there is: a midwife, a valley, a first minute. [beat] Nothing more is written.",
+   "caption": [
+    "Imagined",
+    "a midwife, a valley,",
+    "a first minute"
+   ],
+   "tension": 0.1,
+   "energy": 0.18,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "Night",
+   "picture": "field",
+   "with": {
+    "what": "clouds"
+   },
+   "say": "The valley lies low before anyone comes. [beat] It is waiting for its first minute, and it does not yet know how large it is going to be. [beat] Nobody can tell it, and nobody has to. A midwife is called, and she goes down into the dark.",
+   "caption": [
+    "The valley",
+    "waiting for its first minute"
+   ],
+   "tension": 0.2,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Night",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "She is given the first minute. [beat] She holds it, and not too tight. [beat] The whole valley is inside it.",
+   "tension": 0.3,
+   "energy": 0.2,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "Light",
+   "camera": "in",
+   "picture": "season",
+   "with": {
+    "what": "sunrise"
+   },
+   "say": "Then the minute ends. [beat] Her hands are empty, and the valley is not. [beat] She could have kept it, and held it like a stone, and it would have stopped being a minute. But the valley does not wait for her, and it does not need her.",
+   "caption": [
+    "Dawn",
+    "the valley does not wait"
+   ],
+   "tension": 0.38,
+   "energy": 0.32,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "Light",
+   "picture": "hummingbird",
+   "with": {
+    "what": "gestalt"
+   },
+   "exit": "fade",
+   "say": "The valley is one thing now.\n\nIt goes on without her, the way a river goes on after rain. [beat] She had held its first minute, and that is enough. She walks back up the hill in the light, and she does not look back, because there is nothing behind her to see.",
+   "caption": [
+    "Whole",
+    "and it goes on"
+   ],
+   "tension": 0.34,
+   "energy": 0.36,
+   "brightness": 0.56
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "midwife",
+     "valley",
+     "first minute"
+    ],
+    "groups": [
+     3
+    ]
+   },
+   "say": "A midwife. A valley. A first minute. [beat] None of them is small, and none of them is alone. [climax] It is imagined, and it is enough.\n\nHold it lightly, and let it go. The valley will keep the rest, and give it away.",
+   "tension": 0.46,
+   "energy": 0.46,
+   "brightness": 0.66
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 5943
+}

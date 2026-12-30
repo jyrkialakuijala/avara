@@ -1,0 +1,125 @@
+{
+ "title": "The tenth generation",
+ "closing": "They keep going.",
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "generations",
+   "with": {
+    "first": "the first",
+    "later": "the tenth"
+   },
+   "say": "Ten generations have been born and died on the starship. They know the lamps, the corridors, the hum of the engine. They are taught: we are going somewhere. The destination is a promise, passed from one to the next. They have never seen it. They have never seen anything but the ship. The promise is all they have.",
+   "caption": [
+    "The starship",
+    "ten generations",
+    "and a promise"
+   ],
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The doubt",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "The tenth generation asks: what is there to arrive at? [beat] The elders are silent.",
+   "caption": [
+    "The question",
+    "what is there",
+    "to arrive at"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The doubt",
+   "camera": "in",
+   "picture": "field",
+   "with": {
+    "what": "endless"
+   },
+   "say": "They look at the records. The maps show a line, and the line ends in blank. They count the years. The years do not answer. They look outside. [beat] The dark does not end. There is no final star, no harbor, no wall. Only more distance.",
+   "caption": [
+    "No end",
+    "the dark does not end",
+    "no final star"
+   ],
+   "tension": 0.35,
+   "energy": 0.4,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The turn",
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   },
+   "say": "They tell the others. The news spreads through the ship. Some are afraid. Some are glad. [beat] The question is no longer one person's. It rings in every corridor, and no one can put it back.",
+   "caption": [
+    "The news",
+    "it spreads through the ship",
+    "from deck to deck"
+   ],
+   "tension": 0.45,
+   "energy": 0.5,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "remains",
+   "with": {
+    "what": "lighthouse"
+   },
+   "say": "The ship keeps flying. [beat] Its light goes on. It does not know if it is arriving. But it does not stop. The journey is all they have, and it is enough.",
+   "caption": [
+    "The journey",
+    "the light goes on",
+    "it does not stop"
+   ],
+   "tension": 0.35,
+   "energy": 0.45,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "generations",
+     "starship",
+     "doubt",
+     "destination"
+    ],
+    "groups": [
+     2,
+     2
+    ]
+   },
+   "say": "Ten generations. A starship. A doubt. A destination that may not be there. They are not separate things. They are one journey. [climax] And the journey goes on, without an end, or with one they cannot see.",
+   "tension": 0.5,
+   "energy": 0.7,
+   "brightness": 0.7
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8627
+}

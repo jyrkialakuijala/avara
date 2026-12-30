@@ -1,0 +1,151 @@
+{
+ "title": "One table, fifty years",
+ "closing": "Two cups, and a table that held them.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "cup",
+    "word": "cup"
+   },
+   "place": "solo",
+   "say": "This is imagined. [beat] A kitchen, and a table that is new. Somebody puts a cup on it, and somebody puts another beside it. That is the beginning.",
+   "tension": 0.12,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The days",
+   "camera": "in",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "morning",
+     "bread",
+     "work",
+     "news",
+     "evening"
+    ]
+   },
+   "say": "Then the days found their shape. [beat] Bread in the morning. Work at the middle of the table. News, and an evening. [beat] And the next day the same, with something different in it. That was all the table ever asked for.",
+   "caption": [
+    "Every day",
+    "bread, work, news,",
+    "and an evening"
+   ],
+   "tension": 0.2,
+   "energy": 0.38,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The days",
+   "picture": "spiral",
+   "with": {
+    "now": "today",
+    "past": "the first morning"
+   },
+   "say": "Fifty years go by, and the table keeps them the only way it knows. [beat] It keeps no story. It keeps marks: where the hot pot stood, where the bread was passed, where a hand rested. [beat] The earliest mornings are hard to reach. Nothing is thrown away.",
+   "caption": [
+    "Fifty years",
+    "kept in the grain",
+    "nothing thrown away"
+   ],
+   "exit": "fade",
+   "tension": 0.26,
+   "energy": 0.34,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "Then one morning a chair is not pulled out. [beat] It stays empty.",
+   "tension": 0.46,
+   "energy": 0.2,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "The turn",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "candle",
+     "hourglass"
+    ]
+   },
+   "say": "The table goes on holding the place. [beat] A candle burns low on it. An hourglass that nobody turns. Both go on, and go on down.",
+   "caption": [
+    "Going down",
+    "the candle",
+    "and the hourglass"
+   ],
+   "exit": "fade",
+   "tension": 0.4,
+   "energy": 0.28,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "What stays",
+   "camera": "in",
+   "picture": "relic",
+   "with": {
+    "what": "fossil"
+   },
+   "say": "The wood grows thin, and light. [beat] The marks are worn almost smooth. [beat] And still the table holds whatever is put on it. That is what is left of all of it.",
+   "caption": [
+    "What stays",
+    "the wood grows thin",
+    "and still it holds"
+   ],
+   "tension": 0.5,
+   "energy": 0.36,
+   "brightness": 0.38
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the table",
+     "two cups",
+     "the daily round",
+     "the marks",
+     "the empty chair",
+     "the candle",
+     "the hourglass",
+     "fifty years"
+    ],
+    "groups": [
+     4,
+     2,
+     2
+    ]
+   },
+   "say": "Look at it once more, from far away. [beat] It was never only a table. [climax] Fifty years stood on it, and every one of them held. [beat]\n\nThe cups are still where they were put, and the table is still level.",
+   "tension": 0.3,
+   "energy": 0.48,
+   "brightness": 0.66
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 1017
+}

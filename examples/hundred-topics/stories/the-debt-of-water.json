@@ -1,0 +1,143 @@
+{
+ "title": "Two Villages, One Well",
+ "closing": "What is shared comes back.",
+ "look": "paper",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "soloist": 2,
+ "character": "light",
+ "font": "Cabin",
+ "colors": {
+  "background": "F5F8FC",
+  "text": "1B1C22",
+  "silver": "5E5148",
+  "steel": "B08D70",
+  "field": "DDE6F2",
+  "main": "3F7BDB",
+  "light": "1F4FA8",
+  "accent": "B84E08"
+ },
+ "colors_why": "the creator's own palette for the character 'light'",
+ "scenes": [
+  {
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "one well"
+    ],
+    "targets": [
+     "first village",
+     "second village"
+    ]
+   },
+   "say": "This is an imagined valley.\n\nTwo villages stand on opposite slopes, far enough to hear each other, not close enough to share a road. There is one well between them. Nobody knows when it was dug. It is the only water both know.",
+   "caption": [
+    "One well",
+    "two villages",
+    "one shared rope"
+   ],
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The well",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "draw",
+     "carry",
+     "share",
+     "rest"
+    ]
+   },
+   "say": "At first the well taught them a rhythm. One village drew, the other carried, and the water went into both pitchers. [beat] They left enough for the well to breathe, and enough for the morning.",
+   "caption": [
+    "A rhythm",
+    "draw, carry, share",
+    "and leave enough"
+   ],
+   "tension": 0.18,
+   "energy": 0.35,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The wall",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "rope",
+     "bucket",
+     "wall"
+    ]
+   },
+   "say": "Then a dry season came, and each village began to count. [beat] One, it seemed, deserved more. They thought of walls. The bucket filled, and the wall grew.",
+   "caption": [
+    "A wall",
+    "what one rope became"
+   ],
+   "tension": 0.38,
+   "energy": 0.45,
+   "brightness": 0.38,
+   "exit": "fade"
+  },
+  {
+   "chapter": "The wall",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "well"
+   },
+   "place": "solo",
+   "say": "Each took alone. [beat] The well answered.",
+   "tension": 0.48,
+   "energy": 0.32,
+   "brightness": 0.3,
+   "enter": "fade"
+  },
+  {
+   "chapter": "The mending",
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   },
+   "say": "After a while, two people came to the wall. They did not speak of who was right. They took one stone down, and then another. [beat] The children saw them, and brought the rope. The wall became a pile, not a border.",
+   "caption": [
+    "Mending",
+    "stone by stone",
+    "the rope returns"
+   ],
+   "tension": 0.42,
+   "energy": 0.52,
+   "brightness": 0.48,
+   "exit": "fade white",
+   "enter": "fade"
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "first village",
+     "second village",
+     "one well",
+     "rope",
+     "bucket",
+     "wall",
+     "children"
+    ],
+    "groups": [
+     4,
+     3
+    ]
+   },
+   "say": "Two villages. One well. [climax] The children drew for both. [beat] The well did not grow richer. It only became shared again. The water had never been theirs.",
+   "tension": 0.3,
+   "energy": 0.66,
+   "brightness": 0.72,
+   "exit": "fade",
+   "enter": "fade"
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 1565
+}

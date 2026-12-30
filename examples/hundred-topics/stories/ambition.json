@@ -1,0 +1,126 @@
+{
+ "title": "What is carried",
+ "closing": "The pack, the rope, the friend.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "season",
+   "with": {
+    "what": "sunrise"
+   },
+   "say": "This is an imagined morning. [beat] Two people start climbing while the valley is still cool. One rope between them, and a day that looks endless. They have climbed together before, and the rope is an old habit. Neither of them turns back. Not yet. [beat] The mountain is ahead, and it looks small.",
+   "caption": [
+    "First light",
+    "two of them, one rope"
+   ],
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.3
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "road",
+     "snail"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "chapter": "The way up",
+   "camera": "in",
+   "exit": "fade",
+   "say": "The way up is a road of broken stone. [beat] Low down, the pack is heavy, and they carry it together. Higher up, it is only weight. He leaves it on the rock, the way a snail leaves its shell, and climbs on lighter. [beat] He does not look back.",
+   "caption": [
+    "The pack",
+    "left on the rock"
+   ],
+   "tension": 0.2,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "picture": "remains",
+   "with": {
+    "what": "rope"
+   },
+   "chapter": "The way up",
+   "say": "Higher still, the way narrows. [beat] What is left between them is thin, and it is old. [beat] It holds.",
+   "caption": [
+    "The rope",
+    "one thin line",
+    "between them"
+   ],
+   "tension": 0.35,
+   "energy": 0.4,
+   "brightness": 0.3
+  },
+  {
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "chapter": "Alone",
+   "camera": "in",
+   "exit": "fade",
+   "say": "Then the friend stops. [beat] He says to go on. The climber goes on, and does not call.\n\nNothing answers. [beat] The friend stays below, and the climber goes up into the cold, and the day is above him.",
+   "caption": [
+    "Alone",
+    "he goes on, and nothing follows"
+   ],
+   "tension": 0.55,
+   "energy": 0.3,
+   "brightness": 0.25
+  },
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "mountain",
+    "word": ""
+   },
+   "chapter": "Alone",
+   "place": "solo",
+   "say": "The top is a small place. [beat] It is quiet, and complete, and only a place. [beat] He looks down.",
+   "tension": 0.3,
+   "energy": 0.28,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the mountain",
+     "the pack",
+     "the rope",
+     "the friend",
+     "the climb"
+    ],
+    "groups": [
+     5
+    ]
+   },
+   "say": "A climb is never one person's climb. [beat] They were one thing from the first step: the pack, the rope, the friend, the way. [climax] The mountain only holds them. [beat] He comes down carrying nothing. The mountain is the same mountain, and the day is nearly done, and nobody counts the steps.",
+   "tension": 0.4,
+   "energy": 0.55,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 8847
+}

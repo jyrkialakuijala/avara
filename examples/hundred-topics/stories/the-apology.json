@@ -1,0 +1,125 @@
+{
+ "title": "One Day Too Late",
+ "closing": "An apology kept too long.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "road",
+     "hourglass"
+    ]
+   },
+   "say": "There was an apology, and it began as a small thing in a person's hands. [beat] It was small enough to carry, and heavy enough to keep. It was carried in silence, from one year to the next. For years, the person practised an apology. The words became a road, and the years an hourglass.",
+   "caption": [
+    "Years",
+    "an apology practised",
+    "until the words became a road"
+   ],
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The practice",
+   "camera": "in",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "write",
+     "erase",
+     "speak",
+     "begin again"
+    ]
+   },
+   "say": "Each day the same work. [beat] The person wrote the apology, erased it, and spoke it again. Some mornings the words were kinder. Some evenings they were only correct. The work never asked whether it was enough. Still, the person put the day away and began again.",
+   "caption": [
+    "Again",
+    "write, erase, speak",
+    "then begin again"
+   ],
+   "tension": 0.22,
+   "energy": 0.34,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The practice",
+   "picture": "arm",
+   "with": {
+    "word": "apology"
+   },
+   "say": "But an apology is more than words. [beat] The person kept polishing the sentence, yet the sentence still had to reach another person. It had to be heard, believed, and answered. The word reached only the air; the arm had to touch the living world. That was the hard part.",
+   "caption": [
+    "Reach",
+    "words must touch",
+    "a person, not the air"
+   ],
+   "tension": 0.3,
+   "energy": 0.4,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "Too late",
+   "camera": "in",
+   "place": "solo",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "Then the person came. [beat] One day too late.",
+   "tension": 0.45,
+   "energy": 0.28,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "Too late",
+   "place": "solo",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "say": "The wind took the traces, one by one. [beat] The desert kept the shape of it.",
+   "tension": 0.52,
+   "energy": 0.36,
+   "brightness": 0.32
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "apology",
+     "practice",
+     "years",
+     "person",
+     "day too late"
+    ],
+    "groups": [
+     3,
+     2
+    ]
+   },
+   "say": "Step back, and the whole small story is there. [beat] An apology, practised for years. A person, and a day that came too late. [climax] They connect, and every picture becomes one light. The apology remains the smallest thing, and the largest. The person is only a person. The day is only a day. No name is needed.",
+   "tension": 0.55,
+   "energy": 0.58,
+   "brightness": 0.66
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 160
+}

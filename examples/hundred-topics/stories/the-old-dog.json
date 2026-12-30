@@ -1,0 +1,128 @@
+{
+ "title": "The Dog's Hour",
+ "closing": "The bus came at last, and he was not alone.",
+ "character": "light",
+ "font": "Lato",
+ "colors": {
+  "background": "F5F8FC",
+  "text": "1B1C22",
+  "silver": "5E5148",
+  "steel": "B08D70",
+  "field": "DDE6F2",
+  "main": "3F7BDB",
+  "light": "1F4FA8",
+  "accent": "B84E08"
+ },
+ "colors_why": "the creator's own palette for the character 'light'",
+ "voice": "af_heart",
+ "speed": 0.94,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "bus",
+     "dog"
+    ]
+   },
+   "say": "An old dog waits at a bus stop. Every day, at the same time. [beat] The town has a new timetable; he has the old one.",
+   "caption": [
+    "The old hour",
+    "A bus stop. An old dog."
+   ],
+   "tension": 0.18,
+   "energy": 0.28,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The timetable",
+   "camera": "in",
+   "picture": "cycle",
+   "exit": "curtain",
+   "enter": "curtain",
+   "with": {
+    "stages": [
+     "morning",
+     "noon",
+     "evening",
+     "night"
+    ]
+   },
+   "say": "The town turns its hours like wheels. Morning, noon, evening, night. [beat] Then the paper changes, and every wheel moves.",
+   "caption": [
+    "New time",
+    "The wheels of the day move."
+   ],
+   "tension": 0.22,
+   "energy": 0.32,
+   "brightness": 0.58
+  },
+  {
+   "chapter": "The wait",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "He still sits at the hour that is gone. The bench grows cold. [beat] The street stays empty.",
+   "caption": [
+    "Waiting",
+    "The old hour keeps coming round."
+   ],
+   "tension": 0.32,
+   "energy": 0.26,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The wait",
+   "picture": "passage",
+   "exit": "fade",
+   "with": {
+    "what": "rails"
+   },
+   "say": "Buses pass, but none stop. The stop becomes a place behind him. [beat] Only dust marks where the wheels have been.",
+   "caption": [
+    "No more",
+    "The bus stop is left behind."
+   ],
+   "tension": 0.45,
+   "energy": 0.22,
+   "brightness": 0.35
+  },
+  {
+   "picture": "globe",
+   "with": {},
+   "say": "Then a small light appears in the town. It follows the old road to the old stop. And the door opens. [beat] He is not waiting alone.",
+   "caption": [
+    "At last",
+    "Someone keeps the hour with him."
+   ],
+   "tension": 0.38,
+   "energy": 0.48,
+   "brightness": 0.62
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "dog",
+     "bus stop",
+     "old timetable",
+     "new timetable",
+     "waiting",
+     "arrival"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "An old dog. A changed timetable.\n\n[beat] Waiting and arrival meet. [climax] Loyalty keeps one small hour whole.",
+   "tension": 0.25,
+   "energy": 0.55,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 7968
+}

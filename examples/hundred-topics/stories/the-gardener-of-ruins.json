@@ -1,0 +1,127 @@
+{
+ "title": "Watering the weeds",
+ "closing": "Rain, shelves, and green.",
+ "look": "paper",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 2,
+ "scenes": [
+  {
+   "picture": "remains",
+   "with": {
+    "what": "house"
+   },
+   "place": "solo",
+   "say": "The bombing took the roof of the library. The rain came in, and stayed. [beat] Weeds grew in the shelves, and nothing came to pull them out.",
+   "tension": 0.12,
+   "energy": 0.2,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The watering",
+   "picture": "absorbed",
+   "with": {
+    "what": "gardening"
+   },
+   "say": "Somebody still comes. She carries a can, and walks between the shelves, and waters the weeds that grew in the ash. Nobody tells her to. [beat] It was never her library, and she waters it anyway, because it is the only green left.",
+   "caption": [
+    "A can",
+    "for the weeds",
+    "between the shelves"
+   ],
+   "tension": 0.2,
+   "energy": 0.34,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The watering",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "There is a chair among the shelves. It is the only thing that has not fallen. [beat] She waters around it, and does not move it. It was a place to sit, and it still is, and she lets it be.",
+   "caption": [
+    "A chair",
+    "that stays where",
+    "it was"
+   ],
+   "tension": 0.22,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The years",
+   "picture": "garden",
+   "camera": "in",
+   "with": {
+    "plants": [
+     "grass",
+     "fern",
+     "flower"
+    ]
+   },
+   "weather": [
+    "winter",
+    "spring"
+   ],
+   "place": "background",
+   "points": [
+    "winter takes the green down",
+    "spring gives it back"
+   ],
+   "say": "Winter comes, and takes the green down to the root. She stops coming for a while. [beat] Then spring, and the same green, and she comes with it, and the can, and the water, and the same walk between the shelves.",
+   "caption": [
+    "Winter",
+    "and spring",
+    "and the same walk"
+   ],
+   "tension": 0.34,
+   "energy": 0.42,
+   "brightness": 0.46
+  },
+  {
+   "chapter": "The years",
+   "picture": "shore",
+   "place": "solo",
+   "say": "Now the rain does the watering. [beat] She leaves the can, and sits.\n\nThe green goes on without her.",
+   "tension": 0.4,
+   "energy": 0.36,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the library",
+     "the weeds",
+     "the rain",
+     "the chair",
+     "the can"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "Now look at them together. A library without a roof. Weeds in the shelves. A chair that stayed. Rain, and a can, and the green that came after. [climax] Nothing was saved. [beat] Everything grew, and the water goes on, and the place is watered still.",
+   "tension": 0.32,
+   "energy": 0.62,
+   "brightness": 0.66
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 5298
+}

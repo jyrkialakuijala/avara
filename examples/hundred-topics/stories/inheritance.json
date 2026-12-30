@@ -1,0 +1,121 @@
+{
+ "title": "The debt and the violin",
+ "closing": "A debt, and a violin.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "say": "Three siblings came back to the house of their childhood. The rooms were quiet, and the table was set for no one. [beat] They inherited two things: a debt, and a violin. [beat] The debt was written in their father's hand. The violin was in its case, and it was old.",
+   "caption": [
+    "Two things",
+    "a debt, and a violin"
+   ],
+   "tension": 0.15,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The debt",
+   "picture": "knot",
+   "with": {
+    "what": "rings"
+   },
+   "say": "The debt was older than they were. [beat] It sat at the table, and it did not speak. The eldest wanted to sell the violin, to pay what could be paid. The youngest wanted to keep it, because it was their father's, and the only thing left of him. [beat] The middle one said nothing, and carried the case up to the attic.",
+   "caption": [
+    "Bound",
+    "the debt held",
+    "the three of them"
+   ],
+   "tension": 0.28,
+   "energy": 0.32,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The debt",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "exit": "fade",
+   "say": "The case lay in the attic, untouched. [beat] One winter evening, the youngest opened it. The violin. And the bow.",
+   "caption": [
+    "The attic",
+    "the case lay closed",
+    "for years"
+   ],
+   "tension": 0.34,
+   "energy": 0.38,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The music",
+   "camera": "in",
+   "picture": "sound",
+   "with": {
+    "what": "ridges"
+   },
+   "place": "solo",
+   "say": "The youngest played badly. [beat] The eldest stopped in the doorway, and did not go.\n\nThe middle one sat down and began to hum. [beat] They played until the light went, and the house was full of sound. No one spoke of selling it again.",
+   "tension": 0.42,
+   "energy": 0.45,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The music",
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "exit": "fade",
+   "say": "They played for the village, in a small hall, and the debt was paid. The violin stayed in the house. [beat] The three of them sat together, and for the first time, the house was not empty. The ledger was closed, and the case was open.",
+   "caption": [
+    "Paid",
+    "the debt was paid,",
+    "and the violin stayed"
+   ],
+   "tension": 0.44,
+   "energy": 0.44,
+   "brightness": 0.55
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "three siblings",
+     "a debt",
+     "a violin",
+     "the house",
+     "the music"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "Three siblings. [beat] A debt. A violin. A house. [climax] What was left to them, they played together.",
+   "tension": 0.5,
+   "energy": 0.48,
+   "brightness": 0.65
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 1934
+}

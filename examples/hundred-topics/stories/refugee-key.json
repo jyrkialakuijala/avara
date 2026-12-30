@@ -1,0 +1,140 @@
+{
+ "title": "The key",
+ "closing": "The house is gone. The key is kept.",
+ "voice": "af_heart",
+ "speed": 0.88,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "remains",
+   "place": "solo",
+   "with": {
+    "what": "house"
+   },
+   "say": "There was a house. [beat] A family lived in it, and kept the key.",
+   "tension": 0.08,
+   "energy": 0.18,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The key",
+   "picture": "spiral",
+   "with": {
+    "now": "the key",
+    "past": "the house"
+   },
+   "say": "Later the house went down, room by room, until nothing of it stood. [beat] The family carried out what could be carried, and left the rest to the weather and to the grass. One small thing they took with them: the key, an ordinary key, to an ordinary door.",
+   "caption": [
+    "The key",
+    "the one thing they carried out"
+   ],
+   "tension": 0.16,
+   "energy": 0.28,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "The key",
+   "picture": "room",
+   "exit": "fade",
+   "with": {
+    "what": "chair"
+   },
+   "say": "The key went into a drawer, with other small things. [beat] The years went over it. Now and then a hand found it, and did not know why, and put it back. [beat] It was not forgotten. It was only kept.",
+   "caption": [
+    "The drawer",
+    "not forgotten, only kept"
+   ],
+   "tension": 0.2,
+   "energy": 0.24,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The telling",
+   "camera": "in",
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "say": "One of them told about the house: the stairs, the kitchen, the yard. [beat] While they told, it stood again.",
+   "caption": [
+    "Telling",
+    "the house stands again"
+   ],
+   "tension": 0.28,
+   "energy": 0.38,
+   "brightness": 0.48
+  },
+  {
+   "chapter": "The question",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "key",
+     "door"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "Then one of the children found the key, and held it up to the light. [beat] She had never seen the house, and she asked what door it opened. [beat] Nobody could tell her. But the question stayed.",
+   "caption": [
+    "What door?",
+    "a question that stays"
+   ],
+   "tension": 0.42,
+   "energy": 0.3,
+   "brightness": 0.4
+  },
+  {
+   "picture": "relic",
+   "exit": "fade",
+   "with": {
+    "what": "amber"
+   },
+   "say": "So the key stayed in the family. [beat] It opened nothing now. But it was the last thing the house left, and they kept it.\n\nEvery one of them knew where it was, and none of them wanted it gone.",
+   "caption": [
+    "Kept",
+    "the last thing of the house"
+   ],
+   "tension": 0.46,
+   "energy": 0.44,
+   "brightness": 0.56
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the house",
+     "the family",
+     "the key",
+     "the child",
+     "the question"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "A house that no longer stands. [beat] A key that opens nothing. [climax] And a family that keeps it. [beat] That is all a house leaves behind, and it is enough for them.",
+   "tension": 0.55,
+   "energy": 0.5,
+   "brightness": 0.72
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 3335
+}

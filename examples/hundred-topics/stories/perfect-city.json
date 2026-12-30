@@ -1,0 +1,153 @@
+{
+ "title": "The planned city",
+ "closing": "One street nobody planned.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "blueprint",
+   "with": {
+    "what": "cathedral",
+    "name": "the planned city",
+    "note": "no gaps in it"
+   },
+   "say": "The city was drawn before a single stone was laid. Every street had its place, every door its reason, and every person a way home. [beat] One plan holds the whole of it, and it has no gaps in it. It is a good plan.",
+   "caption": [
+    "The plan",
+    "every street has its place",
+    "and every door its reason"
+   ],
+   "tension": 0.15,
+   "energy": 0.3,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The plan",
+   "camera": "in",
+   "picture": "field",
+   "with": {
+    "what": "endless"
+   },
+   "say": "Nobody has ever got lost here. And nobody has ever found anything. Everything stands where it was put, so nothing new can arrive. [beat] The people are satisfied with all of it. And the grid goes on and on, and on.",
+   "caption": [
+    "No gaps",
+    "nothing is missing",
+    "nothing new can arrive"
+   ],
+   "tension": 0.2,
+   "energy": 0.35,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The turn",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "One evening, somebody comes home and cannot say what is missing. The plan has no answer for it, and no name for it. [beat] So they stand at a corner where no instruction is given, and they turn away for a reason the city cannot name.",
+   "caption": [
+    "The turn",
+    "a corner the plan does not show"
+   ],
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The turn",
+   "picture": "cloud",
+   "with": {
+    "inside": "the plan",
+    "outside": "a street with no name"
+   },
+   "place": "solo",
+   "say": "For the first time, they are lost. [beat] The streets no longer answer.",
+   "exit": "fade",
+   "tension": 0.45,
+   "energy": 0.18,
+   "brightness": 0.18
+  },
+  {
+   "chapter": "The finding",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "road",
+     "key",
+     "candle"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "They walk a road that has no name, and it ends at a house. A key turns in the lock. [beat] Inside, a candle is burning, and nobody in the city planned it.",
+   "caption": [
+    "Found",
+    "a candle burning",
+    "for nobody"
+   ],
+   "tension": 0.5,
+   "energy": 0.4,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The finding",
+   "picture": "network",
+   "with": {
+    "trace": true,
+    "label": "the crooked street"
+   },
+   "say": "The city is planned as before. [beat] But one street stays crooked, and a light is left on.",
+   "caption": [
+    "After",
+    "one street stays crooked"
+   ],
+   "tension": 0.45,
+   "energy": 0.45,
+   "brightness": 0.5
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the plan",
+     "the grid",
+     "a corner",
+     "a door",
+     "a road",
+     "a key",
+     "a candle",
+     "lost",
+     "found"
+    ],
+    "groups": [
+     3,
+     3,
+     3
+    ]
+   },
+   "say": "Step back, and look at them together. The plan is still whole. [beat] But one street is not.\n\n[climax] Nobody had ever got lost, and nobody had ever found anything, until one evening somebody did both.",
+   "tension": 0.55,
+   "energy": 0.68,
+   "brightness": 0.72
+  }
+ ],
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "mood": "that of the story",
+ "seed": 543
+}

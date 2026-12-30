@@ -1,0 +1,127 @@
+{
+ "title": "The whistle lesson",
+ "closing": "A breath held in many rooms.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "place": "solo",
+   "say": "In a hospice, the day grew quiet. [beat] Somebody decided to teach the others to whistle. It was not medicine. It was not an order. It was only a way to be together.",
+   "tension": 0.08,
+   "energy": 0.22,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The lesson",
+   "camera": "in",
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "say": "They came because the teacher asked, and because the room asked too. [beat] Nobody brought paper. Nobody brought a song. The room had been waiting for something to do. The teacher had only a mouth, a breath, and patience. The lesson began with attention.",
+   "caption": [
+    "The lesson",
+    "begins with attention"
+   ],
+   "tension": 0.12,
+   "energy": 0.32,
+   "brightness": 0.34
+  },
+  {
+   "chapter": "The lesson",
+   "picture": "flow",
+   "with": {
+    "sources": [
+     "breath"
+    ],
+    "targets": [
+     "the air",
+     "the others"
+    ]
+   },
+   "say": "The first part was air. [beat] The teacher showed how to shape it, hold it, and let it go. Not force. Not hurry. The others followed, and the air began to answer. Some heard it, some felt it in the chest. The lesson was not perfect. It was alive.",
+   "caption": [
+    "Air",
+    "the first part"
+   ],
+   "tension": 0.18,
+   "energy": 0.36,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The lesson",
+   "picture": "puzzle",
+   "with": {
+    "shape": "any",
+    "cut": "any",
+    "word": ""
+   },
+   "exit": "fade",
+   "say": "Then came the hard part. [beat] They tried until breath was thin. Some made a cough, some a breathy laugh, some nothing at all. The whistle stayed away. Frustration came, and with it the wish to stop. The teacher kept going, slowly, without scolding.",
+   "caption": [
+    "Try",
+    "the hard part"
+   ],
+   "tension": 0.32,
+   "energy": 0.28,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "The lesson",
+   "picture": "sound",
+   "with": {
+    "what": "ridges"
+   },
+   "say": "At last a small sound came. [beat] Thin, and not beautiful. But theirs.",
+   "caption": [
+    "A small sound",
+    "thin, and theirs"
+   ],
+   "tension": 0.45,
+   "energy": 0.5,
+   "brightness": 0.55
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "hospice",
+     "whistle",
+     "breath",
+     "lesson",
+     "absence",
+     "sound"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "There were only these: a hospice, a whistle, breath, a lesson, absence, and sound. [beat] The teacher was gone. [climax] The lesson went on. It stayed in the room after the room was quiet. Nobody knew how to end it.",
+   "tension": 0.62,
+   "energy": 0.72,
+   "brightness": 0.78
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 6875
+}

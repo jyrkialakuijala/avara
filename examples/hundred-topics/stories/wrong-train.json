@@ -1,0 +1,129 @@
+{
+ "title": "The wrong train",
+ "closing": "The mistake is the road.",
+ "voice": "af_heart",
+ "speed": 0.87,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "tree",
+   "with": {
+    "wrong_turn": true,
+    "root": "the platform",
+    "good": "the road they meant",
+    "bad": "the wrong train"
+   },
+   "say": "In the morning fog, a person waits alone on a platform. The platform is quiet. [beat] A train comes. They step in without looking. It is not their train. The mistake is made, and small. [beat] They do not turn around. The doors close, and the train pulls away into the fog. The morning is gone.",
+   "caption": [
+    "The mistake",
+    "made small,",
+    "never corrected"
+   ],
+   "tension": 0.12,
+   "energy": 0.2,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The journey",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "The next station comes. [beat] They could step off. [beat] They stay. The mistake travels with them, and the train goes on.",
+   "caption": [
+    "The station",
+    "they could step off;",
+    "they stay"
+   ],
+   "tension": 0.2,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The journey",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "say": "The train goes on. [beat] Days become years. The mistake stands beside them, uncorrected. It does not age, and it does not leave. [beat] The same window, the same seat, the same road, and the same mistake, and the train does not turn back.",
+   "caption": [
+    "The years",
+    "days become years;",
+    "the mistake stands"
+   ],
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.3,
+   "brightness": 0.36
+  },
+  {
+   "chapter": "What is left",
+   "camera": "in",
+   "place": "solo",
+   "picture": "passage",
+   "with": {
+    "what": "rails"
+   },
+   "say": "The town they meant to reach grows small behind them. [beat] They do not go back.",
+   "tension": 0.38,
+   "energy": 0.26,
+   "brightness": 0.32,
+   "exit": "fade"
+  },
+  {
+   "chapter": "What is left",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "They never correct it. [beat] The years go by. The morning of the platform stays, small and bright, inside the years. It is the only morning they keep. [beat] And it is enough, and it is theirs, and it glows where the years cannot reach.",
+   "caption": [
+    "The morning",
+    "small and bright,",
+    "inside the years"
+   ],
+   "tension": 0.42,
+   "energy": 0.36,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the person",
+     "the platform",
+     "the wrong train",
+     "the mistake",
+     "the years",
+     "the town",
+     "the rails"
+    ],
+    "groups": [
+     3,
+     2,
+     2
+    ]
+   },
+   "say": "A person on a platform. A wrong train. [climax] The mistake, the years, the town, the rails. [beat] All one journey, and one road. They were never corrected, and they are still traveling.\n\n[beat] And the journey is theirs, from the first fog to the end.",
+   "tension": 0.52,
+   "energy": 0.45,
+   "brightness": 0.58
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 3240
+}

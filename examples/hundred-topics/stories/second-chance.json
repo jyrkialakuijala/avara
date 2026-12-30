@@ -1,0 +1,131 @@
+{
+ "title": "Open Doors",
+ "closing": "He walks, and the doors stay open.",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "soloist": 1,
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "scenes": [
+  {
+   "picture": "room",
+   "with": {
+    "what": "cage"
+   },
+   "place": "solo",
+   "say": "A prisoner is released. [beat] He does not step.",
+   "tension": 0.06,
+   "energy": 0.12,
+   "brightness": 0.08
+  },
+  {
+   "chapter": "The threshold",
+   "picture": "passage",
+   "with": {
+    "what": "key"
+   },
+   "caption": [
+    "Key",
+    "the door opens"
+   ],
+   "say": "The lock is turned from the outside. [beat] No hand holds it. He stands in the threshold, between the dark he knows and the light he does not. For the first time, the way out is not an order. It is an opening.",
+   "tension": 0.16,
+   "energy": 0.25,
+   "brightness": 0.18
+  },
+  {
+   "chapter": "The threshold",
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "waiting",
+     "one step",
+     "behind"
+    ]
+   },
+   "caption": [
+    "One step",
+    "the world stays open"
+   ],
+   "say": "He waits until the open door stops being a threat. [beat] One foot crosses. The door is behind him, and the world does not close. [beat] Walking begins in small pieces, and it is enough.",
+   "tension": 0.24,
+   "energy": 0.32,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "Outside",
+   "picture": "garden",
+   "camera": "in",
+   "with": {
+    "plants": [
+     "grass",
+     "tree"
+    ]
+   },
+   "weather": [
+    "winter",
+    "spring",
+    "sun"
+   ],
+   "caption": [
+    "Outside",
+    "the path grows under his steps"
+   ],
+   "say": "Outside, no wall teaches him length. [beat] The first days are winter inside him. Then spring, and sun. He walks until the path is behind him. The open air asks nothing, so he learns to walk for himself.",
+   "tension": 0.32,
+   "energy": 0.4,
+   "brightness": 0.42
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "road",
+     "door",
+     "sun"
+    ]
+   },
+   "place": "solo",
+   "say": "He walks on. [beat] The road becomes a door. The door opens onto sun. [beat] The next door is open, and he walks through it.",
+   "tension": 0.42,
+   "energy": 0.48,
+   "brightness": 0.58
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "prisoner",
+     "cage",
+     "key",
+     "threshold",
+     "walking",
+     "open doors",
+     "sun"
+    ],
+    "groups": [
+     3,
+     2,
+     2
+    ]
+   },
+   "say": "He was a prisoner. [beat] Then he was a man at a threshold, and the whole world asked him to choose. The cage, the key, the open door and the road are not separate things. [climax] They are one walk. [beat] He learns to walk through open doors, and the doors stay open behind him. He does not need a wall to know his length. He does not need a closed door to tell him when. [beat] The story ends where it began: with a door, and a step into the light.",
+   "tension": 0.5,
+   "energy": 0.68,
+   "brightness": 0.78
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 977
+}

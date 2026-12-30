@@ -1,0 +1,139 @@
+{
+ "title": "The boat between them",
+ "closing": "Wood, water, and almost no words.",
+ "character": "light",
+ "font": "Cabin",
+ "colors": {
+  "background": "F5F8FC",
+  "text": "1B1C22",
+  "silver": "5E5148",
+  "steel": "B08D70",
+  "field": "DDE6F2",
+  "main": "3F7BDB",
+  "light": "1F4FA8",
+  "accent": "B84E08"
+ },
+ "colors_why": "the creator's own palette for the character 'light'",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "work",
+   "with": {
+    "what": "saw"
+   },
+   "say": "A father and his son build a boat. [beat] Not to sail it. They build it because they would rather not talk.",
+   "caption": [
+    "No words",
+    "a father and a son",
+    "build a boat"
+   ],
+   "tension": 0.12,
+   "energy": 0.25,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The yard",
+   "picture": "season",
+   "with": {
+    "what": "year"
+   },
+   "say": "They were never much of a talking pair. [beat] So the yard takes what the house cannot hold: the saw, the plane, the long afternoons. A whole year goes into the hull, plank by plank. And the quiet grows with it, until neither of them knows how to begin a sentence.",
+   "caption": [
+    "One year",
+    "the hull rises",
+    "plank by plank"
+   ],
+   "tension": 0.18,
+   "energy": 0.32,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The yard",
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   },
+   "place": "solo",
+   "exit": "fade",
+   "say": "Then the boat is finished. [beat] And there is nothing left to build.",
+   "tension": 0.3,
+   "energy": 0.2,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "Talking",
+   "camera": "in",
+   "picture": "passage",
+   "with": {
+    "what": "wall"
+   },
+   "say": "So the son speaks first, about something small: the paint, the weather, a nail that will not go in. [beat] The father answers him.\n\nNeither of them mentions the year they spent without a word. It is only a small thing, and it is enough.",
+   "caption": [
+    "The first words",
+    "the paint, the weather,",
+    "a nail that will not go in"
+   ],
+   "tension": 0.35,
+   "energy": 0.35,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "Talking",
+   "picture": "gesture",
+   "with": {
+    "what": "tea"
+   },
+   "say": "In the evenings they make tea, and they talk about the boat. [beat] Only the boat. For now, that is enough.",
+   "caption": [
+    "Evenings",
+    "they talk about the boat",
+    "only the boat"
+   ],
+   "tension": 0.3,
+   "energy": 0.4,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The water",
+   "camera": "in",
+   "picture": "symbol",
+   "with": {
+    "thing": "sailboat"
+   },
+   "say": "In the spring they carry it down to the water. [beat] It floats. The son puts his hand on the wood, and that is all either of them says.",
+   "caption": [
+    "Afloat",
+    "they carry it down",
+    "and it floats"
+   ],
+   "tension": 0.4,
+   "energy": 0.55,
+   "brightness": 0.65
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the father",
+     "the son",
+     "the boat",
+     "the yard",
+     "the silence",
+     "the water"
+    ],
+    "groups": [
+     3,
+     3
+    ]
+   },
+   "say": "Nobody ever asks why they built it. [beat] The boat is there, and the two of them are there, and the water is in front of them. [climax] And the quiet between them is a different quiet now. [beat] Something they made with their hands, and can keep.",
+   "tension": 0.25,
+   "energy": 0.55,
+   "brightness": 0.7
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 215
+}

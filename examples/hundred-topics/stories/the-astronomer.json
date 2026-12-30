@@ -1,0 +1,128 @@
+{
+ "title": "The light still coming",
+ "closing": "The star is gone. The light is still coming.",
+ "voice": "af_heart",
+ "speed": 0.88,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "sky",
+   "with": {
+    "look": [
+     "all"
+    ],
+    "years": 0,
+    "lines": true,
+    "names": true,
+    "closer": 1.0
+   },
+   "say": "She climbed the hill every clear night, past the same stones, to the same small dome. She knew every constellation by heart. The sky was the one place where she was never alone. [beat] One night, between two constellations, she saw a point that no book had written down.\n\n[beat] She came back the next night. And the night after that.",
+   "caption": [
+    "The finding",
+    "a point that no book",
+    "had written down"
+   ],
+   "tension": 0.15,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The star",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "candle",
+     "hourglass"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "Then she found out what she had found. [beat] Once it had been a candle, burning. Then it was an hourglass, and the last grain had fallen. [beat] The star had been dead for ages. What was left of it was dust, and a light that had not yet arrived.",
+   "caption": [
+    "Dead",
+    "the star had been dead",
+    "for ages"
+   ],
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.32,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The star",
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "place": "solo",
+   "say": "The light was old. It had left the star long before she was born. [beat] It was still coming.",
+   "tension": 0.22,
+   "energy": 0.22,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "Her night",
+   "picture": "room",
+   "with": {
+    "what": "chair"
+   },
+   "camera": "in",
+   "say": "So the star she loved was gone. [beat] She kept her night, and her place by the window. [beat] She knew it would not come back. She sat down anyway, and the light came.",
+   "caption": [
+    "The chair",
+    "she kept her night",
+    "and she sat down anyway"
+   ],
+   "tension": 0.38,
+   "energy": 0.35,
+   "brightness": 0.38
+  },
+  {
+   "chapter": "Her night",
+   "picture": "shore",
+   "place": "solo",
+   "say": "The star is dead. [beat] She loves it still.",
+   "exit": "fade",
+   "tension": 0.3,
+   "energy": 0.3,
+   "brightness": 0.45
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the astronomer",
+     "the star",
+     "the light",
+     "the night",
+     "the hill"
+    ],
+    "groups": [
+     2,
+     2,
+     1
+    ]
+   },
+   "say": "She never proved anything, and she never tried to keep it. [beat] She only kept her night, and the light kept coming. [beat] Nobody else climbed the hill for a dead star. She had never asked it for anything.\n\n[climax] A star that is gone. A woman who loves it. And the light between them, still traveling.\n\n[beat] The sky turned, and she looked up.",
+   "tension": 0.5,
+   "energy": 0.48,
+   "brightness": 0.62
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 7592
+}

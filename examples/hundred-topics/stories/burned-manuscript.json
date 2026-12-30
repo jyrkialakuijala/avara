@@ -1,0 +1,121 @@
+{
+ "title": "The burning",
+ "closing": "He remembered every word.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "absorbed",
+   "with": {
+    "what": "bonsai"
+   },
+   "say": "He wrote the novel for years, the way one tends something small. [beat] A little every day, and always a little more. [beat] He corrected it, and carried it, and loved it. And then, one winter, it was finished, and he held it in his hands.",
+   "caption": [
+    "The novel",
+    "years of it, a little each day"
+   ],
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.28
+  },
+  {
+   "chapter": "The fire",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "page",
+     "candle"
+    ]
+   },
+   "place": "solo",
+   "exit": "fade white",
+   "say": "The next morning he carried it outside. [beat] He took a page to a candle. The fire did the rest.",
+   "tension": 0.45,
+   "energy": 0.42,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The fire",
+   "picture": "spiral",
+   "with": {
+    "now": "now",
+    "past": "the words he wrote"
+   },
+   "say": "The pages went up, and the smoke went over the roofs. [beat] And he remembered every word.\n\nNot the story only. The words, in the order they had gone in, and the ones he thought he had lost. He had written them all, and they were all still there, and he had never known it.",
+   "caption": [
+    "Every word",
+    "came back, in the order",
+    "he had written them"
+   ],
+   "tension": 0.3,
+   "energy": 0.3,
+   "brightness": 0.32
+  },
+  {
+   "chapter": "What remains",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "exit": "fade",
+   "say": "In the morning the book was ash, and the yard was clean. [beat] But the words were in him, and they were warm. More than the pages had ever been. And they no longer belonged to the book.",
+   "caption": [
+    "The book was ash",
+    "the words were still in him"
+   ],
+   "tension": 0.22,
+   "energy": 0.26,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "What remains",
+   "picture": "remains",
+   "with": {
+    "what": "stump"
+   },
+   "place": "solo",
+   "say": "Then he sat down, and wrote the first word of the novel again. [beat]",
+   "tension": 0.3,
+   "energy": 0.34,
+   "brightness": 0.4
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the writer",
+     "the novel",
+     "the fire",
+     "the words",
+     "the memory"
+    ],
+    "groups": [
+     3,
+     2
+    ]
+   },
+   "say": "He had burned the book. [beat] And every word of it was still there. [climax] The fire took the pages and left the story to him. [beat] A novel is not the paper. [beat] It is the person who remembers it, and the person who begins again.",
+   "tension": 0.52,
+   "energy": 0.48,
+   "brightness": 0.6
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 7203
+}

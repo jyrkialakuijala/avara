@@ -1,0 +1,121 @@
+{
+ "title": "The light she gave",
+ "closing": "The ward was warm. She was empty.",
+ "voice": "bm_george",
+ "speed": 0.9,
+ "soloist": 1,
+ "scenes": [
+  {
+   "picture": "cycle",
+   "with": {
+    "stages": [
+     "morning",
+     "the long shift",
+     "the night",
+     "morning again"
+    ]
+   },
+   "say": "In that ward she was the one who came. [beat] Morning, the long shift, the night, and morning again. Every bed knew her step. Nobody waited long, and nobody in the ward went unseen. She was the first thing seen in the morning, and the last at night.",
+   "caption": [
+    "The ward",
+    "she came to every bed"
+   ],
+   "tension": 0.12,
+   "energy": 0.28,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The giving",
+   "camera": "in",
+   "picture": "room",
+   "with": {
+    "what": "candle"
+   },
+   "place": "solo",
+   "say": "She had one light. [beat] She gave it to every bed, and kept none.",
+   "tension": 0.16,
+   "energy": 0.32,
+   "brightness": 0.42
+  },
+  {
+   "chapter": "The night",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "well"
+   },
+   "say": "Then one night, after the last bed was quiet, she looked inside. [beat] There was nothing left.\n\nShe had poured herself out for everyone, and the inside was empty. She reached, and there was nothing to hold. She was alone in it, and the night was long.",
+   "caption": [
+    "Empty",
+    "nothing was left inside"
+   ],
+   "exit": "fade",
+   "tension": 0.45,
+   "energy": 0.3,
+   "brightness": 0.22
+  },
+  {
+   "chapter": "What is left",
+   "camera": "in",
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "say": "The ones she had carried were warm now. [beat] None of them knew whose hands had lit it. The ward sat together, and nobody knew where she had gone. The warmth was hers, and it went on without her. She had never asked to be remembered.",
+   "caption": [
+    "Warm",
+    "what she gave still burns"
+   ],
+   "tension": 0.4,
+   "energy": 0.42,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "What is left",
+   "picture": "shore",
+   "place": "solo",
+   "say": "The morning came. [beat] Nobody asked her for anything.",
+   "exit": "fade",
+   "tension": 0.28,
+   "energy": 0.34,
+   "brightness": 0.42
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the nurse",
+     "the ward",
+     "her hands",
+     "her light",
+     "the empty inside",
+     "the morning"
+    ],
+    "groups": [
+     2,
+     2,
+     2
+    ]
+   },
+   "say": "She was the one who came. [climax] She gave her light to every bed, and nothing was left inside. And still, the ward was warm, and the morning came, and her light went on in the ones she carried. She was empty, and she was still there, and the ward did not go cold.",
+   "tension": 0.5,
+   "energy": 0.62,
+   "brightness": 0.6
+  }
+ ],
+ "character": "serious",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette for the character 'serious'",
+ "mood": "that of the story",
+ "seed": 1397
+}

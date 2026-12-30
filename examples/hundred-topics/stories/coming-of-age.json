@@ -1,0 +1,131 @@
+{
+ "title": "The lake monster",
+ "closing": "The lake stayed.",
+ "character": "children",
+ "font": "Comfortaa",
+ "look": "paper",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "soloist": 1,
+ "colors": {
+  "background": "FFF5E0",
+  "text": "2A1D14",
+  "silver": "6E4A2E",
+  "steel": "C08A5A",
+  "field": "FBE3BC",
+  "main": "1F7BF0",
+  "light": "0F4FB8",
+  "accent": "C2460A"
+ },
+ "colors_why": "the creator's own palette for the character 'children'",
+ "scenes": [
+  {
+   "picture": "shore",
+   "place": "solo",
+   "say": "That summer the child came to the lake every day. [beat] It believed in the monster.",
+   "tension": 0.1,
+   "energy": 0.25,
+   "brightness": 0.5
+  },
+  {
+   "chapter": "The monster",
+   "camera": "in",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "snail",
+     "owl",
+     "candle"
+    ]
+   },
+   "say": "The monster was slow as a snail. It watched like an owl from the reeds. Under the water it was a candle. [beat] The child was never afraid. The child brought it bread, and waited for it to come. It came only when the water was still, and only when the child was alone.",
+   "caption": [
+    "The monster",
+    "in many shapes",
+    "snail, owl, candle"
+   ],
+   "tension": 0.2,
+   "energy": 0.4,
+   "brightness": 0.55
+  },
+  {
+   "chapter": "The monster",
+   "picture": "relic",
+   "with": {
+    "what": "mirror"
+   },
+   "say": "One evening the water was still. The child leaned over the edge. [beat] The monster leaned back. It was the child's own face. [beat] The child did not move. It looked, and it knew, and it did not look away. The summer was ending, and the child was not the same.",
+   "caption": [
+    "The face",
+    "in the still water",
+    "was the child's own"
+   ],
+   "tension": 0.35,
+   "energy": 0.3,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The end",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "desert"
+   },
+   "exit": "fade",
+   "say": "The child stopped believing. [beat] The monster was gone.\n\nThe child never looked for it again.",
+   "caption": [
+    "Gone",
+    "the monster was gone"
+   ],
+   "tension": 0.4,
+   "energy": 0.25,
+   "brightness": 0.4
+  },
+  {
+   "chapter": "The end",
+   "picture": "garden",
+   "weather": [
+    "winter",
+    "spring"
+   ],
+   "with": {
+    "plants": [
+     "tree",
+     "grass",
+     "flower"
+    ]
+   },
+   "say": "But the lake stayed. [beat] Winter came, and the water slept. And in spring the child came back, and the lake woke again. The reeds, the light, the small cold fish. The monster was nowhere. The lake was only a lake, and that was enough. The child grew, and the water stayed the same.",
+   "caption": [
+    "The lake",
+    "stayed",
+    "and the child came back"
+   ],
+   "tension": 0.45,
+   "energy": 0.5,
+   "brightness": 0.6
+  },
+  {
+   "picture": "constellation",
+   "with": {
+    "items": [
+     "the child",
+     "the lake",
+     "the monster",
+     "the summer",
+     "the belief"
+    ],
+    "groups": [
+     2,
+     3
+    ]
+   },
+   "say": "A child, a lake, a monster, a summer. [beat] All of it was one story. [climax] The child stopped believing, and began to see. And what the child let go, the lake kept. And the lake kept the child, too. That was the summer.",
+   "tension": 0.55,
+   "energy": 0.7,
+   "brightness": 0.8
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 3207
+}
