@@ -5258,5 +5258,140 @@
    0.6,
    0.97
   ]
+ },
+ "flowers-kept-in-a-book": {
+  "says": "sad ownership, love that takes, collecting, to have and to lose",
+  "why": "Each flower that is kept loses its color, and the bee finds nothing in the end.",
+  "scene": {
+   "picture": "naturalist",
+   "with": {
+    "what": "herbarium"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.12,
+   0.5,
+   0.93
+  ]
+ },
+ "moons-of-jupiter-in-a-notebook": {
+  "says": "curiosity, patience, discovery, looking without taking",
+  "why": "The moons stand where they really stood; only dots are kept. The round view becomes the pupil of an eye.",
+  "scene": {
+   "picture": "naturalist",
+   "with": {
+    "what": "telescope"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.1,
+   0.6,
+   0.96
+  ]
+ },
+ "a-world-in-a-drop": {
+  "says": "curiosity for the small, hidden life, attention",
+  "why": "What is seen becomes the eye of the one who looks. It is a pair with the telescope.",
+  "scene": {
+   "picture": "naturalist",
+   "with": {
+    "what": "microscope"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.1,
+   0.5,
+   0.96
+  ]
+ },
+ "who-is-the-best-fish": {
+  "says": "relative values, vanity, status: what matters inside does not matter much outside",
+  "why": "Three contests have three winners, and then the aquarium is small on a window sill.",
+  "scene": {
+   "picture": "aquarium",
+   "with": {
+    "what": "contest"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.14,
+   0.5,
+   0.88
+  ]
+ },
+ "rowing-over-the-roofs": {
+  "says": "many in one boat, leaving together, a flood, going on",
+  "why": "Three people from anywhere, few words, and only the oars move.",
+  "scene": {
+   "picture": "symbol",
+   "with": {
+    "thing": "boat"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.25,
+   0.4,
+   0.8
+  ]
  }
 }

@@ -51,7 +51,7 @@ It is here to begin from, not to choose from. If every film takes the same scene
 - **Destruction is funnier when it grows.** Few stones, more stones, all of them. Let what was shot go back to its place and stay lit: the concepts are what one shall remember, not the heap.
 - **A fold must mean something.** Fold the old page to what the next sentence is about: a boat for trade, a crane for peace. The real one appears on top of the paper, and the paper goes away behind it. A paper shape that only turns into another shape says nothing. The old picture has to be ready before somebody takes its page.
 
-## The scenes (224)
+## The scenes (229)
 
 ### `absorbed`
 
@@ -95,6 +95,18 @@ Doomscrolling, modern isolation, loneliness, lost time, attention taken away (sc
 
 ```json
 {"picture": "absorbed", "with": {"what": "reading"}}
+```
+
+### `aquarium`
+
+What seems so important inside does not matter much outside, relative values, a bubble, ranking, comparison, vanity, status, competition, every measure has another winner, what counts depends on whom one asks, a small world and a large one, perspective (contest); beauty, showing off (colors); measuring, size, pride (tails); a quiet mind wins, strategy, sacrifice, the underrated one (chess).
+
+**who-is-the-best-fish**: relative values, vanity, status: what matters inside does not matter much outside *Three contests have three winners, and then the aquarium is small on a window sill.*
+
+![who-is-the-best-fish](who-is-the-best-fish.jpg)
+
+```json
+{"picture": "aquarium", "with": {"what": "contest"}}
 ```
 
 ### `archipelago`
@@ -1361,6 +1373,34 @@ Nearly everything that has no diagram: moods, ideas, change, time, speed, growth
 {"picture": "morph", "with": {"shapes": ["envelope", "black hole"]}}
 ```
 
+### `naturalist`
+
+Sad ownership, collecting, to have and to lose, love that takes, beauty that was kept and died, memory, naming (herbarium); curiosity, patience, wonder, discovery, longing for what is far, looking without taking (telescope); curiosity for the small, hidden life, a world in a drop, attention, science (microscope).
+
+**flowers-kept-in-a-book**: sad ownership, love that takes, collecting, to have and to lose *Each flower that is kept loses its color, and the bee finds nothing in the end.*
+
+![flowers-kept-in-a-book](flowers-kept-in-a-book.jpg)
+
+```json
+{"picture": "naturalist", "with": {"what": "herbarium"}}
+```
+
+**moons-of-jupiter-in-a-notebook**: curiosity, patience, discovery, looking without taking *The moons stand where they really stood; only dots are kept. The round view becomes the pupil of an eye.*
+
+![moons-of-jupiter-in-a-notebook](moons-of-jupiter-in-a-notebook.jpg)
+
+```json
+{"picture": "naturalist", "with": {"what": "telescope"}}
+```
+
+**a-world-in-a-drop**: curiosity for the small, hidden life, attention *What is seen becomes the eye of the one who looks. It is a pair with the telescope.*
+
+![a-world-in-a-drop](a-world-in-a-drop.jpg)
+
+```json
+{"picture": "naturalist", "with": {"what": "microscope"}}
+```
+
 ### `neuralnet`
 
 Artificial intelligence, machine learning, deep learning, how a network computes (forward); learning from mistakes, training, practice, getting better, a pattern is found (training).
@@ -1939,6 +1979,14 @@ A symbol for what is said, one thing alone, a calm moment. After a scene with "e
 
 ```json
 {"picture": "symbol", "with": {"thing": "crane", "word": "peace"}}
+```
+
+**rowing-over-the-roofs**: many in one boat, leaving together, a flood, going on *Three people from anywhere, few words, and only the oars move.*
+
+![rowing-over-the-roofs](rowing-over-the-roofs.jpg)
+
+```json
+{"picture": "symbol", "with": {"thing": "boat"}}
 ```
 
 ### `tale`

@@ -29,6 +29,7 @@ class Picture:
     options = {}
     wide = False                     # True: in the middle of the screen, without a caption at the left
     anchor = (0, 0)
+    peak = None                      # s after the scene's beginning: the great moment of the film, if it is in this scene: film.py sets it
     heard, begins = Heard(), 0.0      # what the film sounds like (heard.py), and when the scene begins, s: film.py sets them
     fills, solo = False, 1.17        # does its world go on without an end? And how much larger is it when it is alone (places.py)
     least = {}                       # option: (least, greatest) length of a list
@@ -904,6 +905,8 @@ from archipelago import Archipelago  # noqa: E402,F401
 from chance import Chance  # noqa: E402,F401
 from tales import Tale  # noqa: E402,F401
 from absorbed import Absorbed  # noqa: E402,F401
+from aquarium import Aquarium  # noqa: E402,F401
+from naturalist import Naturalist  # noqa: E402,F401
 from harvest import Harvest  # noqa: E402,F401
 from hummingbird import Hummingbird  # noqa: E402,F401
 from distributions import Distribution  # noqa: E402,F401

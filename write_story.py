@@ -37,7 +37,9 @@ Turn the SOURCE into a story as JSON. Be flexible: it is a narration to listen t
 - Only facts from the source; add no numbers, names or claims. Use the exact technical terms of the source, and make each understandable by its context.
 - One idea in each scene. Every idea gets the picture that shows it best. Do not use a picture twice (those with "what": not the same "what" twice), except "morph": use it for at most a third of the scenes, each time with other shapes. "bars" and "events" only with data from the source.
 - "[beat]" is a short pause: 1 or 2 in a scene, never more than 3, only where the listener needs a moment. Sentences follow each other without it. An empty line (\\n\\n) a longer one. Exactly one "[climax]" in the whole film, in the last scene, between two sentences: there the
-  narrator is silent for 5 s and the music culminates. The last scene is "constellation", with the subjects of the film as its items.
+  narrator is silent for 5 s and the music culminates.
+- THE LAST SCENE ends this story and no other: the thing or the place of the beginning, changed by what happened, or what is left, or what begins now. Choose its picture by that. "constellation" (many subjects
+  that become one figure) is only for an overview of at least five subjects; a story about people, a place or one thing ends with that person, place or thing.
 - "caption": a big text (at most 16 characters) and 1 or 2 small lines (at most 34 characters each) that go on from it. No caption for constellation.
 - "place" (may be left out) belongs to a scene: "solo": the picture alone on the whole screen, without a caption: for 1 to 3 scenes of a film whose picture is the strongest, with few words and a [beat], so that it and the music can speak. "background": the picture fills the screen, and before it stand "points": 2 to 5 short texts (at most 38 characters), each of which appears when its words are spoken: for a list, a summary, topics or reasons; use in each point a word that you also say, in the same order. Good for both are field, season, sky, earth, cell, sound, crystal (freezing) and machine: something that slowly grows, so that it stays alive behind the text. Most scenes have no "place"
 - The picture also chooses how the music plays: many things in it bring the ensemble, short and small things a grainy sound, and one large thing alone a solo. Change between crowded and empty pictures, and give an intimate sentence an empty one.
@@ -51,11 +53,9 @@ Turn the SOURCE into a story as JSON. Be flexible: it is a narration to listen t
   that catch up (bubbles). An analogy must be true to the source in the point that matters.
 - THE SHAPES OF A MORPH ARE THINGS THAT ONE CAN DRAW AND NAME AT SIGHT: hourglass, snail, rocket, owl, candle, road, key, bread. Never a word such as memory, purpose, silence, water or connection:
   nobody could read its picture. If there is no such thing for the scene, take another picture than morph.
-- A FEELING NEEDS A THING, not a diagram: somebody who is missed is an empty chair ("room"), a broken self-image a mirror ("relic"), exhaustion a well that runs dry ("dryland"), a purpose that is gone a boat on
-  a dry lake ("dryland"), a moment that is kept an ant in amber ("relic"), what remains a fossil ("relic"), forgiveness a bowl mended with gold ("room"), effort without an end stairs that come back to their beginning
-  ("room"), a home that was left a town in a suitcase ("remains"), starting again a stump that grows ("remains"), a dream kept small a ship in a bottle ("remains"), trust under strain the last strand of a rope
-  ("remains"), a separation a wall that two people take down ("passage"), understanding at last the key that fits ("passage"), news or a warning a bell ("passage"), a place that was left behind the railway without
-  trains ("passage"). One or two such things in a film are strong, and more are too many. Never say in "say" what the thing means: speak of the person or the matter, and let the picture be the rest.
+- A FEELING NEEDS A THING, not a diagram. Some of very many: {things}. PICTURES has more of them: look for the one that belongs to this story alone, not for the first that would fit any story. One or two
+  such things in a film are strong, and more are too many. Never say in "say" what the thing means: speak of the person or the matter, and let the picture be the rest.
+- That a picture is named in these rules is no reason to take it.
 - Say what is known, what is inferred and what is imagined, if the source does.
 - The real world: "sky" has the real stars, "earth" is the Earth from space (good for nature), "map" shows the streets of a real town, "flags" the countries, "polarity" two opposites that need each
   other, "conflict" a disagreement of any size (and why a no that both may say is useful), "justice" a court, the police or a prison, "rally" two sides that play a ball over a net from concept to concept (a polarity that needs both), "insects" work (ants), gathering (bees), alarm (wasps) or a small summer moment (ladybug), "foraging" searching and knowing when to move on. Three or four dry concepts against one problem can be shot at the "tower of ..." in "dominoes" (never for people), and under a long explanation "puzzle" keeps up a question. Use them where the source speaks of such things, not as decoration. What disappears or is ignored for years falls into a "black hole" in "morph": ["letter", "black hole"].
@@ -85,7 +85,22 @@ Answer with the JSON object only."""
 EXAMPLE = {"title": "Bread", "closing": "Flour, water, time.", "voice": "af_heart", "speed": .92, "soloist": 2, "scenes": [
     {"picture": "globe", "say": "Almost everywhere on Earth, somebody is baking. [beat] It begins with very little.", "caption": ["Bread", "begins with very little"], "tension": .1, "energy": .3, "brightness": .4},
     {"chapter": "The dough", "picture": "cycle", "with": {"stages": ["mix", "rest", "fold", "rest"]}, "say": "The dough is worked, and then left alone. [beat] And again.", "caption": ["Rest", "does half of the work"], "tension": .2, "energy": .4, "brightness": .4},
-    {"picture": "constellation", "with": {"items": ["flour", "water", "time"], "groups": [2, 1]}, "say": "None of it is much alone. [climax] Together, they feed the world.", "tension": .3, "energy": .6, "brightness": .7}]}
+    None]}
+# How the example may end: each film sees another one, since a small model copies it
+ENDS = [{"picture": "gathering", "with": {"what": "soup"}, "say": "None of it is much alone. [climax] Somebody breaks the loaf, and gives away the larger half.", "caption": ["Shared", "the larger half"]},
+        {"picture": "season", "with": {"what": "sunrise"}, "say": "The streets are still dark. [climax] And the first loaf is already warm.", "caption": ["Morning", "the first loaf is warm"]},
+        {"picture": "symbol", "with": {"thing": "house", "word": "home"}, "say": "One can forget a street, and a number. [climax] Not the smell behind the door."},
+        {"picture": "gesture", "with": {"what": "grandparent"}, "say": "Nobody wrote it down. [climax] The small hands learn it from the old ones.", "caption": ["Handed on", "from hand to hand"]},
+        {"picture": "constellation", "with": {"items": ["flour", "water", "salt", "time", "fire"], "groups": [3, 2]}, "say": "None of it is much alone. [climax] Together, they feed the world."}]
+# What a feeling can be; each film sees a few of them, so that not every film has the same empty chair
+THINGS = [("somebody who is missed", 'an empty chair ("room")'), ("a broken self-image", 'a mirror ("relic")'), ("exhaustion", 'a well that runs dry ("dryland")'), ("a purpose that is gone", 'a boat on a dry lake ("dryland")'),
+          ("a moment that is kept", 'an ant in amber ("relic")'), ("what remains", 'a fossil ("relic")'), ("forgiveness", 'a bowl mended with gold ("room")'), ("effort without an end", 'stairs that come back to their beginning ("room")'),
+          ("a home that was left", 'a town in a suitcase ("remains")'), ("starting again", 'a stump that grows ("remains")'), ("a dream kept small", 'a ship in a bottle ("remains")'), ("trust under strain", 'the last strand of a rope ("remains")'),
+          ("a separation", 'a wall that two people take down ("passage")'), ("understanding at last", 'the key that fits ("passage")'), ("news or a warning", 'a bell ("passage")'), ("a place that was left behind", 'the railway without trains ("passage")'),
+          ("love that takes", 'flowers that lose their colors in a book ("naturalist")'), ("curiosity", 'an eye at a telescope or a microscope ("naturalist")'), ("a contest that matters only to those in it", 'fish in a small aquarium ("aquarium")'),
+          ("a chain that nobody can stop", 'falling dominoes ("collapse")'), ("a wish that is made with patience", 'a sheet that is folded to a crane ("origami")'), ("guilt and a second chance", 'a prison door ("justice")'),
+          ("somebody who stays awake for others", 'a lighthouse ("remains")'), ("praise for what is ordinary", 'a shoe on a pedestal ("honor")'), ("care over many years", 'a small tree and its scissors ("absorbed")'), ("how small our traces are", 'steps that the sea takes ("shore")')]
+SHOWN = 7
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WHOLE = os.path.join(HERE, "samples", "ai-11-problems.txt"), os.path.join(HERE, "examples", "ai-11-problems", "ai-11-problems-story.json")      # a text, and the story made of it
@@ -104,6 +119,14 @@ ITS SOURCE
 ITS STORY
 {json.dumps(json.loads(story), ensure_ascii=False)}
 """
+
+
+def varied(source):
+    """-> (what a feeling can be, the short example), another choice for each source"""
+    r, some = Rng(zlib.crc32(source.encode())), list(THINGS)
+    picked = [some.pop(r.below(len(some))) for _ in range(SHOWN)]
+    end = {**ENDS[r.below(len(ENDS))], "tension": .3, "energy": .6, "brightness": .7}
+    return ", ".join(f"{a} is {b}" for a, b in picked), {**EXAMPLE, "scenes": [*EXAMPLE["scenes"][:-1], end]}
 
 
 def ask(writer, task):
@@ -269,11 +292,12 @@ Most of it will not fit. If one or two of these are true to the matter and not t
 
 def write(source, folder, mood, scheme, why, minutes, writer, who, series=None, show=True, audience=None, think=None):
     """scheme: the colors, or None: the writer chooses them by the subject; show: with the whole example"""
-    example = {**EXAMPLE, "character": "light", "font": "Cabin"}
+    things, example = varied(source)
+    example.update(character="light", font="Cabin")
     if not scheme:
         example.update(colors={"background": "FBF3E4", "main": "B8772E", "accent": "2F6F8F"}, colors_why="Flour and crust, and the blue paper of the flour bag.")
     task = TASK.format(words=round(minutes * 115), scenes=max(4, round(minutes * 3.2)), pictures=pictures.catalogue(), mood=mood, source=source, color_task=looks.task() + ("" if scheme else "\n" + color_world.task(who)),
-                       example=json.dumps(example, ensure_ascii=False), whole=whole(source) if show else "", causal=causal_block(source), brings=associations(think or source)) + given_photos(folder)
+                       example=json.dumps(example, ensure_ascii=False), whole=whole(source) if show else "", causal=causal_block(source), things=things, brings=associations(think or source)) + given_photos(folder)
     prompt = task
     for attempt in range(1, 5):
         print(f"story: attempt {attempt}, by '{writer}'", flush=True)
@@ -371,6 +395,15 @@ def test():
     associative(), causal_block("A clockmaker with memory loss.")
     import causality                                                  # (both parts of idea_generator are found, whichever comes first)
     assert "\n" in associations("A clockmaker with dementia repairs clocks.") and associations("qqq zzz") == ""
+    seen, ends = set(), set()
+    for k in range(60):                                                  # every end and every thing comes, and each is a scene that can be made
+        things, example = varied(f"source {k}")
+        assert things == varied(f"source {k}")[0] and things.count(" is ") >= SHOWN
+        seen |= {a for a, _ in THINGS if a + " is " in things}
+        ends.add(example["scenes"][-1]["picture"])
+        assert not [x for s in example["scenes"] for x in pictures.PICTURES[s["picture"]].wrong(s.get("with", {}))], example
+    assert len(seen) == len(THINGS) and len(ends) == len(ENDS), (len(seen), ends)
+    assert all(re.search(r'\("(\w+)"\)', b)[1] in pictures.PICTURES for _, b in THINGS)
     print("write_story all right")
 
 

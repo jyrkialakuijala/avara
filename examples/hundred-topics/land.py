@@ -96,9 +96,10 @@ def model():
             print(f"{n} of {len(jobs)} questions, {films} films, {spent:.0f} s spent, about {spent / n * (len(jobs) - n):.0f} s left", flush=True)
 
 
-SOURCE = """An imaginary short film: {about}
+SOURCE = """{about}
 
-This is fiction, and the sentence above is all there is: invent what happens. Tell it as a small story about this one matter, with a beginning, a turn and an end. People have no names."""
+That is the whole story so far: invent what happens. Tell it as a small story about this one matter, with a beginning, a turn and an end. People have no names.
+Begin in the middle of it: never say that it is imagined, invented, a story or a film."""
 
 
 def film(topic):

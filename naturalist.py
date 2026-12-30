@@ -170,12 +170,16 @@ def plant(v, kind, x, y, h, turn=0.0, dry=0.0, sway=0.0, a=1.0):
                 v.path(to([(.55 * p, q * .45 - 86 * .55), (p, q - 1.5)]), 3.0 * z, (tone, pale, tone)[ring] if k % 2 else dark if ring == 0 else pale, a, cap=True)
 
 
-def shades(v, top, low, tone, n=70):
-    """From top to low without steps that one sees; tone(0 .. 1): the color there"""
-    high = (low - top) / n
-    v.rects([(-184, top, 368, high + .6)], tone(0), 1)
-    for k in range(1, n):
-        v.rects([(-184, top + high * k, 368, high + .6)], tone(k / (n - 1)), 1)
+def shades(v, top, low, tone, x0=-184, x1=184, n=24):
+    """From top to low, one color goes over into the next; tone(0 .. 1): the color there"""
+    (x, y), (x2, y2) = v.p(x0, top), v.p(x1, low)
+    g = cairo.LinearGradient(0, y, 0, y2)
+    for k in range(n + 1):
+        g.add_color_stop_rgba(k / n, *v.pal.color(tone(k / n)), v.a)
+    v.c.new_path()
+    v.c.rectangle(x, y, x2 - x, y2 - y)
+    v.c.set_source(g)
+    v.c.fill()
 
 
 def bee(v, x, y, t, face=1, z=1.0):
@@ -495,7 +499,7 @@ class Naturalist(Gesture):
         shades(v, -144, 42, lambda f: v.pal.mix((.15, .24, .36), (.90, .62, .42), f ** 1.7 * .72))
         hill = (.13, .20, .24)
         v.path([(-184, shore)] + [(x, 26 - 16 * math.exp(-((x + 40) / 60) ** 2) - 24 * math.exp(-((x - 130) / 70) ** 2) + 2 * math.sin(.09 * x)) for x in np.linspace(-184, 184, 70)] + [(184, shore)], 0, hill, 1, closed=True, fill=hill)
-        shades(v, shore, 147, lambda f: v.pal.mix((.72, .54, .43), (.07, .16, .22), min(1, .22 + 1.3 * f)), 50)
+        shades(v, shore, 147, lambda f: v.pal.mix((.72, .54, .43), (.07, .16, .22), min(1, .22 + 1.3 * f)))
         for k in range(26):
             q = self.chance[4 * k:][:4]
             x, y = -184 + 368 * q[0], shore + 4 + 90 * q[1] ** 1.3

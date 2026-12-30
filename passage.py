@@ -280,13 +280,16 @@ class Passage(Remains):
     def swing(self, t):
         """-> (how far the bell hangs to the side, the same for its clapper, how loud it is)"""
         p = min(1.0, t / self.seconds)
-        much = .60 * step(p, .16, .34) * (1 - .80 * step(p, .88, 1.0))
-        a = TAU * t / self.LAP
+        grown = step(p, .16, .34) if self.peak is None else step(t, self.peak - 3.2, self.peak + .1)
+        much = .60 * grown * (1 - .80 * step(p, .88, 1.0))
+        a = TAU * (t if self.peak is None else t - self.peak + .33 * self.LAP) / self.LAP
         return much * math.sin(a), much * math.sin(a) + min(1, much / .35) * .30 * math.tanh(2.6 * math.sin(a - .55)), much
 
     def strokes(self, t):
         """How often the clapper has struck, and when it did for the first time and each time since"""
         first = math.ceil(self.FIRST * self.seconds / (self.LAP / 2)) * self.LAP / 2 + .33 * self.LAP       # (just after the bell has passed the middle)
+        if self.peak is not None:                                        # the great moment of the film is its first stroke
+            first = self.peak
         n = max(0, int((min(t, .97 * self.seconds) - first) / (self.LAP / 2)) + 1) if t >= first else 0
         return n, first, [first + k * self.LAP / 2 for k in range(n)]
 
@@ -361,7 +364,7 @@ class Passage(Remains):
             v.dot(*to([((2 * q[1] - 1) * .86 * r, 12 + H * f)], tilt)[0], 1.5 + 2.6 * q[2], green, .55 * (1 - step(shine, .6 * q[3], .6 * q[3] + .4)))
         v.dot(*ball, 7.6, (.20, .18, .18), 1)
         v.dot(ball[0] - 2, ball[1] - 2.4, 2.4, "silver", .6)
-        web = 1 - step(p, .17, .24)                                                                                                             # a cobweb between bell and beam
+        web = 1 - (step(p, .17, .24) if self.peak is None else step(t, first - 3.0, first - 1.8))                                                                                                             # a cobweb between bell and beam
         if web > 0:
             c0, corners = (-34.0, -74.0), [(-60, Y), (-12, Y), (-22, -82), (-29, -52), (-52, -70)]
             v.lines([(c0, q) for q in corners], .5, "text", .55 * web)
@@ -583,6 +586,11 @@ def test():
     count = [q.strokes(t)[0] for t in np.linspace(0, 40, 4000)]
     assert count == sorted(count) and count[0] == 0 and 8 < count[-1] < 16
     for t in q.strokes(17)[2]:                                                    # the clapper is at the wall of the bell when it sounds
+        tilt, clap, much = q.swing(t)
+        assert abs(clap - tilt) > .24 and much > .3, (t, tilt, clap)
+    q.seconds, q.peak = 25.0, 16.2                                                # with the great moment of the film in its scene
+    assert q.strokes(16.1)[0] == 0 and q.strokes(16.21)[0] == 1 and q.swing(12.9)[2] == 0
+    for t in q.strokes(24)[2]:
         tilt, clap, much = q.swing(t)
         assert abs(clap - tilt) > .24 and much > .3, (t, tilt, clap)
     pal = stage.Palette(colors.scheme("deep-water"))

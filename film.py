@@ -133,6 +133,7 @@ class Film:
         for n, (p, plan) in enumerate(zip(self.pictures, self.scenes)):
             p.title, p.seconds = self.story["title"], plan["end"] - plan["start"]
             p.folder, p.heard, p.begins = self.folder, self.heard, plan["start"]
+            p.peak = self.peak - plan["start"] if plan["start"] < self.peak < plan["end"] else None
             pieces, p.cues, after = [x for x in self.plan.get("pieces", []) if x.get("scene") == n], [], 0.0
             kinds = self.story["scenes"][n].get("weather")
             p.weather = weather.Weather(kinds, weather.cued(kinds, pieces, plan["start"]), p.seconds, Rng(77 + n)) if kinds else None

@@ -16,6 +16,7 @@ import numpy as np
 
 import pictures  # noqa: F401  (first: it and the modules below need each other)
 from modern import arc, box
+from naturalist import shades
 from performers import view
 from rng import Rng
 from stage import pink, step
@@ -304,10 +305,7 @@ class Aquarium(Gesture):
     def tank(self, v, t, back):
         p = self.p
         name, f, _ = self.part(p)
-        n = 60
-        for k in range(n):
-            q = k / (n - 1)
-            v.rects([(-184, -144 + 288 / n * k, 368, 288 / n + .7)], v.pal.mix(v.pal.mix((.22, .60, .70), "main", .15), v.pal.mix((.03, .15, .27), "main", .12), q ** .8))
+        shades(v, -144, 144, lambda q: v.pal.mix(v.pal.mix((.22, .60, .70), "main", .15), v.pal.mix((.03, .15, .27), "main", .12), q ** .8))
         for k in range(6):                                               # light that comes down
             x = -170 + 68 * k + 12 * pink(.25 * t, k)
             v.path([(x, -130), (x + 24, -130), (x - 30, 122), (x - 84, 122)], 0, "text", 1, closed=True, fill=(.80, .96, .95), fill_a=.045 + .02 * math.sin(.8 * t + 2 * k))
@@ -458,13 +456,9 @@ class Aquarium(Gesture):
 
     # ---- the world outside
     def outside(self, v, t, back):
-        line, n = 6.0, 60
-        for k in range(n):
-            q = k / (n - 1)
-            v.rects([(-184, -144 + (line + 144) / n * k, 368, (line + 144) / n + .7)], v.pal.mix(v.pal.mix((.30, .50, .72), "main", .15), (.98, .80, .62), q ** 1.6))
-        for k in range(n):
-            q = k / (n - 1)
-            v.rects([(-184, line + 100 / n * k, 368, 100 / n + .7)], v.pal.mix((.46, .60, .66), (.05, .20, .32), q ** .7))
+        line = 6.0
+        shades(v, -144, line + 1, lambda q: v.pal.mix(v.pal.mix((.30, .50, .72), "main", .15), (.98, .80, .62), q ** 1.6))
+        shades(v, line, line + 100, lambda q: v.pal.mix((.46, .60, .66), (.05, .20, .32), q ** .7))
         s = max(0.0, self.p - ENDS - .08) / (.22 - .02) * 4.4            # the whale comes and goes, and the sea is as before
         up = step(s, .2, 1.4) * (1 - step(s, 2.6, 3.9))
         for k in range(46):

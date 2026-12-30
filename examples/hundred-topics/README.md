@@ -60,3 +60,6 @@ A trial with the first four topics (`stories-before/`), written by the same loca
 - **29 stories begin by saying that they are imagined**, because the task of this experiment said so. That is a mistake of the task, not of the writer.
 
 The 34 stories with `ways` are not here yet: they need a picture that is not finished.
+
+The writer was changed after this: the last scene is chosen by the story, each film sees other examples of metaphors, and the task no longer calls the topics imaginary. Four topics written again (`burnout`, `the-collector`,
+`the-diver`, `the-last-speaker`) ended in four different ways, without an empty chair. `village-under-water` became a film, with three more scenes and another end: `films/village-under-water/story.json`.

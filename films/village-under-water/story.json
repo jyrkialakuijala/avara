@@ -1,0 +1,150 @@
+{
+ "title": "The flooded village",
+ "closing": "Down there, the fire is still lit.",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "soloist": 1,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "gathering",
+   "with": {
+    "what": "fireplace"
+   },
+   "say": "In a valley there was a village. In the evening the people sat together by the fire. They spoke of the fields and the weather, and of the road that led out of the valley. [beat] The fire made the world small, and the small world was enough.",
+   "caption": [
+    "The village",
+    "in the valley",
+    "before the water"
+   ],
+   "tension": 0.15,
+   "energy": 0.28,
+   "brightness": 0.45
+  },
+  {
+   "chapter": "The water",
+   "picture": "symbol",
+   "with": {
+    "thing": "envelope",
+    "word": "to everybody in the valley"
+   },
+   "say": "A word came down the valley: a dam would be built. Some did not believe it. The water would be gathered and kept, and the valley would become its bowl. [beat] And the village stood in the bowl.",
+   "caption": [
+    "The letter",
+    "the valley becomes a lake"
+   ],
+   "tension": 0.32,
+   "energy": 0.34,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The water",
+   "picture": "remains",
+   "with": {
+    "what": "suitcase"
+   },
+   "say": "They packed. A spoon, a photograph, the key of a door that would not open again. [beat] One cannot carry a street. They tried.",
+   "caption": [
+    "Packed",
+    "what one can carry"
+   ],
+   "tension": 0.36,
+   "energy": 0.24,
+   "brightness": 0.35
+  },
+  {
+   "chapter": "The water",
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "house",
+     "boat"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "Then the water came, and it did not hurry. It took the paths first, then the doors, then the lamps along the street. [beat] What had been a house was now a place to tie a boat.",
+   "caption": [
+    "The water",
+    "it did not hurry"
+   ],
+   "tension": 0.45,
+   "energy": 0.42,
+   "brightness": 0.3
+  },
+  {
+   "chapter": "The roofs",
+   "camera": "in",
+   "picture": "symbol",
+   "place": "solo",
+   "with": {
+    "thing": "boat",
+    "word": ""
+   },
+   "say": "They rowed over their own roofs. Nobody spoke. [beat] The water was where the streets had been.",
+   "tension": 0.3,
+   "energy": 0.22,
+   "brightness": 0.5,
+   "exit": "fade"
+  },
+  {
+   "picture": "relic",
+   "with": {
+    "what": "amber"
+   },
+   "say": "Then the water stood still.\n\nThe village lay under it, and kept its shape. [beat] Nothing moved, and nothing grew older.",
+   "caption": [
+    "Still",
+    "the village keeps its shape"
+   ],
+   "tension": 0.25,
+   "energy": 0.26,
+   "brightness": 0.25
+  },
+  {
+   "chapter": "The dry summer",
+   "camera": "in",
+   "picture": "dryland",
+   "with": {
+    "what": "lake"
+   },
+   "say": "Many years later came a summer without rain. The water sank, week after week. [beat] And there was the street. An old boat lay in it, as if somebody had parked it there.",
+   "caption": [
+    "The dry summer",
+    "the street comes back"
+   ],
+   "tension": 0.42,
+   "energy": 0.34,
+   "brightness": 0.6
+  },
+  {
+   "picture": "passage",
+   "with": {
+    "what": "bell"
+   },
+   "say": "Then it rained, and the lake closed again. Those who had rowed over the roofs are few now. [beat] But on still evenings, they say, one can hear it.\n\n[climax] The bell. Down there, somebody is calling them to the fire.",
+   "caption": [
+    "Still evenings",
+    "the bell under the water"
+   ],
+   "tension": 0.5,
+   "energy": 0.5,
+   "brightness": 0.5
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2193
+}
