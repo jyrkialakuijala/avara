@@ -51,7 +51,7 @@ It is here to begin from, not to choose from. If every film takes the same scene
 - **Destruction is funnier when it grows.** Few stones, more stones, all of them. Let what was shot go back to its place and stay lit: the concepts are what one shall remember, not the heap.
 - **A fold must mean something.** Fold the old page to what the next sentence is about: a boat for trade, a crane for peace. The real one appears on top of the paper, and the paper goes away behind it. A paper shape that only turns into another shape says nothing. The old picture has to be ready before somebody takes its page.
 
-## The scenes (235)
+## The scenes (242)
 
 ### `absorbed`
 
@@ -1121,6 +1121,34 @@ Summer, a small beautiful moment, luck, childhood, lightness, taking off (ladybu
 {"picture": "insects", "with": {"what": "wasps"}, "exit": "fade"}
 ```
 
+### `interest`
+
+Coins: compound interest, saving, starting early, patience, small habits that add up, why the last years give the most; orchard: consuming or investing, giving on, teaching teachers, growth from growth, generations; debt: debt that grows by itself, neglect, a small problem that is left alone.
+
+**interest-on-the-interest**: compound interest, starting early, small habits that add up *Three colors tell what no curve tells: which part comes from where. The third one is nothing for years, and then it is most of it.*
+
+![interest-on-the-interest](interest-on-the-interest.jpg)
+
+```json
+{"picture": "interest", "with": {"what": "coins"}}
+```
+
+**eat-the-apple-or-plant-it**: consuming or investing, giving on, growth from growth *Both have the same tree and the same apples. Only what they do with them differs: 1 or 32.*
+
+![eat-the-apple-or-plant-it](eat-the-apple-or-plant-it.jpg)
+
+```json
+{"picture": "interest", "with": {"what": "orchard"}}
+```
+
+**stairs-that-lead-down**: a debt that grows by itself, a small problem that is left alone *The same law as for savings, turned over.*
+
+![stairs-that-lead-down](stairs-that-lead-down.jpg)
+
+```json
+{"picture": "interest", "with": {"what": "debt"}}
+```
+
 ### `justice`
 
 A court, a trial, law, judgment, evidence, fairness, a hearing, both sides, a decision that is weighed (court); police, an emergency, a call for help, safety, protection, a search, a crime in the night (police); prison, punishment, guilt, captivity, waiting, time that is lost, hope, release, a second chance (prison). release: does the door of the prison open in the end.
@@ -1901,6 +1929,26 @@ The night, astronomy, navigation, myths, orientation, being small, very long tim
 {"picture": "sky", "with": {"look": ["Big Dipper"], "years": 100000}}
 ```
 
+### `songbirds`
+
+Wire: learning, teaching, a tradition, a rumor, gossip, news, a melody, an answer, a conversation, culture that is passed on and changes; last: a language or a craft that dies out and is kept, a legacy, what remains of somebody, grandparents, memory that others carry. The song is heard only while nobody speaks: a sentence, [listen], a sentence.
+
+**a-song-goes-from-bird-to-bird**: learning, a tradition, a rumor, an answer: something is passed on and changes a little *What is heard is seen: each note is a light, as high as it sounds. All of them look at the one who sings.*
+
+![a-song-goes-from-bird-to-bird](a-song-goes-from-bird-to-bird.jpg)
+
+```json
+{"picture": "songbirds", "with": {"what": "wire"}}
+```
+
+**the-birds-keep-the-words**: a language or a craft that dies out and is kept, what remains of somebody *The bench is empty for a while, and nothing is said about it. The clarinet of the old one comes back with the child.*
+
+![the-birds-keep-the-words](the-birds-keep-the-words.jpg)
+
+```json
+{"picture": "songbirds", "with": {"what": "last"}}
+```
+
 ### `sound`
 
 What: ridges (each line is the spectrum of one moment, the last ones behind it: a voice, speech, a signal), flight (over a land made of the sound: music, a journey), mandala (rings run outwards with every word and note: resonance, community, meditation), plate (Chladni: sand on a plate that sounds: order that comes from vibration, physics of music). It moves with the real sound of the film.
@@ -1963,7 +2011,7 @@ Costs that grow faster than the use, areas, scaling, energy.
 
 ### `symbol`
 
-A symbol for what is said, one thing alone, a calm moment. After a scene with "exit": "origami NAME" and the same name here as thing, the real one appears on top of the folded paper. thing (what it stands for): sailboat (setting out, a journey, trade, trust in the wind); boat (a voyage, trade, many in one boat); swan (grace, faithfulness, what became beautiful late); duck (calm above, busy below); goose (watchfulness); fish (food, life in the water, one of many); tropical fish (variety, a reef); whale (something very large, the ocean, protection of nature); shark (danger, competition); seal (play, the arctic); crane (peace, a wish, long life, healing); dove (peace); parrot (repeating, language, the tropics); owl (wisdom, night); butterfly (transformation, lightness); dart plane (travel, speed, a message that is sent); rocket (a launch, ambition, growth); house (home, family, safety, the cost of living); church (faith, a village, a wedding); tent (adventure, a night outside, shelter); mountain (a great task, a view, what stays); tree (growth, nature, generations); fir tree (the forest, winter); tulip (spring, a present, tenderness); lotus (purity, calm, beauty that comes out of mud); flower pot (care, something small that grows); leaf (nature, autumn, letting go); strawberry (summer, sweetness); carrot (food, a reward that draws one on); ladybug (luck, summer, a small moment); snake (danger, temptation, medicine); frog (a leap, wet land); dog (friendship, faithfulness); cat (independence, comfort); fox (cleverness); wolf (the wild, the pack); rabbit (speed, many children); bear (strength, falling prices); panda (protection of species, China); koala (Australia, sleep); pig (luck, savings, farming); cow (farming, milk); mouse (something small and quick); penguin (standing together, the cold); chick (a beginning, youth); heart (love, health, courage); envelope (a message, news); letter with a seal (a love letter, something private); parcel (a delivery, trade); cup (a pause, talking, hospitality); crown (power, victory, honor); gem (value, rarity); lantern (a feast, light in the dark); shirt (clothing, a team); tie (office, formality); picture frame (memory, art); notebook (learning, notes, a plan); ice cream (summer, a treat); pizza slice (sharing, a share of the whole); bucket (work, cleaning, a store that fills or leaks). word: what is written below it, or nothing.
+A symbol for what is said, one thing alone, a calm moment. After a scene with "exit": "origami NAME" and the same name here as thing, the real one appears on top of the folded paper. thing (what it stands for): sailboat (setting out, a journey, trade, trust in the wind); boat (a voyage, many in one boat); swan (grace, faithfulness, what became beautiful late); duck (calm above, busy below); goose (watchfulness); fish (food, life in the water, one of many); tropical fish (variety, a reef); whale (something very large, the ocean, protection of nature); shark (danger, competition); seal (play, the arctic); crane (peace, a wish, long life, healing); dove (peace); parrot (repeating, language, the tropics); owl (wisdom, night); butterfly (transformation, lightness); dart plane (travel, speed, a message that is sent); rocket (a launch, ambition, growth); house (home, family, safety, the cost of living); church (faith, a village, a wedding); tent (adventure, a night outside, shelter); mountain (a great task, a view, what stays); tree (growth, nature, generations); fir tree (the forest, winter); tulip (spring, a present, tenderness); lotus (purity, calm, beauty that comes out of mud); flower pot (care, something small that grows); leaf (nature, autumn, letting go); strawberry (summer, sweetness); carrot (food, a reward that draws one on); ladybug (luck, summer, a small moment); snake (danger, temptation, medicine); frog (a leap, wet land); dog (friendship, faithfulness); cat (independence, comfort); fox (cleverness); wolf (the wild, the pack); rabbit (speed, many children); bear (strength, falling prices); panda (protection of species, China); koala (Australia, sleep); pig (luck, savings, farming); cow (farming, milk); mouse (something small and quick); penguin (standing together, the cold); chick (a beginning, youth); heart (love, health, courage); envelope (a message, news); letter with a seal (a love letter, something private); parcel (a delivery, trade); cup (a pause, talking, hospitality); crown (power, victory, honor); gem (value, rarity); lantern (a feast, light in the dark); shirt (clothing, a team); tie (office, formality); picture frame (memory, art); notebook (learning, notes, a plan); ice cream (summer, a treat); pizza slice (sharing, a share of the whole); bucket (work, cleaning, a store that fills or leaks). word: what is written below it, or nothing.
 
 **a-boat-sets-out**: trade, a journey, setting out, courage, trust: the page before it becomes a paper boat, and the paper boat a real one *The paper meant the boat already. The real one appears on top of it, on the same water.*
 
@@ -2111,6 +2159,26 @@ Funicular: an exchange, trading places, roles reversed, a swap, give and take, a
 
 ```json
 {"picture": "ways", "with": {"what": "journey", "end": "revelation"}}
+```
+
+### `windmill`
+
+Flour: turning resistance into something good, using what one cannot stop, change, adversity, invention, food, patient work, old craft, Holland; power: wind energy, renewable energy, electricity, a small difference that makes a large one, what is free and is there for all.
+
+**the-wind-takes-a-hat-and-makes-bread**: turning what one cannot stop into something good, change, old craft, food *The hat goes round on the sail all the time: what annoys and what feeds is the same wind. One can look inside and follow the grain.*
+
+![the-wind-takes-a-hat-and-makes-bread](the-wind-takes-a-hat-and-makes-bread.jpg)
+
+```json
+{"picture": "windmill", "with": {"what": "flour"}}
+```
+
+**twice-the-wind-eight-times-the-light**: wind energy, a small difference that makes a large one *1, 2, 3 and 1, 8, 27: true, and nobody expects it.*
+
+![twice-the-wind-eight-times-the-light](twice-the-wind-eight-times-the-light.jpg)
+
+```json
+{"picture": "windmill", "with": {"what": "power"}}
 ```
 
 ### `work`

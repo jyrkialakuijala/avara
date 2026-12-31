@@ -1,0 +1,119 @@
+{
+ "title": "Pinned down",
+ "closing": "The meadow keeps its own.",
+ "voice": "bm_george",
+ "speed": 0.88,
+ "soloist": 2,
+ "character": "fine",
+ "font": "EB Garamond",
+ "colors": {
+  "background": "15110E",
+  "text": "F3EEE7",
+  "silver": "B9AEA2",
+  "steel": "6E5A4A",
+  "field": "2A231D",
+  "main": "70839C",
+  "light": "D5DDE6",
+  "accent": "D8A56C"
+ },
+ "colors_why": "the creator's own palette for the character 'fine'",
+ "scenes": [
+  {
+   "picture": "symbol",
+   "with": {
+    "thing": "butterfly",
+    "word": ""
+   },
+   "say": "The collector woke before the light, while the room was still blue. The cabinet stood beside the bed, full of small wings. [beat] Each of them was still, and each had its name. That night the collector had dreamed of being pinned down.",
+   "caption": [
+    "Pinned down",
+    "a dream of stillness"
+   ],
+   "tension": 0.12,
+   "energy": 0.22,
+   "brightness": 0.28
+  },
+  {
+   "picture": "morph",
+   "with": {
+    "shapes": [
+     "butterfly",
+     "pin",
+     "fallen leaf"
+    ],
+    "way": "",
+    "motion": "",
+    "matter": ""
+   },
+   "say": "In the dream, the collector is a butterfly. A pin comes down, slowly. [beat] And the wings turn into a fallen leaf, and land without a sound.",
+   "caption": [
+    "The dream",
+    "nothing hurts"
+   ],
+   "tension": 0.22,
+   "energy": 0.3,
+   "brightness": 0.34
+  },
+  {
+   "picture": "ways",
+   "with": {
+    "what": "journey",
+    "end": "journey"
+   },
+   "say": "Once, two children left one house. One went over the hill, and only looked. The other went along the water, with a net. [listen] In the evening they met again. One had empty hands, and so much to tell.",
+   "caption": [
+    "Two children",
+    "one with a net",
+    "one with empty hands"
+   ],
+   "tension": 0.35,
+   "energy": 0.28,
+   "brightness": 0.42
+  },
+  {
+   "picture": "naturalist",
+   "with": {
+    "what": "herbarium"
+   },
+   "say": "The collector remembers what keeping can do. [beat] Flowers in a book, pressed and beautiful, with their names beside them. Page by page, their colors leave them. And outside, a bee looks for the meadow.",
+   "caption": [
+    "Kept",
+    "colors fade",
+    "the meadow empties"
+   ],
+   "tension": 0.45,
+   "energy": 0.38,
+   "brightness": 0.45
+  },
+  {
+   "picture": "passage",
+   "with": {
+    "what": "key"
+   },
+   "say": "So the collector takes the small key. [beat] It is colder than it looks. It turns in the lock, and the door gives way.",
+   "caption": [
+    "The key",
+    "turns in the lock"
+   ],
+   "tension": 0.55,
+   "energy": 0.45,
+   "brightness": 0.55
+  },
+  {
+   "picture": "room",
+   "with": {
+    "what": "door"
+   },
+   "say": "The morning comes in. The cabinet stands open. [climax] Nothing in it can fly any more. [beat] But from today, the meadow keeps its own.",
+   "caption": [
+    "Open",
+    "the morning comes in"
+   ],
+   "tension": 0.7,
+   "energy": 0.49,
+   "brightness": 0.72
+  }
+ ],
+ "mood": "that of the story",
+ "seed": 2382
+}

@@ -26,7 +26,7 @@ from work import Work, put
 TAU = 2 * math.pi
 # fold: (the real thing: a sign of the font, or None if it is drawn here; where it lives; what it stands for)
 MEANS = {
-    "sailboat": ("⛵", "water", "setting out, a journey, trade, trust in the wind"), "boat": (None, "water", "a voyage, trade, many in one boat"),
+    "sailboat": ("⛵", "water", "setting out, a journey, trade, trust in the wind"), "boat": (None, "water", "a voyage, many in one boat"),
     "swan": ("🦢", "water", "grace, faithfulness, what became beautiful late"), "duck": ("🦆", "water", "calm above, busy below"), "goose": ("🪿", "ground", "watchfulness"),
     "fish": ("🐟", "deep", "food, life in the water, one of many"), "tropical fish": ("🐠", "deep", "variety, a reef"), "whale": ("🐳", "deep", "something very large, the ocean, protection of nature"),
     "shark": ("🦈", "deep", "danger, competition"), "seal": ("🦭", "ground", "play, the arctic"),

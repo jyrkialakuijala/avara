@@ -5560,5 +5560,194 @@
    0.4,
    0.8
   ]
+ },
+ "a-song-goes-from-bird-to-bird": {
+  "says": "learning, a tradition, a rumor, an answer: something is passed on and changes a little",
+  "why": "What is heard is seen: each note is a light, as high as it sounds. All of them look at the one who sings.",
+  "scene": {
+   "picture": "songbirds",
+   "with": {
+    "what": "wire"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.16,
+   0.45,
+   0.72
+  ]
+ },
+ "the-birds-keep-the-words": {
+  "says": "a language or a craft that dies out and is kept, what remains of somebody",
+  "why": "The bench is empty for a while, and nothing is said about it. The clarinet of the old one comes back with the child.",
+  "scene": {
+   "picture": "songbirds",
+   "with": {
+    "what": "last"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.16,
+   0.5,
+   0.9
+  ]
+ },
+ "interest-on-the-interest": {
+  "says": "compound interest, starting early, small habits that add up",
+  "why": "Three colors tell what no curve tells: which part comes from where. The third one is nothing for years, and then it is most of it.",
+  "scene": {
+   "picture": "interest",
+   "with": {
+    "what": "coins"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.25,
+   0.55,
+   0.95
+  ]
+ },
+ "eat-the-apple-or-plant-it": {
+  "says": "consuming or investing, giving on, growth from growth",
+  "why": "Both have the same tree and the same apples. Only what they do with them differs: 1 or 32.",
+  "scene": {
+   "picture": "interest",
+   "with": {
+    "what": "orchard"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.22,
+   0.5,
+   0.95
+  ]
+ },
+ "stairs-that-lead-down": {
+  "says": "a debt that grows by itself, a small problem that is left alone",
+  "why": "The same law as for savings, turned over.",
+  "scene": {
+   "picture": "interest",
+   "with": {
+    "what": "debt"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.25,
+   0.55,
+   0.95
+  ]
+ },
+ "the-wind-takes-a-hat-and-makes-bread": {
+  "says": "turning what one cannot stop into something good, change, old craft, food",
+  "why": "The hat goes round on the sail all the time: what annoys and what feeds is the same wind. One can look inside and follow the grain.",
+  "scene": {
+   "picture": "windmill",
+   "with": {
+    "what": "flour"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.14,
+   0.45,
+   0.93
+  ]
+ },
+ "twice-the-wind-eight-times-the-light": {
+  "says": "wind energy, a small difference that makes a large one",
+  "why": "1, 2, 3 and 1, 8, 27: true, and nobody expects it.",
+  "scene": {
+   "picture": "windmill",
+   "with": {
+    "what": "power"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.25,
+   0.52,
+   0.9
+  ]
  }
 }

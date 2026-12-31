@@ -266,7 +266,9 @@ class Naturalist(Gesture):
                     v.path(put([(-8 * f, 0), (8 * f, 0)], x + 4, y + q * .82, -.22), 3.6, (.97, .94, .84), .92 * (f > 0))
                 f = step(since, .5, 1.3)
                 name = FLOWERS[k][0]
-                v.words(x, 130, name[:max(1, round(len(name) * f))] if f > 0 else "", 4.7, (.30, .22, .16), step(f, 0, .1), align=.5, most=39)
+                some = name[:max(1, round(len(name) * f))] if f > 0 else ""
+                for n, part in enumerate(some.split(" ")):                # the genus, and below it the species
+                    v.words(x, 125.2 + 7.2 * n, part, 6.9, (.30, .22, .16), step(f, 0, .1), align=.5, most=48)
             else:
                 plant(v, k, x, y, h, turn, sway=sway)
         for k in range(6):                                               # the hand: comes, cuts, lays down, goes
@@ -301,7 +303,7 @@ class Naturalist(Gesture):
             for k in range(9):                                           # the shadow in the fold
                 v.path([(s * (1 + 2.2 * k), 16), (s * (1 + 2.2 * k), 140)], 2.4, (.35, .25, .15), .20 * (1 - k / 9) ** 2)
         for x in SLOTS:
-            v.path([(x - 20, 133), (x + 20, 133)], .5, (.45, .35, .28), .5)
+            v.path([(x - 20, 134.8), (x + 20, 134.8)], .5, (.45, .35, .28), .5)
 
     def arm(self, v, hand, down):
         skin, _, _ = self.who(3)

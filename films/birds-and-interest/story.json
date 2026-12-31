@@ -1,0 +1,65 @@
+{
+ "title": "Passed on",
+ "closing": "avara",
+ "mood": "calm, curious, warm",
+ "character": "light",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette",
+ "voice": "bf_emma",
+ "speed": 0.96,
+ "seed": 43,
+ "scenes": [
+  {
+   "picture": "songbirds",
+   "with": {
+    "what": "wire"
+   },
+   "say": "One bird knows a song. [listen] Now it belongs to all of them.",
+   "caption": [
+    "A song",
+    "is passed on"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.5
+  },
+  {
+   "picture": "songbirds",
+   "with": {
+    "what": "last"
+   },
+   "say": "The last one who knows the words says them to a bird. [listen] The words have outlived their speaker.",
+   "caption": [
+    "The last words",
+    "and who keeps them"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.5
+  },
+  {
+   "picture": "interest",
+   "with": {
+    "what": "coins"
+   },
+   "say": "You put one coin away, and it earns a little interest. At first that is all. But the interest is money too, and so it earns interest of its own. For years you hardly see it. [climax] And one day, the interest on the interest is more than all the rest.",
+   "caption": [
+    "Interest",
+    "on the interest"
+   ],
+   "tension": 0.25,
+   "energy": 0.35,
+   "brightness": 0.5
+  }
+ ]
+}
