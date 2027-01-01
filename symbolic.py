@@ -98,6 +98,10 @@ def rowing_boat(v, x, y, size, turn, t, who):
                 v.path(to([(blade[0] + 2 + r * math.cos(g), 63 + .28 * r * math.sin(g)) for g in np.linspace(0, TAU, 21)]), .8 * z, "light", .55 * (1 - lift / .3) * (1 - r / 14))
 
 
+# where comparing the outlines does not tell which way the paper looks: (is the sign mirrored, how far it is turned on the screen)
+LOOKS = {"fish": (False, 0.0), "tropical fish": (True, 0.0), "whale": (True, 0.0), "duck": (False, 0.0), "dart plane": (True, 2.36), "rocket": (False, -0.785), "carrot": (False, -0.785)}
+
+
 def filled(draw, n=64):
     """What a drawing covers, n x n, fitted into the square by its box"""
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 4 * n, 4 * n)
@@ -125,6 +129,8 @@ def mirrored(fold):
     """Does the real thing look the other way than the paper?"""
     if MEANS[fold][0] is None:                                           # (these are drawn so that they look where the paper did)
         return False
+    if fold in LOOKS:
+        return LOOKS[fold][0]
     pal = plain()
     m = origami.model(fold)
     a = filled(lambda c: origami.paper(View(c, pal, 128, 128, 0, 0, 1, 1), m, len(m.states), 0, 0, 180, shadow=False))
@@ -190,7 +196,7 @@ class Symbol(Work):
         """-> x, y, size, turn"""
         home, swing = MEANS[self.thing][1], step(t, 0, 5)
         if home == "water":
-            low, rock = (4, .5) if self.thing == "boat" else (-6, 1)     # (the boat lies in the water, and is long)
+            low, rock = (4, .5) if self.thing == "boat" else (23, 1) if self.thing == "duck" else (-6, 1)     # (the boat lies in the water, and is long)
             return 7 * pink(.25 * t, 3), low + 3.2 * rock * math.sin(1.25 * t), 142, .045 * rock * math.sin(1.25 * t + .8)
         if home == "deep":
             return 20 * swing * math.sin(.33 * t), 7 * math.sin(.9 * t), 136, .05 * math.sin(.9 * t + 1)
@@ -210,12 +216,15 @@ class Symbol(Work):
         """The lower edge of the thing, in parts of its longer side"""
         if self.thing == "boat":
             return .42
+        if self.thing == "duck":
+            return .295
         s = sign(MEANS[self.thing][0]) if MEANS[self.thing][0] else None
         return s.get_height() / max(s.get_width(), s.get_height()) / 2 if s else .3
 
     def draw_thing(self, v, t):
         x, y, size, turn = self.place(t)
         code, home, _ = MEANS[self.thing]
+        turn += LOOKS.get(self.thing, (False, 0.0))[1]
         if self.part != "thing":
             getattr(self, home)(v, t, y + size * self.foot())
             if self.word:
@@ -224,10 +233,16 @@ class Symbol(Work):
             return
         if self.thing == "boat":
             rowing_boat(v, x, y, size, turn, t, [people.families(9, self.seed, self.audience)[k].member(0, "adult") for k in (1, 4, 6)])
-        elif code is None:
-            crane(v, x, y, size, .42 * t)
-        elif mirrored(self.thing):
-            c = v.c
+            return
+        if code is None:
+            return crane(v, x, y, size, .42 * t)
+        c = v.c
+        c.save()
+        if self.thing == "duck":                                         # its feet are under water
+            a, b = v.p(x - size, y - size), v.p(x + size, y + size * self.foot())
+            c.rectangle(*a, b[0] - a[0], b[1] - a[1])
+            c.clip()
+        if mirrored(self.thing):
             c.save()                                                     # (it looks to the same side as the paper did)
             mid = v.p(x, y)[0]
             c.transform(cairo.Matrix(-1, 0, 0, 1, 2 * mid, 0))
@@ -235,6 +250,7 @@ class Symbol(Work):
             c.restore()
         else:
             show(v, code, x, y, size, turn=turn)
+        c.restore()
 
     # ---- where it lives
     def fade(self, x):
@@ -338,6 +354,13 @@ def test():
         assert code is None or sign(code) is not None or sign("🙏") is None, fold
     assert Symbol.wrong({"thing": "valley fold"}) and not Symbol.wrong({"thing": "crane", "word": "peace"})
     pal = plain()
+    for fold in MEANS:                                                   # each can be drawn, and is seen
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 400, 320)
+        p = Symbol({"thing": fold}, Rng(1))
+        p.part = "thing"
+        p.draw(View(cairo.Context(s), pal, 200, 160, 0, 0, 1, 1), 3.0, .2)
+        s.flush()
+        assert (np.frombuffer(s.get_data(), np.uint8)[3::4] > 100).sum() > 1500, fold
     seen = {}
     for part in ("all", "rest", "thing"):                                # the parts together are the whole
         s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 400, 320)
