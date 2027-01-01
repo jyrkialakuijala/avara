@@ -72,6 +72,11 @@ class Finder:
         return next((self.index[t] for t in (self.alias.get(t, t) for t in tries) if t in self.index), None)
 
 
+def meant(kind, words):
+    """The words of an answer without those that only say that there is no answer: "none", and "nothing" where it comes first. An opposite may be nothing, and so may what is seen in a vacuum"""
+    return [w for n, w in enumerate(words) if w != "none" and (w != "nothing" or n or kind == "opposite")]
+
+
 def gather(names, groups, answers=True):
     """{(from, to): (weight, kind)}; what the local model has judged replaces what the families only suggest"""
     find, links = Finder(names), {}
@@ -111,7 +116,7 @@ def gather(names, groups, answers=True):
                     links[a, b] = max(-7, min(7, int(row["weight"]))), KINDS.index("like")
                 continue
             for kind, words in row["links"].items():
-                for place, word in enumerate(words):
+                for place, word in enumerate(meant(kind, words)):
                     b = find(word)
                     if b is None:
                         lost[word] = lost.get(word, 0) + 1

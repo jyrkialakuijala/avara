@@ -192,8 +192,10 @@ class Associations(unittest.TestCase):
         self.assertEqual(len(ask.expected(Small(), 100, set(), Rng(1))), 12)
 
     def test_no_question_is_no_question(self):
-        real, asked = (ask.ask, ask.keep, matrix.build), []
+        real, asked, known = (ask.ask, ask.keep, matrix.build, ask.answers), [], ask.answers()
+        some = next(r["concept"] for r in known if "links" in r)      # all have been asked by now: this one is asked again
         ask.ask, ask.keep, matrix.build = lambda text: asked.append(text) or "1: 0", lambda rows: None, lambda: None
+        ask.answers = lambda: [r for r in known if r.get("concept") != some]
         try:
             for step in (ask.links, ask.judge):
                 for most in (0, 1):
@@ -201,7 +203,7 @@ class Associations(unittest.TestCase):
                     step(most)
                     self.assertEqual(len(asked), most)
         finally:
-            ask.ask, ask.keep, matrix.build = real
+            ask.ask, ask.keep, matrix.build, ask.answers = real
 
     def test_order_of_concepts_counts(self):
         names = list(self.mind.names)

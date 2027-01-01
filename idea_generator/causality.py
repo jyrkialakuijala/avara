@@ -113,7 +113,7 @@ def read_mined(names, find):
         a = find.index.get(row["concept"])
         if a is None or "to" in row:
             continue
-        for place, word in enumerate(row.get("links", {}).get("causes", [])[:3]):
+        for place, word in enumerate(matrix.meant("causes", row.get("links", {}).get("causes", []))[:3]):
             b = find(word)
             if b is not None and b != a:
                 put(edges, a, b, "causes", 6 - place)

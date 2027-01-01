@@ -295,3 +295,4 @@ entanglement = twin
 gravity = funnel
 magnetic field = hair
 chaos = butterfly
+all - none

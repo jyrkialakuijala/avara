@@ -35,10 +35,12 @@ concept | looks: 4 words | moves: 3 words | sounds: 2 words | causes: 3 words | 
 - Never repeat the concept itself. Keep the spelling of the concept. Answer with the {n} lines only.
 
 EXAMPLE
-umbrella | looks: mushroom, dome, jellyfish, tent | moves: open, fold, bloom | sounds: rain, flap | causes: shelter, shadow, dry | feels: comfort, calm | like: jellyfish, parachute, flower, bat, cupola | opposite: bowl
+{example}
 
 CONCEPTS
 {concepts}"""
+EXAMPLES = ("umbrella | looks: mushroom, dome, jellyfish, tent | moves: open, fold, bloom | sounds: rain, flap | causes: shelter, shadow, dry | feels: comfort, calm | like: jellyfish, parachute, flower, bat, cupola | opposite: bowl",
+            "ladder | looks: rail, comb, fence, spine | moves: climb, lean, rise | sounds: creak, step | causes: height, view, fall | feels: courage, fear | like: staircase, zipper, scale, career, railway | opposite: pit")
 JUDGE = """Judge how strongly two concepts belong together in the imagination: by shape, movement, sound, cause, feeling or a good visual analogy.
 7: a striking or very close connection. 4: clear. 1: weak. 0: none. -7: opposites that exclude each other. Be strict: most pairs of a random list get 0.
 Answer with one line for each pair, the number of the pair and the score, as "12: 4". No other text.
@@ -142,7 +144,8 @@ def links(most):
         count[2] += sum(find(w) is not None for w in words)
         return f"{count[0]} of {len(names)} concepts, {count[2] / max(1, count[1]):.0%} of the words are concepts"
     parts = [left[n:n + TOGETHER] for n in range(0, len(left), TOGETHER)][:most]
-    run([(LINKS.format(n=len(p), concepts="\n".join(p)), lambda text, p=p: read_links(text, set(p))) for p in parts], more)
+    example = lambda p: next(x for x in EXAMPLES if x.split(" |")[0] not in p)      # (else its answer would be copied)
+    run([(LINKS.format(n=len(p), example=example(p), concepts="\n".join(p)), lambda text, p=p: read_links(text, set(p))) for p in parts], more)
 
 
 def expected(mind, count, asked, rng):

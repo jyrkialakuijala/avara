@@ -138,7 +138,7 @@ peace -> calm: 6, safety: 4, truce: 4, trade: speeds 5, trust: enables 4
 victory -> celebration: 4
 defeat -> surrender: 6, sadness: 4
 trade -> exchange: 7, wealth: 4, profit: 4, cooperation: enables 4
-money -> wealth: 6, trade: 5, power: 3, trade: enables 5
+money -> wealth: 6, power: 3, trade: enables 5
 poverty -> lack: 6, illness: 3, health: hinders 5, school: blocks 5
 law -> crime: blocks 4, order: 6, justice: 5, rule: 6
 crime -> punishment: 6, fear: 4, investigation: 4, trust: hinders 4
