@@ -911,6 +911,7 @@ from naturalist import Naturalist  # noqa: E402,F401
 from songbirds import Songbirds  # noqa: E402,F401
 from interest import Interest  # noqa: E402,F401
 from windmill import Windmill  # noqa: E402,F401
+from tools import Tools  # noqa: E402,F401
 from harvest import Harvest  # noqa: E402,F401
 from hummingbird import Hummingbird  # noqa: E402,F401
 from distributions import Distribution  # noqa: E402,F401

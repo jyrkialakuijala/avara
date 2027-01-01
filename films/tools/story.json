@@ -1,0 +1,51 @@
+{
+ "title": "The right hammer",
+ "closing": "avara",
+ "mood": "calm, curious, warm",
+ "character": "light",
+ "font": "Inter",
+ "colors": {
+  "background": "0B0E15",
+  "text": "FFFFFF",
+  "silver": "C6BFB6",
+  "steel": "80624C",
+  "field": "1C2436",
+  "main": "3A63D2",
+  "light": "A9C8FF",
+  "accent": "FF9D3D"
+ },
+ "colors_why": "the creator's own palette",
+ "voice": "bf_emma",
+ "speed": 0.96,
+ "seed": 45,
+ "scenes": [
+  {
+   "picture": "tools",
+   "with": {
+    "what": "beside"
+   },
+   "say": "Two people do the same work, and both of them try hard. [beat] One has a good hammer. The other one has a cheap hammer, and then another cheap hammer.",
+   "caption": [
+    "The same work",
+    "two hammers"
+   ],
+   "tension": 0.3,
+   "energy": 0.45,
+   "brightness": 0.55
+  },
+  {
+   "picture": "tools",
+   "with": {
+    "what": "better"
+   },
+   "say": "You hit the nail, and it bends. You hit harder. And then the hammer breaks. [beat] It feels as if it were your fault. Then somebody gives you a good one. [climax] It was never your arm.",
+   "caption": [
+    "Your fault?",
+    "or the hammer's"
+   ],
+   "tension": 0.3,
+   "energy": 0.45,
+   "brightness": 0.55
+  }
+ ]
+}

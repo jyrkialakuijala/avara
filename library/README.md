@@ -51,7 +51,7 @@ It is here to begin from, not to choose from. If every film takes the same scene
 - **Destruction is funnier when it grows.** Few stones, more stones, all of them. Let what was shot go back to its place and stay lit: the concepts are what one shall remember, not the heap.
 - **A fold must mean something.** Fold the old page to what the next sentence is about: a boat for trade, a crane for peace. The real one appears on top of the paper, and the paper goes away behind it. A paper shape that only turns into another shape says nothing. The old picture has to be ready before somebody takes its page.
 
-## The scenes (242)
+## The scenes (245)
 
 ### `absorbed`
 
@@ -2095,6 +2095,34 @@ Stories, fairy tales, fantasy, imagination, childhood, telling (book); a great d
 
 ```json
 {"picture": "tale", "with": {"what": "orc"}}
+```
+
+### `tools`
+
+Breaks: bad tools, cheap things, frustration, anger at work, a job that fails though one tries hard, saving at the wrong end, poor equipment or software; better: the right tool, help from a colleague, investing in equipment, a second try, craft, relief; beside: bad against good tools, productivity, the same effort and another result, unequal conditions.
+
+**the-hammer-breaks**: bad tools, cheap things, anger at work, trying hard and failing all the same *The bird only waits and looks. The nail bends a little more each time, so one sees it coming.*
+
+![the-hammer-breaks](the-hammer-breaks.jpg)
+
+```json
+{"picture": "tools", "with": {"what": "breaks"}}
+```
+
+**somebody-hands-over-a-good-hammer**: the right tool, help from a colleague, a second try, relief *Same worker, same nail, same arms: only the hammer is another one.*
+
+![somebody-hands-over-a-good-hammer](somebody-hands-over-a-good-hammer.jpg)
+
+```json
+{"picture": "tools", "with": {"what": "better"}}
+```
+
+**one-heap-and-many-houses**: bad against good tools, productivity, the same effort and another result *Both work all the time. At the left a heap of hammers grows, at the right a row of houses.*
+
+![one-heap-and-many-houses](one-heap-and-many-houses.jpg)
+
+```json
+{"picture": "tools", "with": {"what": "beside"}}
 ```
 
 ### `tree`

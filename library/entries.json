@@ -5749,5 +5749,86 @@
    0.52,
    0.9
   ]
+ },
+ "the-hammer-breaks": {
+  "says": "bad tools, cheap things, anger at work, trying hard and failing all the same",
+  "why": "The bird only waits and looks. The nail bends a little more each time, so one sees it coming.",
+  "scene": {
+   "picture": "tools",
+   "with": {
+    "what": "breaks"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.2,
+   0.5,
+   0.68
+  ]
+ },
+ "somebody-hands-over-a-good-hammer": {
+  "says": "the right tool, help from a colleague, a second try, relief",
+  "why": "Same worker, same nail, same arms: only the hammer is another one.",
+  "scene": {
+   "picture": "tools",
+   "with": {
+    "what": "better"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.35,
+   0.56,
+   0.97
+  ]
+ },
+ "one-heap-and-many-houses": {
+  "says": "bad against good tools, productivity, the same effort and another result",
+  "why": "Both work all the time. At the left a heap of hammers grows, at the right a row of houses.",
+  "scene": {
+   "picture": "tools",
+   "with": {
+    "what": "beside"
+   }
+  },
+  "look": "",
+  "colors": {
+   "background": "0B0E15",
+   "text": "FFFFFF",
+   "silver": "C6BFB6",
+   "steel": "80624C",
+   "field": "1C2436",
+   "main": "3A63D2",
+   "light": "A9C8FF",
+   "accent": "FF9D3D"
+  },
+  "say": "Here somebody tells what this picture shows, and there is time to look at it. It begins, it goes on, and it changes while we listen. And then it has become something else.",
+  "at": [
+   0.2,
+   0.55,
+   0.96
+  ]
  }
 }
