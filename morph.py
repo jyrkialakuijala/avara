@@ -85,6 +85,7 @@ class Morph(Picture):
             self.how.append(made)
         k = len(self.shape)
         self.hole = [w == ("form", "black_hole") for w in self.what]
+        self.stiff = [w == ("drawn", "pin") for w in self.what]
         some = [w for w in WAYS if w != "swallow"]           # what comes to a black hole falls into it
         self.ways = ["swallow" if j + 1 < k and self.hole[j + 1] and not self.hole[j] and self.way_ in ("", "swallow") else self.way_ if self.way_ not in ("", "swallow") else one(some) for j in range(k)]
         self.long = [FALL if w == "swallow" else CHANGE for w in self.ways]
@@ -242,7 +243,7 @@ class Morph(Picture):
         if j and t < self.change[j - 1] + self.long[j - 1]:
             f = (t - self.change[j - 1]) / self.long[j - 1]
             p, light = self.between(j - 1, f, self.shape[j - 1].at(self.age(j - 1, t)), self.shape[j].at(self.age(j, t)), t)
-            still = self.hole[j - 1] * (1 - f) + self.hole[j] * min(1, 3 * f)
+            still = (self.hole[j - 1] or self.stiff[j - 1]) * (1 - f) + (self.hole[j] or self.stiff[j]) * min(1, 3 * f)
             for k, part in ((j - 1, 1 - f), (j, f)):
                 if self.shape[k].light:
                     light = light * (1 - part + part * self.shape[k].light(self.age(k, t)))
@@ -250,7 +251,7 @@ class Morph(Picture):
             busy = math.sin(math.pi * f)
         else:
             p, light, busy = self.shape[j].at(self.age(j, t)), np.ones(COUNT), 0.0
-            still = float(self.hole[j])
+            still = float(self.hole[j] or self.stiff[j])
             if self.shape[j].light:
                 light = self.shape[j].light(self.age(j, t))
         if t < GATHER:                                       # out of the dust
@@ -260,7 +261,7 @@ class Morph(Picture):
             light = light * (.15 + .85 * g[:, 0])
             busy = max(busy, 1 - float(g.min()))
         w = self.weather
-        p = p + (self.moved(p, w.at("clock", t) if w else t) - p) * (1 - still)         # a black hole does not sway
+        p = p + (self.moved(p, w.at("clock", t) if w else t) - p) * (1 - still)         # a black hole does not sway, and a pin does not bend
         if w:                                                # what stands in the wind bends, the more the higher it is
             high = np.clip((1 - p[:, 1]) / 2, 0, 1.1)
             bend = .30 * w.gust(t, p[:, 0] * SCALE) * high ** 1.6 * (1 - still)
@@ -268,7 +269,33 @@ class Morph(Picture):
             light = light * (1 - .5 * w.at("cold", t))
         k = SCALE / (1.35 - .35 * np.clip(p[:, 2], -1.3, 1.3)) * 1.35
         k = np.minimum(k, SCALE * 1.3)
-        return np.column_stack([p[:, 0] * k * 1.06, p[:, 1] * k]), light, j, busy, p[:, 2]
+        return np.column_stack([p[:, 0] * k * 1.06, p[:, 1] * k + self.lowered(t)]), light, j, busy, p[:, 2]
+
+    def lowered(self, t):
+        """A pin comes down slowly: how far it is from its place, in units of the picture (up is negative)"""
+        out = 0.0
+        for j, stiff in enumerate(self.stiff):
+            if stiff and j:
+                begin, end = self.change[j - 1], self.change[j] if j < len(self.change) else self.seconds
+                out -= 30 * step(t, begin, begin + .6 * self.long[j - 1]) * (1 - step(t, begin + .6 * self.long[j - 1], end))
+        return out
+
+    def firm(self, t):
+        """0 .. 1: how much of a pin has become metal. Dots alone would make it thick and rough"""
+        out = 0.0
+        for j, stiff in enumerate(self.stiff):
+            if stiff:
+                come = step(t, self.change[j - 1] + .74 * self.long[j - 1], self.change[j - 1] + self.long[j - 1]) if j else step(t, .8 * GATHER, 1.1 * GATHER)
+                out = max(out, come * (1 - step(t, self.change[j], self.change[j] + .12 * self.long[j]) if j < len(self.change) else come))
+        return out
+
+    def needle(self, v, t, a):
+        """A collector's pin: a thin straight shaft, a sharp point, a small round head"""
+        y = self.lowered(t)
+        steel = v.pal.mix("text", "steel", .25)
+        v.path([(-.8, y - 116), (.8, y - 116), (.8, y + 96), (0, y + 124), (-.8, y + 96)], 0, steel, a, closed=True, fill=steel, fill_a=a)
+        v.dot(0, y - 118, 5.2, "accent", a)
+        v.dot(-1.6, y - 119.8, 1.4, "text", .85 * a)
 
     def draw(self, v, t, u):
         if self.ready is None:
@@ -284,6 +311,9 @@ class Morph(Picture):
                  "along": lambda: np.arange(COUNT) / COUNT, "cloudy": lambda: .5 + .5 * cloudy(np.column_stack([x, y]) + .05 * t, self.seed), "near": lambda: .5 + .5 * z}[self.shade]()
         shade = np.clip(shade, 0, .999)
         colors = [v.pal.mix("steel", "main", .75), "main", v.pal.mix("main", "light", .5), "light", v.pal.mix("light", "accent", .75)]
+        firm = self.firm(t)
+        if firm > 0:
+            self.needle(v, t, firm)
         level = np.minimum(2, (light * 2.99).astype(int))
         kind = (shade * 5).astype(int)
         m = self.matter_
@@ -294,7 +324,7 @@ class Morph(Picture):
             keep = np.hypot(*(a - b).T) < 24
             for k in range(5):
                 on = keep & (kind[pairs[:, 0]] == k)
-                v.lines(list(zip(a[on].tolist(), b[on].tolist())), .8 * self.size, colors[k], .75 * (1 - .75 * busy))
+                v.lines(list(zip(a[on].tolist(), b[on].tolist())), .8 * self.size, colors[k], .75 * (1 - .75 * busy) * (1 - firm))
             r *= .8
         if m in ("needles", "streaks", "shards"):
             if m == "streaks":
@@ -310,7 +340,7 @@ class Morph(Picture):
                 on = np.nonzero((kind == k) & (level == l))[0]
                 if not len(on):
                     continue
-                q, alpha = p[on], (.28, .62, .95)[l]
+                q, alpha = p[on], (.28, .62, .95)[l] * (1 - firm)
                 if m in ("dust", "threads"):
                     v.dots(q.tolist(), r, colors[k], alpha)
                 elif m in ("stars", "pearls"):
@@ -325,7 +355,7 @@ class Morph(Picture):
                 elif m == "rings":
                     s = 2.1 * self.size
                     v.dots(q.tolist(), s, colors[k], alpha)
-                    v.dots(q.tolist(), s * .58, "background", 1)
+                    v.dots(q.tolist(), s * .58, "background", 1 - firm)
                 elif m == "crosses":
                     s = 1.9 * self.size
                     v.lines([((a - s, b), (a + s, b)) for a, b in q.tolist()] + [((a, b - s), (a, b + s)) for a, b in q.tolist()], .7, colors[k], alpha)
@@ -339,9 +369,9 @@ class Morph(Picture):
         ghosts = [self.place(t - .07 * k)[0][self.chosen] for k in range(5, 0, -1)]
         for k, g in enumerate(ghosts):
             for a, b in g.tolist():
-                v.glow(a, b, 4 + k, .06 * (k + 1))
+                v.glow(a, b, 4 + k, .06 * (k + 1) * (1 - .8 * firm))
         for n, i in enumerate(self.chosen):
-            v.spark(*p[i].tolist(), (.55 + .3 * math.sin(1.1 * t + 2.4 * n)) * light[i], .8)
+            v.spark(*p[i].tolist(), (.55 + .3 * math.sin(1.1 * t + 2.4 * n)) * light[i] * (1 - .6 * firm), .8 * (1 - .5 * firm))
         for i, begin in self.flares:
             if 0 <= t - begin < 1.6 and light[i] > .6:
-                v.spark(*p[i].tolist(), math.exp(-(t - begin) / .45), 1.25, "light" if i % 3 else "accent")
+                v.spark(*p[i].tolist(), math.exp(-(t - begin) / .45), 1.25 * (1 - .5 * firm), "light" if i % 3 else "accent")

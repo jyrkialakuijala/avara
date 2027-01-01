@@ -423,6 +423,13 @@ def butterfly(r):
 
 
 @drawn
+def pin(r):
+    """A thin straight needle with a small round head, as collectors use for insects; its point is below. (The only sign with this name is a safety pin)"""
+    wide = .004
+    return [poly((-wide, -.86), (-wide, .80), (0, .97), (wide, .80), (wide, -.86), closed=False)] + [arc(0, -.91, .040 * k / 3) for k in (1, 2, 3)]
+
+
+@drawn
 def blocks_to_stairs(r):
     k, out = 4 + r.below(4), []
     s = 1.0 / k
@@ -941,6 +948,9 @@ if __name__ == "__main__":
             what = find(text, Rng(seed))
             assert what[0] != "glyph" or not CHARGED.search(signs()[what[1][1]][1]) or CHARGED.search(text.upper()), (text, signs()[what[1][1]][1])
     assert find("star of david", Rng(1))[1][1] == 10017 and find("star and crescent", Rng(1))[1][1] == 9770
+    for text in ("pin", "the pin", "insect pin"):                               # a collector pins with a straight needle, not with a safety pin
+        assert find(text, Rng(1)) == ("drawn", "pin"), text
+    assert signs()[find("safety pin", Rng(1))[1][1]][1] == "SAFETY PIN"
     for k in DRAWN:
         for seed in range(12):
             f = figure(("drawn", k), Rng(seed), 700)
