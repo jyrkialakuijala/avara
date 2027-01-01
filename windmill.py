@@ -25,7 +25,7 @@ TAU = 2 * math.pi
 HUB, SAIL = (-52.0, -58.0), 66.0                       # of the mill: where its sails turn, and how long they are
 TURN = .95                                             # rad/s in a wind of 1
 CAUGHT = .20                                           # the part of the scene at which the hat hangs on the sail
-WINDS = ((.06, .14), (.34, .44), (.62, .72))           # when the wind of the night rises to 1, 2, 3
+WINDS = ((.06, .14), (.34, .44), (.62, .72))           # when the wind of the night rises to 1, 2, 3; if the great moment of the film is in this scene, it is 3 just then
 LOAVES = 5
 STEP = .02                                             # s, for the integrals
 
@@ -45,6 +45,8 @@ class Windmill(Gesture):
     def wind(self, t):
         """How fast it blows, 1: a good wind"""
         p = np.clip(np.asarray(t, float) / self.seconds, 0, 1)
+        if self.what == "power" and self.peak and .3 * self.seconds < self.peak < .95 * self.seconds:
+            p = np.interp(p, [0, self.peak / self.seconds, 1], [0, WINDS[-1][1], 1])
         rise = lambda a, b: (lambda x: x * x * (3 - 2 * x))(np.clip((p - a) / (b - a), 0, 1))
         if self.what == "power":
             return sum(rise(a, b) for a, b in WINDS)
@@ -52,11 +54,11 @@ class Windmill(Gesture):
 
     def sums(self, t):
         """-> the angle of the sails, rad, and what is ground, 0 .. 1 at the end of the scene"""
-        if getattr(self, "kept", (None,))[0] != self.seconds:
+        if getattr(self, "kept", (None,))[0] != (self.seconds, self.peak):
             at = np.arange(0, self.seconds + STEP, STEP)
             w = self.wind(at)
             turned, ground = (np.concatenate([[0], np.cumsum((q[1:] + q[:-1]) / 2 * STEP)]) for q in (TURN * w, w ** 3))
-            self.kept = self.seconds, at, turned, ground / ground[-1]
+            self.kept = (self.seconds, self.peak), at, turned, ground / ground[-1]
         _, at, turned, ground = self.kept
         beyond = max(0.0, t - at[-1]) * TURN * float(self.wind(at[-1]))
         return float(np.interp(t, at, turned)) + beyond, float(np.interp(t, at, ground))
@@ -257,6 +259,9 @@ def test():
     q = Windmill(dict(what="power"), Rng(3))
     hold = [np.mean(WINDS[k][1:] + (WINDS[k + 1][:1] if k < 2 else (1.0,))) * q.seconds for k in range(3)]
     assert [round(q.lit(t), 6) for t in hold] == [1, 8, 27], "twice the wind, eight times the power"
+    q.peak = 10.0
+    assert q.lit(10.0) == 27 and q.lit(9.8) < 27 and q.lit(q.seconds) == 27, "all the light at the great moment"
+    q.peak = None
     spots = q.houses()
     assert len(spots) == 27 and min(math.dist(a, b) for i, a in enumerate(spots) for b in spots[:i]) > 11
     t = np.linspace(0, q.seconds, 300)

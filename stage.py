@@ -293,5 +293,12 @@ class View:
 
     def words(self, x, y, s, size, color="silver", a=1.0, bold=False, align=0.0, most=None, halo=False):
         a *= self.a * step(self.z, .45, .8) * (1 - step(self.z, 1.5, 2.6))        # words belong to the picture at its own size
-        if self.named:
-            words(self.c, self.pal, *self.p(x, y), s, size * self.z, color, a, bold, align, most and most * self.z, halo)
+        if self.named and s and a > .004:
+            px, py = self.p(x, y)
+            wide = width_of(self.c, s, size * self.z, bold)
+            less = min(1, most * self.z / max(1e-9, wide)) if most else 1            # (as words() makes it smaller)
+            wide, high = wide * less, size * self.z * less
+            (x0, y0), (x1, y1) = self.c.user_to_device(px - align * wide, py - .74 * high), self.c.user_to_device(px + (1 - align) * wide, py + .20 * high)
+            scale = max(1e-9, (x1 - x0) / max(1e-9, wide))                        # (of the finished picture)
+            out = max(-x0, -y0, x1 - self.c.get_target().get_width(), y1 - self.c.get_target().get_height()) / scale if hasattr(self.c.get_target(), "get_width") else 0
+            words(self.c, self.pal, px, py, s, size * self.z, color, a * (1 - step(out, -3, 6)), bold, align, most and most * self.z, halo)      # (it dissolves where the camera would cut it at the edge)

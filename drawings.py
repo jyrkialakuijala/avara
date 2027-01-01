@@ -88,7 +88,7 @@ class Blueprint(Picture):
         v.lines([((x, -146), (x, 146)) for x in range(-165, 176, 11)] + [((-176, y), (176, y)) for y in range(-135, 146, 11)], .3, "main", .20 * a)
         v.path([(70, 146), (70, 122), (176, 122)], .7, "main", .7 * a)
         v.words(76, 133, self.name or self.what.replace("_", " "), 9, "text", a, bold=True, most=96)
-        v.words(76, 142, self.note or self.NOTES[self.what], 6, "silver", a, most=96)
+        v.words(76, 142, self.note or self.NOTES[self.what], 7, "silver", a, most=96)
         self.pen = None
         getattr(self, self.what)()
         if self.pen and self.f < 1:
@@ -367,7 +367,7 @@ class Scales(Tour):
             v.path([(-s, -s), (s, -s), (s, s), (-s, s)], .8, "main", .75 * a, closed=True)
             v.lines([((-s + 2 * s * q / 10, s), (-s + 2 * s * q / 10, s - .05 * s)) for q in range(1, 10)], .6, "main", .6 * a)
             if 14 < s < 160:
-                v.words(s - 3, -s + max(6, .07 * s), "1 m" if k == 0 else "10" + str(k).translate(UP) + " m", min(11, max(5, .11 * s)), "silver", a * window(s, 14, 26, 125, 158), align=1)
+                v.words(s - 3, -s + max(6, .07 * s), "1 m" if k == 0 else "10" + str(k).translate(UP) + " m", min(11, max(7, .11 * s)), "silver", a * window(s, 14, 26, 125, 158), align=1)
             for x, y in ((-s, -s), (s, s)):
                 if s < 170:
                     v.spark(x, y, .55 * a * window(s, 20, 50, 110, 165), .7, "light")

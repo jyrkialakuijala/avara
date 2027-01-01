@@ -102,6 +102,6 @@ class Polarity(Picture):
             # the names go around with their halves, on the outside
             ox, oy = ex * 2 * R * 1.17, ey * 2 * R * 1.10
             wx, wy = hx * R + (ox - hx * R) * full, 100 + (oy - 100) * full + 4
-            v.words(wx, wy, name, 14, v.pal.mix("main", "light", .6) if side else "accent", step(t, .8, 1.8), bold=True, align=.5 - .5 * full * max(-1, min(1, ex * 2)), most=110, halo=True)
+            v.words(wx, wy, name, 14, v.pal.mix("main", "light", .6) if side else "accent", step(t, .8, 1.8), bold=True, align=.5 - .5 * full * max(-1, min(1, ex * 2)), most=110 - 50 * full * min(1, abs(ex * 2)) ** .5, halo=True)      # (beside the circle there is less room)
         for side in (0, 1):                                   # two lights that follow each other around: played as long notes
             v.trail(lambda s, side=side: (R * 1.035 * math.cos(self.sign * .62 * s + math.pi * side), R * 1.035 * math.sin(self.sign * .62 * s + math.pi * side)), t, .7 * full, .8, "accent" if side else "light", length=.8)

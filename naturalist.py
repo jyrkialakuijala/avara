@@ -268,7 +268,7 @@ class Naturalist(Gesture):
                 name = FLOWERS[k][0]
                 some = name[:max(1, round(len(name) * f))] if f > 0 else ""
                 for n, part in enumerate(some.split(" ")):                # the genus, and below it the species
-                    v.words(x, 125.2 + 7.2 * n, part, 6.9, (.30, .22, .16), step(f, 0, .1), align=.5, most=48)
+                    v.words(x, 125.2 + 7.2 * n, part, 6.9, (.30, .22, .16), step(f, 0, .1), align=.5, most=50)
             else:
                 plant(v, k, x, y, h, turn, sway=sway)
         for k in range(6):                                               # the hand: comes, cuts, lays down, goes
@@ -488,7 +488,7 @@ class Naturalist(Gesture):
             y = y0 + 9.5 + 9.1 * n
             if done <= 0:
                 continue
-            v.words(x0 - 92, y + 2, str(n + 1), 5.5, (.42, .32, .24), done * a)
+            v.words(x0 - 92, y + 2.5, str(n + 1), 7.0, (.42, .32, .24), done * a)
             v.path(arc(x0, y, 2.6, 0, TAU * done), .9, (.22, .16, .12), a)
             for m, (x, _) in enumerate(sorted(moons(day + n), key=lambda q: q[0])):
                 f = step(done, .2 + .2 * m, .4 + .2 * m)
